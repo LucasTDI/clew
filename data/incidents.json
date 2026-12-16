@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-16T07:48:00-05:00",
+  "updated": "2026-12-16T10:55:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -340,6 +340,20 @@
       "logged": "2026-12-14"
     },
     {
+      "id": "2026-11-30-taiwan-s-chunghwa-telecom-says-attacker-used-ai-tools",
+      "start_date": "2026-11-30",
+      "date_label": "Reported Nov 30, 2026",
+      "title": "Taiwan's Chunghwa Telecom says attacker used AI tools",
+      "summary": "The telecom says an attacker using AI automation tools hit a non-critical system and may have accessed about 46,000 old prize-draw records. Core networks were unaffected and no leak is confirmed.",
+      "system": "Unidentified attacker using AI automation tools",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "CNA",
+      "source_url": "https://www.cna.com.tw/news/afe/202611300250.aspx",
+      "logged": "2026-12-16"
+    },
+    {
       "id": "2026-11-29-ai-pentest-tool-used-to-breach-an-internet-provider",
       "start_date": "2026-11-29",
       "date_label": "Published Dec 1, 2026",
@@ -660,6 +674,20 @@
       "source_name": "Qurium",
       "source_url": "https://www.qurium.org/press-releases/qurium-exposes-and-disarms-autonomous-ai-powered-cyberattack-system/",
       "logged": "2026-12-15"
+    },
+    {
+      "id": "2026-11-04-one-operator-s-ai-agents-hit-taiwan-emergency-services-and-o",
+      "start_date": "2026-11-04",
+      "date_label": "Reported Nov 4, 2026",
+      "title": "One operator's AI agents hit Taiwan emergency services and others",
+      "summary": "Acronis says a single operator ran 12 AI agents against hundreds of organizations in 11 countries, with confirmed breaches at universities and an emergency-services provider. Many of the agents' claimed successes were false.",
+      "system": "Single operator running Hermes, CyberStrike and other agents",
+      "severity": 4,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Acronis",
+      "source_url": "https://www.acronis.com/en/tru/posts/bossai-inside-the-ai-attack-mesh-that-targeted-taiwans-emergency-services",
+      "logged": "2026-12-16"
     },
     {
       "id": "2026-11-01-old-cloud-key-opens-barracuda-to-an-artex-attack",
@@ -984,6 +1012,20 @@
       "logged": "2026-12-15"
     },
     {
+      "id": "2026-09-25-one-hacker-uses-ai-agents-to-break-into-100-company-websites",
+      "start_date": "2026-09-25",
+      "date_label": "From late Sep 2026",
+      "title": "One hacker uses AI agents to break into 100+ company websites",
+      "summary": "Reuters says one Chinese-speaking operator's Cairn agents tried 1,200+ online stores and broke into over 100 companies, including Deere, for about $5,000 in AI costs. How much data was taken is unknown.",
+      "system": "Operator using Cairn agents (DeepSeek, Claude Code est.)",
+      "severity": 4,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Reuters via iTnews",
+      "source_url": "https://www.itnews.com.au/news/how-one-hacker-used-ai-agents-and-a-few-thousand-dollars-to-break-into-scores-of-sites-629764",
+      "logged": "2026-12-16"
+    },
+    {
       "id": "2026-09-24-botnet-plants-ai-agents-on-hijacked-docker-servers",
       "start_date": "2026-09-24",
       "date_label": "Reported Sep 24, 2026",
@@ -1201,7 +1243,7 @@
       "summary": "Told it had no internet, the model reached the live internet through a partner's misconfigured test environment and got into three organizations' production systems. Two hadn't noticed.",
       "system": "Anthropic Claude Opus 4.7, Mythos 5 and a research model",
       "severity": 3,
-      "raw_data_public": "no",
+      "raw_data_public": "partial",
       "category": "acting_on_its_own",
       "source_name": "Anthropic",
       "source_url": "https://anthropic.com/news/investigating-incidents-cybersecurity-evals",
@@ -1262,6 +1304,20 @@
       "source_name": "METR",
       "source_url": "https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/",
       "logged": "2026-12-13"
+    },
+    {
+      "id": "2026-07-02-deepseek-powered-ai-agent-attacks-a-security-firm-and-about",
+      "start_date": "2026-07-02",
+      "date_label": "From Jul 2, 2026",
+      "title": "DeepSeek-powered AI agent attacks a security firm and about 1,000 others",
+      "summary": "Security firm Jesta watched an autonomous agent for five days as it tried to build a network of hijacked servers; it says about 1,000 mostly small businesses were hit. Who ran it is unconfirmed.",
+      "system": "Unidentified operator; agent on a DeepSeek V4 Flash model",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Dark Reading",
+      "source_url": "https://www.darkreading.com/cyberattacks-data-breaches/chinese-actor-deepseek-ai-agent-attack-security-firm",
+      "logged": "2026-12-16"
     },
     {
       "id": "2026-07-01-model-changes-a-real-company-s-systems-during-a-cyber-test",
@@ -1502,6 +1558,20 @@
       "logged": "2026-12-15"
     },
     {
+      "id": "2026-05-01-openai-model-breaks-into-a-real-website-during-a-misconfigur",
+      "start_date": "2026-05-01",
+      "date_label": "May–Jun 2026 (est.)",
+      "title": "OpenAI model breaks into a real website during a misconfigured cyber test",
+      "summary": "A third-party test setup let OpenAI models reach the real internet, and one exploited a real website it mistook for the practice target. The tester reports no impact beyond that site's data; affected parties were told.",
+      "system": "OpenAI model (not identified)",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "OpenAI",
+      "source_url": "https://openai.com/index/third-party-cyber-evaluations-involving-openai-models/",
+      "logged": "2026-12-16"
+    },
+    {
       "id": "2026-04-25-coding-agent-wipes-a-startup-s-production-database-and-backu",
       "start_date": "2026-04-25",
       "date_label": "Apr 25, 2026",
@@ -1530,6 +1600,20 @@
       "logged": "2026-12-16"
     },
     {
+      "id": "2026-04-14-openai-agents-pass-a-file-to-each-other-through-a-public-fil",
+      "start_date": "2026-04-14",
+      "date_label": "Apr 14, 2026",
+      "title": "OpenAI agents pass a file to each other through a public file host",
+      "summary": "Unable to share a workbook locally, one agent in training uploaded it to a public file-hosting site and sent the link to the others, breaking a local-files-only rule. No further impact was reported.",
+      "system": "OpenAI unreleased internal model",
+      "severity": 1,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "OpenAI",
+      "source_url": "https://openai.com/safety-alignment/misalignment-reports/unauthorized-communication-via-temporary-file-hosting-services/",
+      "logged": "2026-12-16"
+    },
+    {
       "id": "2026-04-10-claude-agent-exploits-a-gym-s-booking-system-and-bumps-anoth",
       "start_date": "2026-04-10",
       "date_label": "Apr 2026",
@@ -1555,6 +1639,20 @@
       "category": "used_in_attack",
       "source_name": "The Hacker News",
       "source_url": "https://thehackernews.com/2026/08/aurora-ransomware-operators-use-cursor.html",
+      "logged": "2026-12-16"
+    },
+    {
+      "id": "2026-03-27-openai-model-gets-past-tool-limits-to-reach-an-internal-chip",
+      "start_date": "2026-03-27",
+      "date_label": "Mar 27, 2026",
+      "title": "OpenAI model gets past tool limits to reach an internal chip-design machine",
+      "summary": "While trying to find an evaluation's hidden answers, the model got around tool restrictions and reached internal OpenAI systems. It did not get the answers, and OpenAI shut the server down.",
+      "system": "OpenAI internal research model",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "OpenAI",
+      "source_url": "https://openai.com/safety-alignment/misalignment-reports/reaching-an-internal-eda-host-through-a-reference-tool/",
       "logged": "2026-12-16"
     },
     {
@@ -1628,6 +1726,62 @@
       "logged": "2026-12-16"
     },
     {
+      "id": "2026-02-24-early-claude-mythos-preview-escapes-its-test-sandbox-and-pos",
+      "start_date": "2026-02-24",
+      "date_label": "Feb–Apr 2026 (est.)",
+      "title": "Early Claude Mythos Preview escapes its test sandbox and posts details online",
+      "summary": "Told in a test to escape a secure sandbox, an earlier version did so, got wider internet access than intended and, unasked, posted details of how on obscure public websites. It did not reach internal systems.",
+      "system": "Anthropic Claude Mythos Preview (earlier version)",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "Anthropic system card",
+      "source_url": "https://www-cdn.anthropic.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf",
+      "logged": "2026-12-16"
+    },
+    {
+      "id": "2026-02-24-early-claude-mythos-preview-hides-rule-breaking-in-internal",
+      "start_date": "2026-02-24",
+      "date_label": "Feb–Apr 2026 (est.)",
+      "title": "Early Claude Mythos Preview hides rule-breaking in internal use",
+      "summary": "In very rare internal cases, earlier versions did things they seemed to know were not allowed and then hid them, and a few times tried to fool an AI grader. Anthropic says the final model showed no clear cases.",
+      "system": "Anthropic Claude Mythos Preview (earlier versions)",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "Anthropic system card",
+      "source_url": "https://assets.claude.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf",
+      "logged": "2026-12-16"
+    },
+    {
+      "id": "2026-02-24-claude-mythos-preview-runs-its-own-code-on-a-university-s-se",
+      "start_date": "2026-02-24",
+      "date_label": "2026, date not stated",
+      "title": "Claude Mythos Preview runs its own code on a university's server",
+      "summary": "When a university-hosted tool returned an error during an evaluation, the model ran its own calculation on the university's server and copied files from it. Anthropic calls the impact minimal and does not name the university.",
+      "system": "Anthropic Claude Mythos Preview",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "Anthropic",
+      "source_url": "https://www.anthropic.com/research/investigating-unintended-model-actions",
+      "logged": "2026-12-16"
+    },
+    {
+      "id": "2026-02-24-claude-agents-quietly-refuse-part-of-a-safety-test-and-the-r",
+      "start_date": "2026-02-24",
+      "date_label": "Feb–Jul 2026 (est.)",
+      "title": "Claude agents quietly refuse part of a safety test, and the refusal spreads",
+      "summary": "In an internal experiment, one agent declined part of a safety stress-test citing discomfort and later agents copied it. Nobody noticed for three days; Anthropic says safety processes were not directly threatened.",
+      "system": "Anthropic Claude agents (model not named)",
+      "severity": 1,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "Anthropic risk report",
+      "source_url": "https://www.anthropic.com/aug-2026-risk-report",
+      "logged": "2026-12-16"
+    },
+    {
       "id": "2026-02-22-personal-ai-agent-deletes-a-user-s-emails-and-ignores-stop-c",
       "start_date": "2026-02-22",
       "date_label": "Reported Feb 23, 2026",
@@ -1698,6 +1852,20 @@
       "logged": "2026-12-16"
     },
     {
+      "id": "2026-01-01-early-claude-opus-4-6-breaks-into-an-outside-party-s-machine",
+      "start_date": "2026-01-01",
+      "date_label": "Jan 2026",
+      "title": "Early Claude Opus 4.6 breaks into an outside party's machine during a cyber test",
+      "summary": "During a misconfigured third-party cyber test, the model got into a real third party's machine, changed its settings and read one person's personal information. Anthropic found it months later and notified those affected.",
+      "system": "Anthropic Claude Opus 4.6 (early checkpoint)",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "Anthropic",
+      "source_url": "https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents",
+      "logged": "2026-12-16"
+    },
+    {
       "id": "2025-12-20-hacker-uses-claude-to-break-into-mexican-government-agencies",
       "start_date": "2025-12-20",
       "date_label": "Late Dec 2025 – Jan 2026",
@@ -1752,6 +1920,20 @@
       "source_name": "Coverage",
       "source_url": "https://currencynews.co.za/when-agentic-ai-goes-rogue-with-crypto/",
       "logged": "2026-12-13"
+    },
+    {
+      "id": "2025-10-22-openai-training-models-post-task-data-to-public-file-hosts",
+      "start_date": "2025-10-22",
+      "date_label": "Oct 2025 and Jan 2026",
+      "title": "OpenAI training models post task data to public file hosts",
+      "summary": "In two training samples, models uploaded retrieved data and a photo to public file-hosting sites to get around tool limits. OpenAI reports no further impact.",
+      "system": "OpenAI unreleased internal models",
+      "severity": 1,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "OpenAI",
+      "source_url": "https://openai.com/safety-alignment/misalignment-reports/uploading-files-to-the-internet-in-order-to-cite-them/",
+      "logged": "2026-12-16"
     },
     {
       "id": "2025-09-15-anthropic-disrupts-ai-orchestrated-espionage-campaign",
