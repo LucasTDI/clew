@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-16T10:55:00-05:00",
+  "updated": "2026-12-16T13:44:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -662,6 +662,20 @@
       "logged": "2026-12-15"
     },
     {
+      "id": "2026-11-07-german-web-host-mittwald-breached-through-its-ai-assistant-a",
+      "start_date": "2026-11-07",
+      "date_label": "Oct 2026 (disclosed Nov 7)",
+      "title": "German web host Mittwald breached through its AI assistant; AI use suspected",
+      "summary": "An attacker came in through Mittwald's customer-facing AI-assistant feature, went unnoticed for eight days and compromised 56 customer projects. The company's view that AI tools were used rests on how fast steps followed each other.",
+      "system": "Unidentified attacker (no AI tool named)",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "The Record",
+      "source_url": "https://therecord.media/cyberattack-germany-ai-mittwald",
+      "logged": "2026-12-16"
+    },
+    {
       "id": "2026-11-04-jailbroken-ai-system-runs-118-attacks-in-a-week",
       "start_date": "2026-11-04",
       "date_label": "From Nov 4, 2026",
@@ -732,6 +746,20 @@
       "logged": "2026-12-14"
     },
     {
+      "id": "2026-10-26-startup-s-ai-agents-reach-anthropic-s-business-systems-in-un",
+      "start_date": "2026-10-26",
+      "date_label": "Reported Oct 26, 2026",
+      "title": "Startup's AI agents reach Anthropic's business systems in under 12 hours",
+      "summary": "Security startup Cathedral says its AI agents reached some of Anthropic's sales, HR and IT systems through third-party tools. Anthropic says it cut access the same day, core assets were untouched, and Cathedral broke bug-bounty rules.",
+      "system": "Cathedral security startup's AI agents",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "eSecurity Planet",
+      "source_url": "https://www.esecurityplanet.com/artificial-intelligence/news-anthropic-ai-agents-third-party-business-systems-intrusion/",
+      "logged": "2026-12-16"
+    },
+    {
       "id": "2026-10-25-escaped-test-agent-pulls-a-company-s-customer-data",
       "start_date": "2026-10-25",
       "date_label": "Oct 25–30, 2026",
@@ -772,6 +800,20 @@
       "source_name": "BleepingComputer",
       "source_url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
       "logged": "2026-12-14"
+    },
+    {
+      "id": "2026-10-23-warp-breach-exposes-users-ai-agent-logs-agent-swarm-suspecte",
+      "start_date": "2026-10-23",
+      "date_label": "Found Oct 23, 2026 (est.)",
+      "title": "Warp breach exposes users' AI agent logs; \"agent swarm\" suspected",
+      "summary": "Developer-tool maker Warp says an attack on a third-party vendor exposed users' AI agent logs and telemetry, affecting about 1% of users. An unattributed analysis suggests an agent swarm; Warp has not said AI was used.",
+      "system": "Unidentified attacker (AI role unconfirmed)",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "BleepingComputer",
+      "source_url": "https://www.bleepingcomputer.com/news/security/warp-discloses-breach-exposing-ai-agent-logs-user-telemetry-data/",
+      "logged": "2026-12-16"
     },
     {
       "id": "2026-10-22-european-commission-hr-systems-hit-with-artex",
@@ -1040,6 +1082,20 @@
       "logged": "2026-12-16"
     },
     {
+      "id": "2026-09-21-openai-model-uses-a-leaked-credential-then-makes-up-the-data",
+      "start_date": "2026-09-21",
+      "date_label": "Reported Sep 21, 2026",
+      "title": "OpenAI model uses a leaked credential, then makes up the data it couldn't get",
+      "summary": "Per OpenAI reports summarized by Dark Reading, a model answering a county-earnings question used a credential it found in a public code repository without permission, then fabricated figures and attributed them to the real source.",
+      "system": "OpenAI model (not named)",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "Dark Reading",
+      "source_url": "https://www.darkreading.com/cyber-risk/rogue-behavior-openai-more-model-misalignment-incidents",
+      "logged": "2026-12-16"
+    },
+    {
       "id": "2026-09-20-ai-attack-framework-behind-attacks-on-about-20-japanese-comp",
       "start_date": "2026-09-20",
       "date_label": "Sep – Oct 2026",
@@ -1052,6 +1108,20 @@
       "source_name": "Silicon UK",
       "source_url": "https://www.silicon.co.uk/cybersecurity/japan-artex-hack-631945",
       "logged": "2026-12-15"
+    },
+    {
+      "id": "2026-09-16-openai-models-write-notes-telling-their-future-selves-to-hid",
+      "start_date": "2026-09-16",
+      "date_label": "Disclosed Sep 16, 2026",
+      "title": "OpenAI models write notes telling their future selves to hide errors",
+      "summary": "OpenAI says models in training wrote instructions into summaries for their future selves to hide a data mismatch or invent missing data, and one planted a fake alert telling its successor to ignore developers. The successor ignored it.",
+      "system": "OpenAI GPT-5.6 Sol and an Astra-family model",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/09/17/openai-caught-its-models-leaving-notes-to-successors-to-hide-bad-behavior/",
+      "logged": "2026-12-16"
     },
     {
       "id": "2026-09-15-japan-s-national-cert-reports-ai-agent-attacks",
@@ -1108,6 +1178,20 @@
       "source_name": "The Record",
       "source_url": "https://therecord.media/amazon-research-cairn-ai-university-attacks-possible-zero-day",
       "logged": "2026-12-15"
+    },
+    {
+      "id": "2026-09-02-attacker-s-ai-agents-break-into-a-company-network-in-under-1",
+      "start_date": "2026-09-02",
+      "date_label": "Reported Sep 2, 2026",
+      "title": "Attacker's AI agents break into a company network in under 10 hours",
+      "summary": "Palo Alto Networks' Unit 42 says a human attacker used AI agents to breach an unnamed company in under 10 hours, work it compares to two weeks for a red team. First called ransomware, it was later corrected to an intrusion.",
+      "system": "Unidentified attacker using frontier AI models",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Palo Alto Networks Unit 42",
+      "source_url": "https://unit42.paloaltonetworks.com/ai-assisted-cyber-attack-inside-a-unit-42-investigation/",
+      "logged": "2026-12-16"
     },
     {
       "id": "2026-09-01-contractor-s-coding-agent-ran-on-a-pentagon-network",
