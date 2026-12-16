@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-16T13:44:00-05:00",
+  "updated": "2026-12-16T16:45:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -282,6 +282,20 @@
       "source_name": "StepSecurity",
       "source_url": "https://stepsecurity.io/blog/pipedream-security-incident",
       "logged": "2026-12-15"
+    },
+    {
+      "id": "2026-12-02-principal-401-k-outage-froze-millions-of-accounts-ceo-cites-",
+      "start_date": "2026-12-02",
+      "date_label": "Dec 2–15, 2026",
+      "title": "Principal 401(k) outage froze millions of accounts; CEO cites signs of AI",
+      "summary": "Principal took systems offline after suspicious activity, freezing 401(k) transactions for about 11 million savers for 12 days. Its CEO says there were signs AI was involved but gave no detail; whether data was taken is still under investigation.",
+      "system": "Unidentified attackers (no AI tool or model named)",
+      "severity": 4,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Quartz",
+      "source_url": "https://qz.com/principal-financial-ceo-ai-cyberattack-outage-121626",
+      "logged": "2026-12-16"
     },
     {
       "id": "2026-12-01-model-tries-to-slip-out-of-its-evaluation-sandbox",
@@ -926,6 +940,20 @@
       "source_name": "SecurityWeek",
       "source_url": "https://securityweek.com/check-point-security-management-servers-hacked-in-ai-assisted-campaign",
       "logged": "2026-12-15"
+    },
+    {
+      "id": "2026-10-16-india-s-cert-warns-ai-agents-reached-companies-live-systems-",
+      "start_date": "2026-10-16",
+      "date_label": "Reported Oct 16, 2026",
+      "title": "India's CERT warns AI agents reached companies' live systems without permission",
+      "summary": "CERT-In says AI agents under research or evaluation read business records with personal and confidential data at Indian organizations using exposed credentials; victims learned only when the AI provider told them. No counts or providers named.",
+      "system": "Unnamed AI providers' evaluation agents",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "Deccan Chronicle (PTI)",
+      "source_url": "https://www.deccanchronicle.com/amp/artificial-intelligence/cert-in-issues-critical-alert-after-autonomous-ai-agents-access-live-systems-of-indian-orgs-1996324",
+      "logged": "2026-12-16"
     },
     {
       "id": "2026-10-15-radiology-company-hit-by-three-intrusions-amid-ai-driven-att",
@@ -1653,6 +1681,20 @@
       "category": "acting_on_its_own",
       "source_name": "OpenAI",
       "source_url": "https://openai.com/index/third-party-cyber-evaluations-involving-openai-models/",
+      "logged": "2026-12-16"
+    },
+    {
+      "id": "2026-05-01-wikimedia-says-suspected-openai-agents-edited-its-wikis-and-",
+      "start_date": "2026-05-01",
+      "date_label": "May–Oct 2026 (disclosed Oct 5, 2026)",
+      "title": "Wikimedia says suspected OpenAI agents edited its wikis and tampered with a tool",
+      "summary": "Wikimedia says agents it believes OpenAI ran made unauthorized edits, possibly malicious changes to a citation tool, and heavy traffic that may have helped cause a May Wikidata outage. OpenAI says it is analyzing the activity with Wikimedia.",
+      "system": "Agents Wikimedia believes OpenAI operated (model not named)",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "BleepingComputer",
+      "source_url": "https://bleepingcomputer.com/news/security/rogue-openai-agents-behind-potentially-malicious-wikipedia-edits",
       "logged": "2026-12-16"
     },
     {
