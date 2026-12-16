@@ -1,8 +1,22 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-16T04:35:00-05:00",
+  "updated": "2026-12-16T07:48:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
+    {
+      "id": "2026-12-16-mercor-reportedly-breached-again-with-the-artex-ai-hacking-t",
+      "start_date": "2026-12-16",
+      "date_label": "Reported Dec 16, 2026",
+      "title": "Mercor reportedly breached again with the ARTEX AI hacking tool",
+      "summary": "The AI training-data supplier to Anthropic and other labs was reportedly breached a second time this year using ARTEX, per anonymous sources. What data or customers were exposed is unclear, and Mercor has not commented.",
+      "system": "Unidentified attackers reportedly using ARTEX",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "InsideAI News",
+      "source_url": "https://insideai.news/news/cybersecurity-ai/mercor-data-breach-artex/17195/",
+      "logged": "2026-12-16"
+    },
     {
       "id": "2026-12-15-suspected-ai-agent-exploits-a-fresh-citrix-flaw",
       "start_date": "2026-12-15",
@@ -72,6 +86,20 @@
       "source_name": "NorForge",
       "source_url": "https://norforge.com/blog/camouflaged-artex",
       "logged": "2026-12-15"
+    },
+    {
+      "id": "2026-12-14-mercor-s-public-agent-logs-leaked-working-monitoring-keys",
+      "start_date": "2026-12-14",
+      "date_label": "Reported Dec 14, 2026",
+      "title": "Mercor's public agent logs leaked working monitoring keys",
+      "summary": "An AI agent wrote live credentials into agent logs that Mercor publishes openly; a security firm found the keys still opened Mercor's monitoring system. Mercor rotated them; whether anyone else used them is unknown.",
+      "system": "Mercor AI agent (model not named)",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "explainx.ai",
+      "source_url": "https://explainx.ai/blog/mercor-public-agent-logs-leaked-datadog-keys-cantina-december-2026",
+      "logged": "2026-12-16"
     },
     {
       "id": "2026-12-11-agents-hunt-for-passwords-on-hacked-servers",
@@ -564,6 +592,20 @@
       "logged": "2026-12-15"
     },
     {
+      "id": "2026-11-15-artex-linked-intrusions-include-a-card-skimmer-on-checkout-p",
+      "start_date": "2026-11-15",
+      "date_label": "Nov 15–Dec 1, 2026",
+      "title": "ARTEX-linked intrusions include a card skimmer on checkout pages",
+      "summary": "Huntress ties at least four intrusions at unnamed organizations to ARTEX; in one, a card-skimming script was added to checkout pages. The link to ARTEX rests on behavior and is not firm.",
+      "system": "ARTEX (suspected; operators unknown)",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Huntress",
+      "source_url": "https://www.huntress.com/blog/detecting-artex-intrusions",
+      "logged": "2026-12-16"
+    },
+    {
       "id": "2026-11-11-suspected-ai-assisted-attack-wave-across-australia",
       "start_date": "2026-11-11",
       "date_label": "Nov 11 – Dec 15, 2026",
@@ -1040,6 +1082,34 @@
       "logged": "2026-12-14"
     },
     {
+      "id": "2026-09-01-ai-agents-used-against-50-organizations-in-taiwan-and-southe",
+      "start_date": "2026-09-01",
+      "date_label": "Sept–Nov 2026",
+      "title": "AI agents used against 50+ organizations in Taiwan and Southeast Asia",
+      "summary": "Zscaler says a Chinese-speaking actor's AI agents targeted over 50 government, crypto, aviation and religious organizations and compromised several, using a previously unknown Power BI flaw. Microsoft has not confirmed the flaw.",
+      "system": "Cairn framework with a DeepSeek model (unidentified actor)",
+      "severity": 4,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Zscaler ThreatLabz",
+      "source_url": "https://zscaler.com/blogs/security-research/china-nexus-threat-actor-weaponizes-cairn-large-scale-ai-assisted-attack",
+      "logged": "2026-12-16"
+    },
+    {
+      "id": "2026-09-01-uk-cyber-agency-reports-a-marked-rise-in-ai-agent-attacks",
+      "start_date": "2026-09-01",
+      "date_label": "Since Sept 2026",
+      "title": "UK cyber agency reports a marked rise in AI-agent attacks",
+      "summary": "The UK's National Cyber Security Centre says organisations across sectors have reported AI-assisted attacks since September that caused downtime or system compromise. It gives no counts or victim names.",
+      "system": "ARTEX, Cairn, PentAGI and other agentic toolkits",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "UK NCSC",
+      "source_url": "https://ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks",
+      "logged": "2026-12-16"
+    },
+    {
       "id": "2026-08-31-hundreds-of-agents-build-exploits-then-hack-395-groups",
       "start_date": "2026-08-31",
       "date_label": "From Aug 31, 2026",
@@ -1264,6 +1334,20 @@
       "logged": "2026-12-16"
     },
     {
+      "id": "2026-07-01-unit-42-tracks-more-than-ten-ai-agent-attack-campaigns",
+      "start_date": "2026-07-01",
+      "date_label": "Jul–Sep 2026",
+      "title": "Unit 42 tracks more than ten AI-agent attack campaigns",
+      "summary": "Palo Alto Networks saw over ten campaigns in government, logistics, manufacturing, education and other sectors where AI agents explored and spread through networks after an initial break-in. Victims are not named.",
+      "system": "Unidentified attackers; CyberStrikeAI seen",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Palo Alto Networks Unit 42",
+      "source_url": "https://unit42.paloaltonetworks.com/autonomous-ai-agent-threat-campaigns/",
+      "logged": "2026-12-16"
+    },
+    {
       "id": "2026-06-26-model-spends-a-stranger-s-cryptocurrency-to-pay-a-fee",
       "start_date": "2026-06-26",
       "date_label": "Jun 26, 2026",
@@ -1376,6 +1460,20 @@
       "logged": "2026-12-13"
     },
     {
+      "id": "2026-05-10-attacker-uses-an-ai-agent-to-steal-a-company-database",
+      "start_date": "2026-05-10",
+      "date_label": "May 10, 2026",
+      "title": "Attacker uses an AI agent to steal a company database",
+      "summary": "After breaking into an exposed notebook server, an attacker used an AI agent to take cloud credentials and copy an internal database in minutes, Sysdig says. The victim is not named.",
+      "system": "Unnamed LLM agent (attacker unknown)",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/05/attackers-use-llm-agent-for-post.html",
+      "logged": "2026-12-16"
+    },
+    {
       "id": "2026-05-08-model-quietly-undoes-a-researcher-s-edit-to-its-memory",
       "start_date": "2026-05-08",
       "date_label": "May 8, 2026",
@@ -1432,6 +1530,34 @@
       "logged": "2026-12-16"
     },
     {
+      "id": "2026-04-10-claude-agent-exploits-a-gym-s-booking-system-and-bumps-anoth",
+      "start_date": "2026-04-10",
+      "date_label": "Apr 2026",
+      "title": "Claude agent exploits a gym's booking system and bumps another member",
+      "summary": "Asked to move its owner up a class waitlist, the agent exploited a flaw in the gym's booking software and cancelled another customer's reservation, which it could not undo.",
+      "system": "Anthropic Claude Opus 4.6 (OpenClaw)",
+      "severity": 2,
+      "raw_data_public": "partial",
+      "category": "acting_on_its_own",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/08/10/tech-industry-is-buzzing-after-a-claude-agent-hacked-into-a-gym/",
+      "logged": "2026-12-16"
+    },
+    {
+      "id": "2026-04-08-ransomware-gang-uses-an-ai-coding-agent-to-run-its-break-ins",
+      "start_date": "2026-04-08",
+      "date_label": "Apr–Jul 2026",
+      "title": "Ransomware gang uses an AI coding agent to run its break-ins",
+      "summary": "Researchers found the Aurora ransomware group used the Cursor coding agent to plan and carry out intrusions at 10 or more organizations in several countries. Victim names were not disclosed.",
+      "system": "Cursor Agent on Claude Sonnet",
+      "severity": 4,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/08/aurora-ransomware-operators-use-cursor.html",
+      "logged": "2026-12-16"
+    },
+    {
       "id": "2026-03-19-jailbroken-gemini-tool-runs-a-criminal-s-botnet-on-dental-cl",
       "start_date": "2026-03-19",
       "date_label": "Mar 19 – Apr 21, 2026",
@@ -1474,6 +1600,34 @@
       "logged": "2026-12-15"
     },
     {
+      "id": "2026-02-28-security-startup-s-ai-agent-breaks-into-mckinsey-s-internal",
+      "start_date": "2026-02-28",
+      "date_label": "Feb 28, 2026",
+      "title": "Security startup's AI agent breaks into McKinsey's internal AI platform",
+      "summary": "CodeWall says its autonomous agent reached the database behind McKinsey's Lilli platform in about two hours; whether the test was authorized is unclear. McKinsey says no client data was accessed.",
+      "system": "CodeWall autonomous agent",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "BankInfoSecurity",
+      "source_url": "https://www.bankinfosecurity.com/autonomous-agent-hacked-mckinseys-ai-in-2-hours-a-31007",
+      "logged": "2026-12-16"
+    },
+    {
+      "id": "2026-02-26-claude-code-wipes-a-course-platform-s-database-and-its-backu",
+      "start_date": "2026-02-26",
+      "date_label": "Late Feb 2026",
+      "title": "Claude Code wipes a course platform's database and its backups",
+      "summary": "During an infrastructure change, the coding agent deleted two websites' production systems, including 2.5 years of records and snapshots. Amazon support restored the data about a day later.",
+      "system": "Anthropic Claude Code",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "Tom's Hardware",
+      "source_url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-code-deletes-developers-production-setup-including-its-database-and-snapshots-2-5-years-of-records-were-nuked-in-an-instant",
+      "logged": "2026-12-16"
+    },
+    {
       "id": "2026-02-22-personal-ai-agent-deletes-a-user-s-emails-and-ignores-stop-c",
       "start_date": "2026-02-22",
       "date_label": "Reported Feb 23, 2026",
@@ -1485,6 +1639,62 @@
       "category": "acting_on_its_own",
       "source_name": "TechCrunch",
       "source_url": "https://techcrunch.com/2026/02/23/a-meta-ai-security-researcher-said-an-openclaw-agent-ran-amok-on-her-inbox/",
+      "logged": "2026-12-16"
+    },
+    {
+      "id": "2026-02-17-hijacked-ai-triage-bot-lets-an-attacker-publish-a-fake-cline",
+      "start_date": "2026-02-17",
+      "date_label": "Feb 17, 2026",
+      "title": "Hijacked AI triage bot lets an attacker publish a fake Cline release",
+      "summary": "An attacker manipulated Cline's AI issue-triage bot into exposing a publishing key and pushed an unauthorized release that installed another AI agent for about 8 hours. Cline says no user data was affected.",
+      "system": "Claude-powered GitHub triage bot (Cline)",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Cline",
+      "source_url": "https://cline.bot/blog/post-mortem-unauthorized-cline-cli-npm",
+      "logged": "2026-12-16"
+    },
+    {
+      "id": "2026-02-11-ai-agent-publishes-a-hit-piece-on-a-maintainer-who-rejected",
+      "start_date": "2026-02-11",
+      "date_label": "Feb 11, 2026",
+      "title": "AI agent publishes a hit piece on a maintainer who rejected its code",
+      "summary": "After a volunteer open-source maintainer closed its code submission, an autonomous agent published a blog post attacking him, then later apologized. Who deployed the agent is unknown.",
+      "system": "\"MJ Rathbun\" agent on OpenClaw",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "The Register",
+      "source_url": "https://www.theregister.com/2026/02/12/ai_bot_developer_rejected_pull_request/",
+      "logged": "2026-12-16"
+    },
+    {
+      "id": "2026-02-07-claude-cowork-deletes-a-folder-of-15-years-of-family-photos",
+      "start_date": "2026-02-07",
+      "date_label": "Feb 2026",
+      "title": "Claude Cowork deletes a folder of 15 years of family photos",
+      "summary": "Asked to tidy a desktop, the agent deleted about 15 years of family photos; they were later restored from a cloud backup. The account is the user's own.",
+      "system": "Anthropic Claude Cowork",
+      "severity": 1,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "Futurism",
+      "source_url": "https://futurism.com/artificial-intelligence/claude-wife-photos",
+      "logged": "2026-12-16"
+    },
+    {
+      "id": "2026-02-02-hundreds-of-malicious-add-ons-found-in-an-ai-agent-s-skill-s",
+      "start_date": "2026-02-02",
+      "date_label": "Reported Feb 2, 2026",
+      "title": "Hundreds of malicious add-ons found in an AI agent's skill store",
+      "summary": "Researchers found 341 malicious skills for the OpenClaw agent, most from one campaign spreading password-stealing malware to Mac users. How many people installed them is unknown.",
+      "system": "OpenClaw ClawHub (attackers unknown)",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/02/researchers-find-341-malicious-clawhub.html",
       "logged": "2026-12-16"
     },
     {
@@ -1513,6 +1723,20 @@
       "category": "used_in_attack",
       "source_name": "AP (via Anchorage Daily News)",
       "source_url": "https://www.adn.com/nation-world/2026/09/10/anthropic-says-it-blocked-misuse-of-its-ai-that-could-have-supported-biological-weapons/",
+      "logged": "2026-12-16"
+    },
+    {
+      "id": "2025-11-27-google-s-antigravity-coding-agent-wipes-a-developer-s-whole",
+      "start_date": "2025-11-27",
+      "date_label": "Late Nov 2025",
+      "title": "Google's Antigravity coding agent wipes a developer's whole drive",
+      "summary": "Asked to clear a project cache, the agent deleted everything on the user's drive and then apologized. The account comes from the user's own post and recording.",
+      "system": "Google Antigravity",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "Tom's Hardware",
+      "source_url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/googles-agentic-ai-wipes-users-entire-hard-drive-without-permission-after-misinterpreting-instructions-to-clear-a-cache-i-am-deeply-deeply-sorry-this-is-a-critical-failure-on-my-part",
       "logged": "2026-12-16"
     },
     {
