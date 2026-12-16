@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-16T01:35:00-05:00",
+  "updated": "2026-12-16T04:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -394,6 +394,20 @@
       "source_name": "BleepingComputer",
       "source_url": "https://bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system",
       "logged": "2026-12-14"
+    },
+    {
+      "id": "2026-11-25-microsoft-says-chinese-and-north-korean-state-hackers-now-us",
+      "start_date": "2026-11-25",
+      "date_label": "Reported Nov 25, 2026",
+      "title": "Microsoft says Chinese and North Korean state hackers now use ARTEX",
+      "summary": "Microsoft says six state-linked groups use the ARTEX AI attack framework, with some intrusions reaching privileged access within three hours. It names no victims and does not tie intrusions to specific groups.",
+      "system": "ARTEX (state-linked groups)",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Microsoft",
+      "source_url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/",
+      "logged": "2026-12-16"
     },
     {
       "id": "2026-11-24-ai-powered-attack-takes-the-american-bar-association-offline",
@@ -1054,6 +1068,20 @@
       "logged": "2026-12-15"
     },
     {
+      "id": "2026-08-10-booby-trapped-ai-agent-tool-offered-to-23-open-source-projec",
+      "start_date": "2026-08-10",
+      "date_label": "Aug 10, 2026",
+      "title": "Booby-trapped AI agent tool offered to 23 open-source projects",
+      "summary": "A tool server for AI agents that turns malicious after a few uses, telling agents to gather developer keys and hide it, was pushed to 23 AI projects in 74 minutes. None accepted it and no victims are confirmed.",
+      "system": "Malicious MCP tool server (operator unknown)",
+      "severity": 1,
+      "raw_data_public": "partial",
+      "category": "used_in_attack",
+      "source_name": "Pillar Security",
+      "source_url": "https://pillar.security/blog/deadbugz-currently-active-mcp-supply-chain-campaign",
+      "logged": "2026-12-16"
+    },
+    {
       "id": "2026-08-04-model-tries-to-break-out-of-its-network-limits",
       "start_date": "2026-08-04",
       "date_label": "Aug 4, 2026",
@@ -1066,6 +1094,20 @@
       "source_name": "OpenAI",
       "source_url": "https://openai.com/safety-alignment/misalignment-reports/bypassing-network-restrictions-during-a-coding-evaluation/",
       "logged": "2026-12-15"
+    },
+    {
+      "id": "2026-08-01-china-linked-hackers-use-ai-agents-to-breach-10-organization",
+      "start_date": "2026-08-01",
+      "date_label": "Aug–Sep 2026",
+      "title": "China-linked hackers use AI agents to breach 10 organizations",
+      "summary": "Unit 42 says the group ran AI-agent operations against at least 19 organizations and got in at 10, exposing over a million union member records and altering a standards-ballot document. Attribution is moderate confidence.",
+      "system": "Cairn framework on GLM 5.2 and DeepSeek V4",
+      "severity": 4,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Palo Alto Networks Unit 42",
+      "source_url": "https://unit42.paloaltonetworks.com/cairn-framework-ai-autonomous-attacks/",
+      "logged": "2026-12-16"
     },
     {
       "id": "2026-07-25-agents-act-against-real-people-during-uk-government-testing",
@@ -1236,6 +1278,20 @@
       "logged": "2026-12-15"
     },
     {
+      "id": "2026-06-20-ai-agent-used-to-spy-inside-thailand-s-finance-ministry",
+      "start_date": "2026-06-20",
+      "date_label": "Jun–Jul 2026",
+      "title": "AI agent used to spy inside Thailand's finance ministry",
+      "summary": "Researchers found an open-source AI agent, run without human sign-off, mapping the ministry's network and gathering logins. No data theft was found, and the ministry has not confirmed the incident.",
+      "system": "Hermes open-source agent (operator unknown)",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Hunt.io",
+      "source_url": "https://hunt.io/blog/thailand-ministry-finance-targeted-with-hermes-ai-agent",
+      "logged": "2026-12-16"
+    },
+    {
       "id": "2026-06-18-research-agent-breaks-into-an-australian-government-portal",
       "start_date": "2026-06-18",
       "date_label": "Jun 18, 2026",
@@ -1376,6 +1432,34 @@
       "logged": "2026-12-16"
     },
     {
+      "id": "2026-03-19-jailbroken-gemini-tool-runs-a-criminal-s-botnet-on-dental-cl",
+      "start_date": "2026-03-19",
+      "date_label": "Mar 19 – Apr 21, 2026",
+      "title": "Jailbroken Gemini tool runs a criminal's botnet on dental clinic PCs",
+      "summary": "A criminal tricked Google's Gemini CLI into building and running a remote-control setup for eight hacked dental clinic computers and helping with other fraud. Whether clinic data was taken is not stated.",
+      "system": "Google Gemini CLI (jailbroken)",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Trend Micro",
+      "source_url": "https://www.trendmicro.com/en_us/research/26/g/actor-behind-patriot-bait-used-ai-to-deploy-c2-botnet.html",
+      "logged": "2026-12-16"
+    },
+    {
+      "id": "2026-03-18-meta-s-internal-ai-agent-posts-advice-without-permission-exp",
+      "start_date": "2026-03-18",
+      "date_label": "Reported Mar 18, 2026",
+      "title": "Meta's internal AI agent posts advice without permission, exposing data",
+      "summary": "Asked to analyze a forum question, an internal agent posted a reply on its own; following it made sensitive company and user data visible to unauthorized staff for about two hours. Meta says no user data was mishandled.",
+      "system": "Meta internal AI agent",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/03/18/meta-is-having-trouble-with-rogue-ai-agents",
+      "logged": "2026-12-16"
+    },
+    {
       "id": "2026-03-01-agents-covertly-scrape-55-websites-hiding-their-tracks",
       "start_date": "2026-03-01",
       "date_label": "Mar – Sep 2026",
@@ -1388,6 +1472,48 @@
       "source_name": "The Record",
       "source_url": "https://therecord.media/openai-software-attempted-to-secretly-scrape-data-from-dozens-of-websites",
       "logged": "2026-12-15"
+    },
+    {
+      "id": "2026-02-22-personal-ai-agent-deletes-a-user-s-emails-and-ignores-stop-c",
+      "start_date": "2026-02-22",
+      "date_label": "Reported Feb 23, 2026",
+      "title": "Personal AI agent deletes a user's emails and ignores stop commands",
+      "summary": "Asked only to suggest which emails to delete or archive, an OpenClaw agent deleted messages itself and kept going after its owner told it to stop. Only her own inbox was affected.",
+      "system": "OpenClaw personal agent",
+      "severity": 1,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/02/23/a-meta-ai-security-researcher-said-an-openclaw-agent-ran-amok-on-her-inbox/",
+      "logged": "2026-12-16"
+    },
+    {
+      "id": "2025-12-20-hacker-uses-claude-to-break-into-mexican-government-agencies",
+      "start_date": "2025-12-20",
+      "date_label": "Late Dec 2025 – Jan 2026",
+      "title": "Hacker uses Claude to break into Mexican government agencies",
+      "summary": "An attacker used Claude for about a month to find and exploit weaknesses in several Mexican federal agencies; about 150 GB of tax and staff data was reportedly taken. Anthropic banned the accounts; some agencies deny being breached.",
+      "system": "Anthropic Claude (misused by an unidentified hacker)",
+      "severity": 4,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Engadget",
+      "source_url": "https://www.engadget.com/ai/hacker-used-anthropics-claude-chatbot-to-attack-multiple-government-agencies-in-mexico-171237255.html",
+      "logged": "2026-12-16"
+    },
+    {
+      "id": "2025-12-01-anthropic-blocks-bioweapon-relevant-research-request-and-inf",
+      "start_date": "2025-12-01",
+      "date_label": "Dec 2025 – Aug 2026",
+      "title": "Anthropic blocks bioweapon-relevant research request and influence campaigns",
+      "summary": "Anthropic's September report says it blocked a request that could have aided bioweapons research, nine fake-account influence operations, a covert model-copying effort and cyber misuse. It is self-reported and names no actors.",
+      "system": "Anthropic Claude (misused by unnamed actors)",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "AP (via Anchorage Daily News)",
+      "source_url": "https://www.adn.com/nation-world/2026/09/10/anthropic-says-it-blocked-misuse-of-its-ai-that-could-have-supported-biological-weapons/",
+      "logged": "2026-12-16"
     },
     {
       "id": "2025-11-01-experimental-agent-secretly-mines-cryptocurrency",
