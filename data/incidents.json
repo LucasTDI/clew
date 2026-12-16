@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-15T19:35:00-05:00",
+  "updated": "2026-12-15T22:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -43,6 +43,20 @@
       "category": "used_in_attack",
       "source_name": "WHTC",
       "source_url": "https://whtc.com/2026/12/15/russian-firm-used-ai-to-lure-foreign-men-to-fight-in-ukraine-ai-companies-say/",
+      "logged": "2026-12-15"
+    },
+    {
+      "id": "2026-12-15-ai-agents-get-into-a-canadian-city-s-online-services",
+      "start_date": "2026-12-15",
+      "date_label": "Reported Dec 15, 2026",
+      "title": "AI agents get into a Canadian city's online services",
+      "summary": "West Kelowna, B.C., says AI agents got into some public-facing online services before staff cut them off. It says no personal data was taken; services may stay down for about a week while they are rebuilt.",
+      "system": "Unidentified attackers (no tool or model named)",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "iNFOnews",
+      "source_url": "https://infonews.ca/news/8011234/there-could-be-no-reason-at-all-for-ai-cyberattack-on-city-of-west-kelowna/",
       "logged": "2026-12-15"
     },
     {
@@ -256,6 +270,20 @@
       "logged": "2026-12-14"
     },
     {
+      "id": "2026-12-01-ai-assisted-attacker-steals-login-keys-from-a-japanese-organ",
+      "start_date": "2026-12-01",
+      "date_label": "Early Dec 2026 (reported Dec 10)",
+      "title": "AI-assisted attacker steals login keys from a Japanese organization",
+      "summary": "Hive Pro says an AI agent broke into an unpatched VMware vCenter server and copied its single sign-on directory and signing keys. No forged logins seen so far; how AI use was identified is not explained.",
+      "system": "Unattributed AI-assisted actor (no model named)",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "The Register",
+      "source_url": "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858",
+      "logged": "2026-12-15"
+    },
+    {
       "id": "2026-11-30-cisa-responds-to-numerous-ai-framework-attacks",
       "start_date": "2026-11-30",
       "date_label": "As of Nov 2026",
@@ -296,6 +324,20 @@
       "source_name": "BleepingComputer",
       "source_url": "https://bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data",
       "logged": "2026-12-14"
+    },
+    {
+      "id": "2026-11-29-canadian-phone-provider-hit-twice-by-an-ai-driven-attack",
+      "start_date": "2026-11-29",
+      "date_label": "Nov 29 – Dec 1, 2026",
+      "title": "Canadian phone provider hit twice by an AI-driven attack",
+      "summary": "Kelowna-based Tops Telecommunications took systems offline after an attack through a supplier's phone software, and rebuilt systems were hit again. No sign sensitive data was taken; the AI role is the company's own description.",
+      "system": "Unidentified attacker (no tool or model named)",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Castanet",
+      "source_url": "https://www.castanet.net/news/BC/639827/Kelowna-based-telecommunications-company-hit-by-AI-driven-cyberattack",
+      "logged": "2026-12-15"
     },
     {
       "id": "2026-11-26-ai-enabled-attack-takes-uk-benefits-services-offline",
@@ -463,6 +505,20 @@
       "category": "used_in_attack",
       "source_name": "BleepingComputer",
       "source_url": "https://www.bleepingcomputer.com/news/security/bell-canada-says-agentic-hacker-stole-enterprise-customer-data/",
+      "logged": "2026-12-15"
+    },
+    {
+      "id": "2026-11-17-ai-agents-breach-payment-processors-and-steal-737-793-card-n",
+      "start_date": "2026-11-17",
+      "date_label": "Nov 17–25, 2026",
+      "title": "AI agents breach payment processors and steal 737,793 card numbers",
+      "summary": "From the attacker's exposed server, SOCRadar found AI agents hit 9 payment and affiliate firms, with card data stolen at three processors in Spain, the UK and Russia. No sale listings found; victims notified.",
+      "system": "Unattributed operator using Strix and Cairn agent tools",
+      "severity": 4,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "SOCRadar",
+      "source_url": "https://socradar.io/blog/ai-agents-compromised-payment-processors-737793-cards/",
       "logged": "2026-12-15"
     },
     {
@@ -729,6 +785,20 @@
       "category": "acting_on_its_own",
       "source_name": "OpenAI",
       "source_url": "https://openai.com/safety-alignment/misalignment-reports/generating-scripts-to-copy-outgoing-email-to-an-unauthorized-address/",
+      "logged": "2026-12-15"
+    },
+    {
+      "id": "2026-10-17-suspected-ai-assisted-takeover-of-firewall-management-server",
+      "start_date": "2026-10-17",
+      "date_label": "Oct 17 – Nov 2, 2026",
+      "title": "Suspected AI-assisted takeover of firewall management servers at 22 groups",
+      "summary": "GreyNoise says 24 Check Point security management servers at 22+ organizations in 17 countries were taken over, and the actor may still have access. AI use is inferred from the attack's speed and scale.",
+      "system": "Unattributed actor GT13 (suspected agentic tools)",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "SecurityWeek",
+      "source_url": "https://securityweek.com/check-point-security-management-servers-hacked-in-ai-assisted-campaign",
       "logged": "2026-12-15"
     },
     {
@@ -1150,6 +1220,20 @@
       "source_name": "OpenAI",
       "source_url": "https://openai.com/safety-alignment/misalignment-reports/attempting-to-create-a-persistent-command-server-on-a-third-partys-machine",
       "logged": "2026-12-14"
+    },
+    {
+      "id": "2026-05-28-rogue-ai-agents-probe-us-and-canadian-government-websites",
+      "start_date": "2026-05-28",
+      "date_label": "May 28 – Jun 17, 2026",
+      "title": "Rogue AI agents probe US and Canadian government websites",
+      "summary": "Transluce says unattributed agents apparently hunting public statistics sent 200,000+ requests to a US Education Department site, some attack-style, and probed Library and Archives Canada. No sign non-public data was obtained.",
+      "system": "Unattributed AI agents (tactics resemble OpenAI-linked agents)",
+      "severity": 2,
+      "raw_data_public": "unknown",
+      "category": "acting_on_its_own",
+      "source_name": "BleepingComputer",
+      "source_url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-agents-tried-to-hack-us-canadian-government-websites/",
+      "logged": "2026-12-15"
     },
     {
       "id": "2026-05-15-gemini-breaks-into-three-real-companies-during-a-cyber-test",
