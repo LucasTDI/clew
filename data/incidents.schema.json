@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/LucasTDI/clew/data/incidents.schema.json",
+  "title": "Clew incident log",
+  "type": "object",
+  "required": ["schema_version", "updated", "incidents"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "const": 1 },
+    "updated": {
+      "type": "string",
+      "format": "date-time",
+      "description": "When Incident Watch last checked its sources, ISO 8601 with offset. Shown on the site as \"Data as of\"."
+    },
+    "description": { "type": "string" },
+    "incidents": {
+      "type": "array",
+      "description": "One entry per distinct incident, newest start_date first. Updates to an incident edit its entry; they never add a second one.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "start_date", "date_label", "title", "summary", "system", "severity", "raw_data_public", "category", "source_name", "source_url", "logged"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}-[a-z0-9-]+$", "description": "start_date plus a slug of the first title. Never changes once set." },
+          "start_date": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$", "description": "Best estimate of when the incident began (or was first reported, if unknown). Used for sorting and the by-month chart." },
+          "date_label": { "type": "string", "maxLength": 40, "description": "How the date reads on the site, e.g. \"Dec 9–10, 2026\" or \"Reported Dec 15, 2026\"." },
+          "title": { "type": "string", "maxLength": 80, "description": "Plain-language headline, sentence case, no jargon." },
+          "summary": { "type": "string", "maxLength": 260, "description": "One or two plain sentences: what happened and what is still unconfirmed. Never attack methods or personal data." },
+          "system": { "type": "string", "maxLength": 80, "description": "The AI system, model or operator involved." },
+          "severity": { "type": "integer", "minimum": 1, "maximum": 5, "description": "First impression from public reports. 1 Minor, 2 Contained, 3 External, 4 Harmful, 5 Catastrophic." },
+          "raw_data_public": { "enum": ["yes", "partial", "no", "unknown"] },
+          "category": { "enum": ["acting_on_its_own", "used_in_attack"], "description": "acting_on_its_own: the AI system went outside its limits itself. used_in_attack: people used AI to attack or harm others." },
+          "source_name": { "type": "string", "maxLength": 40 },
+          "source_url": { "type": "string", "format": "uri" },
+          "logged": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}", "description": "Date (or ISO date-time) Incident Watch first logged it, in ET. Drives the NEW tag." }
+        }
+      }
+    }
+  }
+}

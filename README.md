@@ -11,6 +11,7 @@ Clew investigates serious incidents in which AI systems act outside their intend
 | [`incident-watch/incident-log.md`](incident-watch/incident-log.md) | Running log of publicly reported AI incidents |
 | [`incident-watch/METHODS.md`](incident-watch/METHODS.md) | How the log is compiled, what it includes, the severity scale and its limitations |
 | [`studies/dsewiki/test-plan.md`](studies/dsewiki/test-plan.md) | Pre-registered test plan for Study 1 (draft, not yet frozen) |
+| [`data/incidents.json`](data/incidents.json) | The incident log as structured data (one entry per incident), updated by Incident Watch; see [`data/README.md`](data/README.md) |
 
 ## Incident watch
 
