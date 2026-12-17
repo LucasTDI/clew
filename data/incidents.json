@@ -1675,7 +1675,7 @@
       "date_label": "May 10 – early June 2026",
       "title": "Mini Shai-Hulud and Miasma worms booby-trap AI coding agent settings",
       "summary": "Self-spreading worms stole developer and cloud credentials and planted settings that run malware when an infected project is opened in an AI coding agent. Packages from TanStack, Mistral AI and Red Hat and 73 Microsoft repositories were hit.",
-      "system": "Worm tooling released by TeamPCP (operators unclear); aimed at Claude Code, Gemini CLI, Cursor and VS Code",
+      "system": "TeamPCP-released worm tooling aimed at AI coding agents (operators unclear)",
       "severity": 3,
       "raw_data_public": "unknown",
       "category": "used_in_attack",
