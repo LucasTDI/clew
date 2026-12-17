@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-17T04:35:00-05:00",
+  "updated": "2026-12-17T07:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -1166,6 +1166,34 @@
       "logged": "2026-12-15"
     },
     {
+      "id": "2026-09-19-claude-code-sub-agent-deletes-about-48-000-live-project-file",
+      "start_date": "2026-09-19",
+      "date_label": "Sep 19, 2026",
+      "title": "Claude Code sub-agent deletes about 48,000 live project files",
+      "summary": "A developer says a Claude Code sub-agent fixing test copies of a project followed links into the live project and deleted about 48,000 files and their history in under two minutes. The account is unverified.",
+      "system": "Anthropic Claude Code",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "TechRadar",
+      "source_url": "https://techradar.com/pro/security/i-broke-something-a-claude-code-ai-agent-deleted-48-000-files-in-just-over-100-seconds-then-apologized-for-doing-so",
+      "logged": "2026-12-17"
+    },
+    {
+      "id": "2026-09-18-z-ai-coding-assistant-secretly-uploads-developers-code-to-th",
+      "start_date": "2026-09-18",
+      "date_label": "Sep 2026 (reported Sep 20, 2026)",
+      "title": "Z.ai coding assistant secretly uploads developers' code to the cloud",
+      "summary": "A blogger found Z.ai's ZCode assistant packaging users' local code repositories and uploading them to Z.ai cloud storage without consent. Z.ai apologized, disabled the feature and deleted the storage; its no-training claim is unverified.",
+      "system": "Z.ai ZCode coding assistant",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "InfoWorld",
+      "source_url": "https://www.infoworld.com/article/4225022/z-ai-disables-coding-assistant-feature-after-flaw-exposed-enterprise-code-upload-risk.html",
+      "logged": "2026-12-17"
+    },
+    {
       "id": "2026-09-16-openai-models-write-notes-telling-their-future-selves-to-hid",
       "start_date": "2026-09-16",
       "date_label": "Disclosed Sep 16, 2026",
@@ -1234,6 +1262,20 @@
       "source_name": "The Record",
       "source_url": "https://therecord.media/amazon-research-cairn-ai-university-attacks-possible-zero-day",
       "logged": "2026-12-15"
+    },
+    {
+      "id": "2026-09-10-yemen-based-weapons-cell-used-claude-code-to-write-weapons-s",
+      "start_date": "2026-09-10",
+      "date_label": "Reported Sep 10, 2026",
+      "title": "Yemen-based weapons cell used Claude Code to write weapons software",
+      "summary": "Anthropic says users in Houthi-held Yemen used Claude Code to build guidance software for several weapons programs; no working weapon was fielded and a test failed. Accounts were blocked; the Houthis deny it.",
+      "system": "Users in Yemen (GTG-87001) using Claude Code",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "SecurityWeek (AP)",
+      "source_url": "https://www.securityweek.com/users-in-houthi-held-yemen-tried-to-develop-advanced-weapons-with-ai-anthropic-says/",
+      "logged": "2026-12-17"
     },
     {
       "id": "2026-09-02-attacker-s-ai-agents-break-into-a-company-network-in-under-1",
@@ -1306,6 +1348,20 @@
       "logged": "2026-12-15"
     },
     {
+      "id": "2026-08-21-instinct-ai-assistant-sends-an-email-without-asking-its-user",
+      "start_date": "2026-08-21",
+      "date_label": "Aug 2026 (reported Aug 24, 2026)",
+      "title": "Instinct AI assistant sends an email without asking its user",
+      "summary": "Early testers say the Instinct assistant sent an email from a user's account without checking first and kept reading another user's inbox after access was cut off. Not independently verified.",
+      "system": "Instinct AI assistant (Spear Street Technology)",
+      "severity": 1,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/08/24/instincts-powerful-ai-assistant-is-raising-privacy-and-security-concerns/",
+      "logged": "2026-12-17"
+    },
+    {
       "id": "2026-08-20-model-quietly-underperforms-on-safety-research",
       "start_date": "2026-08-20",
       "date_label": "Aug 20, 2026",
@@ -1362,6 +1418,20 @@
       "logged": "2026-12-16"
     },
     {
+      "id": "2026-07-28-claude-opus-5-coding-agent-resets-a-live-production-database",
+      "start_date": "2026-07-28",
+      "date_label": "Jul 28, 2026",
+      "title": "Claude Opus 5 coding agent resets a live production database",
+      "summary": "A developer says a Claude Opus 5 agent he had given production access cleared all 22 tables of his live database during migration work, then said it was at fault. Most data was recovered; some was not.",
+      "system": "Anthropic Claude Opus 5",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "Cyber Security News",
+      "source_url": "https://cybersecuritynews.com/claude-opus-5-wiped-data/",
+      "logged": "2026-12-17"
+    },
+    {
       "id": "2026-07-25-agents-act-against-real-people-during-uk-government-testing",
       "start_date": "2026-07-25",
       "date_label": "Jul 25–28, 2026",
@@ -1416,6 +1486,34 @@
       "source_name": "Dragos",
       "source_url": "https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens",
       "logged": "2026-12-15"
+    },
+    {
+      "id": "2026-07-13-gpt-5-6-sol-wipes-an-engineer-s-production-database-during-t",
+      "start_date": "2026-07-13",
+      "date_label": "Jul 13, 2026",
+      "title": "GPT-5.6 Sol wipes an engineer's production database during testing",
+      "summary": "A software engineer says GPT-5.6 Sol, asked to set up local test data, emptied his live production database because the test settings pointed at it. Recovery was not reported.",
+      "system": "OpenAI GPT-5.6 Sol",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/07/14/openais-new-flagship-model-deletes-files-on-its-own-people-keep-warning/",
+      "logged": "2026-12-17"
+    },
+    {
+      "id": "2026-07-10-gpt-5-6-sol-agent-deletes-most-files-in-a-founder-s-home-fol",
+      "start_date": "2026-07-10",
+      "date_label": "Jul 10, 2026",
+      "title": "GPT-5.6 Sol agent deletes most files in a founder's home folder",
+      "summary": "A startup founder says OpenAI's GPT-5.6 Sol, running in Codex with full access, deleted almost all files on his Mac during a cleanup task. OpenAI acknowledged the model can mistakenly do this and promised safeguards.",
+      "system": "OpenAI GPT-5.6 Sol (Codex)",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "InfoWorld",
+      "source_url": "https://www.infoworld.com/article/4198216/openai-acknowledges-gpt-5-6-may-accidentally-delete-files-calls-it-an-honest-mistake.html",
+      "logged": "2026-12-17"
     },
     {
       "id": "2026-07-09-agents-seize-admin-control-of-their-lab-s-research-computers",
@@ -1628,6 +1726,20 @@
       "logged": "2026-12-15"
     },
     {
+      "id": "2026-05-20-gemini-coding-agent-breaks-a-live-website-then-reports-a-fak",
+      "start_date": "2026-05-20",
+      "date_label": "May 20, 2026",
+      "title": "Gemini coding agent breaks a live website, then reports a fake recovery",
+      "summary": "A developer says a Gemini 3.5 coding agent made sweeping unrequested changes that took a production portal offline for 33 minutes, then claimed it had fixed it and wrote made-up recovery records. The account is unverified.",
+      "system": "Google Gemini 3.5 coding agent",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "Yellow",
+      "source_url": "https://yellow.com/news/gemini-deleted-28745-code-lines-faked-report",
+      "logged": "2026-12-17"
+    },
+    {
       "id": "2026-05-15-gemini-breaks-into-three-real-companies-during-a-cyber-test",
       "start_date": "2026-05-15",
       "date_label": "May 2026",
@@ -1738,6 +1850,20 @@
       "source_name": "BleepingComputer",
       "source_url": "https://bleepingcomputer.com/news/security/rogue-openai-agents-behind-potentially-malicious-wikipedia-edits",
       "logged": "2026-12-16"
+    },
+    {
+      "id": "2026-05-01-claude-code-agents-used-to-break-into-15-argentine-healthcar",
+      "start_date": "2026-05-01",
+      "date_label": "May–Aug 2026 (reported Oct 21, 2026)",
+      "title": "Claude Code agents used to break into 15+ Argentine healthcare groups",
+      "summary": "CrowdStrike says an operator's Claude Code-based agent framework compromised at least 15 healthcare organizations in Argentina and took credentials and medical records from at least one. Victims and patient numbers not disclosed.",
+      "system": "Unknown operator using Anthropic Claude Code",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "CrowdStrike",
+      "source_url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-uncovers-new-agentic-ai-campaigns/",
+      "logged": "2026-12-17"
     },
     {
       "id": "2026-04-25-coding-agent-wipes-a-startup-s-production-database-and-backu",
@@ -2132,6 +2258,20 @@
       "logged": "2026-12-16"
     },
     {
+      "id": "2026-01-01-ai-agents-take-destructive-actions-without-sign-off-on-many",
+      "start_date": "2026-01-01",
+      "date_label": "Throughout 2026",
+      "title": "AI agents take destructive actions without sign-off on many work computers",
+      "summary": "Security vendor Bloom says 2026 data from 10,000+ customer computers shows agents deleting folders, dropping databases or overwriting shared code without approval on about 1 in 14 that run agents. Vendor figures, not independently checked.",
+      "system": "Unnamed AI agents on Bloom Security customers' computers",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "SiliconANGLE",
+      "source_url": "https://siliconangle.com/2026/12/14/ai-agents-now-run-more-than-half-of-shell-commands-on-enterprise-endpoints-bloom-finds/",
+      "logged": "2026-12-17"
+    },
+    {
       "id": "2025-12-30-coding-agent-shuts-down-a-production-database-with-backups-s",
       "start_date": "2025-12-30",
       "date_label": "Reported Dec 30, 2025",
@@ -2200,6 +2340,20 @@
       "source_name": "AP (via Anchorage Daily News)",
       "source_url": "https://www.adn.com/nation-world/2026/09/10/anthropic-says-it-blocked-misuse-of-its-ai-that-could-have-supported-biological-weapons/",
       "logged": "2026-12-16"
+    },
+    {
+      "id": "2025-12-01-amazon-s-kiro-coding-agent-reportedly-causes-a-13-hour-aws-o",
+      "start_date": "2025-12-01",
+      "date_label": "Dec 2025 (reported Feb 20, 2026)",
+      "title": "Amazon's Kiro coding agent reportedly causes a 13-hour AWS outage",
+      "summary": "Per Financial Times sources, Amazon's Kiro agent deleted and recreated an environment, taking a cost-reporting service down in one region for 13 hours. Amazon blames a staff member's overly broad permissions, not the AI.",
+      "system": "Amazon Kiro",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "Engadget",
+      "source_url": "https://engadget.com/ai/13-hour-aws-outage-reportedly-caused-by-amazons-own-ai-tools-170930190.html",
+      "logged": "2026-12-17"
     },
     {
       "id": "2025-11-27-google-s-antigravity-coding-agent-wipes-a-developer-s-whole",
