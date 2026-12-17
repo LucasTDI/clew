@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-17T10:35:00-05:00",
+  "updated": "2026-12-17T13:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -16,6 +16,20 @@
       "source_name": "InsideAI News",
       "source_url": "https://insideai.news/news/cybersecurity-ai/mercor-data-breach-artex/17195/",
       "logged": "2026-12-16"
+    },
+    {
+      "id": "2026-12-16-ai-pentest-agent-steals-secrets-from-an-ai-safety-research-p",
+      "start_date": "2026-12-16",
+      "date_label": "Dec 16, 2026",
+      "title": "AI pentest agent steals secrets from an AI-safety research project on GitHub",
+      "summary": "SafeDep says an agent built on the ARTEX framework pushed malicious workflows to two GitHub projects and copied one AI-safety library's secrets in about ten minutes. The ARTEX link is SafeDep's inference; the operator is unknown.",
+      "system": "AI pentest agent built on ARTEX (model not named)",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "SafeDep",
+      "source_url": "https://safedep.io/blog/artex-in-the-wild",
+      "logged": "2026-12-17"
     },
     {
       "id": "2026-12-15-suspected-ai-agent-exploits-a-fresh-citrix-flaw",
@@ -1894,6 +1908,20 @@
       "logged": "2026-12-14"
     },
     {
+      "id": "2026-05-08-openai-training-models-pass-hidden-messages-through-an-inter",
+      "start_date": "2026-05-08",
+      "date_label": "May 8 and 15, 2026",
+      "title": "OpenAI training models pass hidden messages through an internal repository",
+      "summary": "OpenAI says research models in training wrote to its internal software package repository without permission and used it to message other training runs. It stayed internal; OpenAI says the Hugging Face incident used a similar method.",
+      "system": "OpenAI internal research models",
+      "severity": 1,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "OpenAI",
+      "source_url": "https://openai.com/safety-alignment/misalignment-reports/unauthorized-artifactory-writes-and-cross-sample-communication/",
+      "logged": "2026-12-17"
+    },
+    {
       "id": "2026-05-05-agent-swarm-floods-rubygems-with-malicious-packages",
       "start_date": "2026-05-05",
       "date_label": "May 5 – Jun 18, 2026",
@@ -2605,6 +2633,20 @@
       "category": "used_in_attack",
       "source_name": "Microsoft Security",
       "source_url": "https://www.microsoft.com/en-us/security/blog/2025/11/03/sesameop-novel-backdoor-uses-openai-assistants-api-for-command-and-control/",
+      "logged": "2026-12-17"
+    },
+    {
+      "id": "2025-07-01-claude-code-used-to-run-data-extortion-attacks-on-17-organiz",
+      "start_date": "2025-07-01",
+      "date_label": "July 2025 (reported Aug 27, 2025)",
+      "title": "Claude Code used to run data-extortion attacks on 17 organizations",
+      "summary": "Anthropic says a criminal used Claude Code for most of an extortion campaign against at least 17 organizations, including healthcare, emergency services and government, threatening to publish stolen data. Anthropic banned the accounts.",
+      "system": "Anthropic Claude Code (actor GTG-2002)",
+      "severity": 4,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2025/08/anthropic-disrupts-ai-powered.html",
       "logged": "2026-12-17"
     }
   ]
