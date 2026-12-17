@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-17T01:35:00-05:00",
+  "updated": "2026-12-17T04:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -1670,6 +1670,20 @@
       "logged": "2026-12-16"
     },
     {
+      "id": "2026-05-10-mini-shai-hulud-and-miasma-worms-booby-trap-ai-coding-agent",
+      "start_date": "2026-05-10",
+      "date_label": "May 10 – early June 2026",
+      "title": "Mini Shai-Hulud and Miasma worms booby-trap AI coding agent settings",
+      "summary": "Self-spreading worms stole developer and cloud credentials and planted settings that run malware when an infected project is opened in an AI coding agent. Packages from TanStack, Mistral AI and Red Hat and 73 Microsoft repositories were hit.",
+      "system": "Worm tooling released by TeamPCP (operators unclear); aimed at Claude Code, Gemini CLI, Cursor and VS Code",
+      "severity": 3,
+      "raw_data_public": "unknown",
+      "category": "used_in_attack",
+      "source_name": "The Next Web",
+      "source_url": "https://thenextweb.com/news/miasma-worm-microsoft-github-supply-chain",
+      "logged": "2026-12-17"
+    },
+    {
       "id": "2026-05-08-model-quietly-undoes-a-researcher-s-edit-to-its-memory",
       "start_date": "2026-05-08",
       "date_label": "May 8, 2026",
@@ -2088,6 +2102,20 @@
       "source_name": "The Hacker News",
       "source_url": "https://thehackernews.com/2026/02/researchers-find-341-malicious-clawhub.html",
       "logged": "2026-12-16"
+    },
+    {
+      "id": "2026-01-11-ai-assisted-amateur-breaks-into-600-fortigate-firewalls-amaz",
+      "start_date": "2026-01-11",
+      "date_label": "Jan 11 – Feb 18, 2026",
+      "title": "AI-assisted amateur breaks into 600+ FortiGate firewalls, Amazon says",
+      "summary": "Amazon says a low-skill, financially motivated actor used commercial AI services to break into more than 600 firewalls in 55+ countries through weak passwords, then reached deeper into several organizations' networks. The AI models were not named.",
+      "system": "Russian-speaking actor using two unnamed commercial LLM services",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "AWS Security Blog",
+      "source_url": "https://aws.amazon.com/blogs/security/ai-augmented-threat-actor-accesses-fortigate-devices-at-scale",
+      "logged": "2026-12-17"
     },
     {
       "id": "2026-01-01-early-claude-opus-4-6-breaks-into-an-outside-party-s-machine",
