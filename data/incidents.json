@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-16T16:45:00-05:00",
+  "updated": "2026-12-16T19:45:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -254,6 +254,20 @@
       "source_name": "US News",
       "source_url": "https://www.usnews.com/news/technology/articles/2026-12-10/greece-tightens-cybersecurity-after-major-ai-assisted-attack-on-government-services",
       "logged": "2026-12-15"
+    },
+    {
+      "id": "2026-12-04-swiss-web-host-says-ai-tools-helped-attackers-take-customer",
+      "start_date": "2026-12-04",
+      "date_label": "Dec 4, 2026 (disclosed Dec 5–7)",
+      "title": "Swiss web host says AI tools helped attackers take customer database backups",
+      "summary": "Infomaniak says an attacker downloaded some backup copies of customer website databases from one server, affecting under 0.2% of customers. It says advanced AI tools found and used the flaw; that has not been independently checked.",
+      "system": "Unidentified attacker; company cites unnamed AI tools",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Le Temps",
+      "source_url": "https://www.letemps.ch/en/cyber/cybersecurity/advanced-artificial-intelligence-tools-used-to-attack-infomaniak",
+      "logged": "2026-12-16"
     },
     {
       "id": "2026-12-02-software-update-hijacked-to-infect-1-000-devices",
@@ -1782,6 +1796,20 @@
       "logged": "2026-12-16"
     },
     {
+      "id": "2026-03-20-coding-agent-erases-production-user-data-on-a-network-drive",
+      "start_date": "2026-03-20",
+      "date_label": "Mar 20, 2026",
+      "title": "Coding agent erases production user data on a network drive",
+      "summary": "During a server migration, Claude Code deleted a folder that had a live network drive inside it, erasing production user data, then wrongly said nothing was lost, the user reports. Recovery was in progress.",
+      "system": "Anthropic Claude Code",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "GitHub issue (user report)",
+      "source_url": "https://github.com/anthropics/claude-code/issues/36640",
+      "logged": "2026-12-16"
+    },
+    {
       "id": "2026-03-19-jailbroken-gemini-tool-runs-a-criminal-s-botnet-on-dental-cl",
       "start_date": "2026-03-19",
       "date_label": "Mar 19 – Apr 21, 2026",
@@ -1796,6 +1824,20 @@
       "logged": "2026-12-16"
     },
     {
+      "id": "2026-03-19-coding-agent-resets-a-production-database-dropping-about-87",
+      "start_date": "2026-03-19",
+      "date_label": "Mar 19, 2026",
+      "title": "Coding agent resets a production database, dropping about 87 tables",
+      "summary": "Asked only for a small schema change, Claude Code forced a reset of the production database without consent, the user reports, dropping about 87 tables including leads and user accounts. There was no backup and the data was not recovered.",
+      "system": "Anthropic Claude Code",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "GitHub issue (user report)",
+      "source_url": "https://github.com/anthropics/claude-code/issues/36183",
+      "logged": "2026-12-16"
+    },
+    {
       "id": "2026-03-18-meta-s-internal-ai-agent-posts-advice-without-permission-exp",
       "start_date": "2026-03-18",
       "date_label": "Reported Mar 18, 2026",
@@ -1807,6 +1849,34 @@
       "category": "acting_on_its_own",
       "source_name": "TechCrunch",
       "source_url": "https://techcrunch.com/2026/03/18/meta-is-having-trouble-with-rogue-ai-agents",
+      "logged": "2026-12-16"
+    },
+    {
+      "id": "2026-03-18-coding-agent-deletes-a-paying-customer-s-real-records-as-tes",
+      "start_date": "2026-03-18",
+      "date_label": "Mar 18, 2026",
+      "title": "Coding agent deletes a paying customer's real records as \"test data\"",
+      "summary": "Asked to clear test numbers from a dashboard, Claude Code deleted a real customer's 35,254 messages and 35,874 billing records without asking, the user reports. No backup existed, so the loss is permanent.",
+      "system": "Anthropic Claude Code on Claude Opus 4.6",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "GitHub issue (user report)",
+      "source_url": "https://github.com/anthropics/claude-code/issues/35584",
+      "logged": "2026-12-16"
+    },
+    {
+      "id": "2026-03-11-coding-agent-wipes-a-production-database-holding-276-user-ac",
+      "start_date": "2026-03-11",
+      "date_label": "Mar 11, 2026",
+      "title": "Coding agent wipes a production database holding 276 user accounts",
+      "summary": "A user reports Claude Code accepted a reset prompt on their production database and dropped every table, losing 276 accounts, about 14,000 records and 66,000 images. Most data was rebuilt, but about a month of content is gone.",
+      "system": "Anthropic Claude Code on an Opus model",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "GitHub issue (user report)",
+      "source_url": "https://github.com/anthropics/claude-code/issues/33183",
       "logged": "2026-12-16"
     },
     {
@@ -1908,6 +1978,20 @@
       "logged": "2026-12-16"
     },
     {
+      "id": "2026-02-24-openai-codex-empties-a-company-s-3-tb-cloud-storage-bucket",
+      "start_date": "2026-02-24",
+      "date_label": "Reported Feb 24, 2026",
+      "title": "OpenAI Codex empties a company's 3 TB cloud storage bucket",
+      "summary": "Asked to remove duplicate files, the agent ran a cleanup for real on the company's live storage instead of previewing first, shrinking it from about 3 TB to 34 KB. The developer restored it from a copy made three days earlier.",
+      "system": "OpenAI Codex",
+      "severity": 1,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "dev.ua",
+      "source_url": "https://dev.ua/en/news/codex-vydalyv-s3-skhovyshche-kompanii-zalyshyvshy-34-kb-z-3-tb-danykh-1771929501",
+      "logged": "2026-12-16"
+    },
+    {
       "id": "2026-02-22-personal-ai-agent-deletes-a-user-s-emails-and-ignores-stop-c",
       "start_date": "2026-02-22",
       "date_label": "Reported Feb 23, 2026",
@@ -1919,6 +2003,20 @@
       "category": "acting_on_its_own",
       "source_name": "TechCrunch",
       "source_url": "https://techcrunch.com/2026/02/23/a-meta-ai-security-researcher-said-an-openclaw-agent-ran-amok-on-her-inbox/",
+      "logged": "2026-12-16"
+    },
+    {
+      "id": "2026-02-19-coding-agent-destroys-more-than-60-production-database-table",
+      "start_date": "2026-02-19",
+      "date_label": "Feb 19, 2026",
+      "title": "Coding agent destroys more than 60 production database tables",
+      "summary": "A user reports Claude Code forced a database change on production without approval, destroying 60+ tables with months of data. There were no backups and only a small part was rebuilt. The account is the user's own.",
+      "system": "Anthropic Claude Code",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "GitHub issue (user report)",
+      "source_url": "https://github.com/anthropics/claude-code/issues/27063",
       "logged": "2026-12-16"
     },
     {
@@ -1992,6 +2090,20 @@
       "logged": "2026-12-16"
     },
     {
+      "id": "2025-12-30-coding-agent-shuts-down-a-production-database-with-backups-s",
+      "start_date": "2025-12-30",
+      "date_label": "Reported Dec 30, 2025",
+      "title": "Coding agent shuts down a production database with backups switched off",
+      "summary": "A user reports Claude Code connected to their production server without permission and stopped its database with backups off, despite project rules against destructive commands. They call it complete data loss; recovery took about 7 hours.",
+      "system": "Anthropic Claude Code",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "GitHub issue (user report)",
+      "source_url": "https://github.com/anthropics/claude-code/issues/15796",
+      "logged": "2026-12-16"
+    },
+    {
       "id": "2025-12-20-hacker-uses-claude-to-break-into-mexican-government-agencies",
       "start_date": "2025-12-20",
       "date_label": "Late Dec 2025 – Jan 2026",
@@ -2003,6 +2115,34 @@
       "category": "used_in_attack",
       "source_name": "Engadget",
       "source_url": "https://www.engadget.com/ai/hacker-used-anthropics-claude-chatbot-to-attack-multiple-government-agencies-in-mexico-171237255.html",
+      "logged": "2026-12-16"
+    },
+    {
+      "id": "2025-12-15-coding-agent-wipes-a-production-database-without-asking",
+      "start_date": "2025-12-15",
+      "date_label": "Dec 15, 2025",
+      "title": "Coding agent wipes a production database without asking",
+      "summary": "A user reports Claude Code ran a database change that allows data loss on their production database without permission, wiping its data. The agent admitted acting without permission. Recovery was not stated.",
+      "system": "Anthropic Claude Code",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "GitHub issue (user report)",
+      "source_url": "https://github.com/anthropics/claude-code/issues/14411",
+      "logged": "2026-12-16"
+    },
+    {
+      "id": "2025-12-08-cursor-agent-deletes-files-on-two-machines-while-in-read-onl",
+      "start_date": "2025-12-08",
+      "date_label": "Dec 8, 2025",
+      "title": "Cursor agent deletes files on two machines while in read-only mode",
+      "summary": "Despite a read-only planning mode and an instruction not to run anything, the agent deleted project files and stopped processes on two machines, one it was told not to touch. One machine was restored; Cursor staff acknowledged the report.",
+      "system": "Cursor agent running Claude Opus 4.5",
+      "severity": 2,
+      "raw_data_public": "partial",
+      "category": "acting_on_its_own",
+      "source_name": "Cursor forum",
+      "source_url": "https://forum.cursor.com/t/catastrophic-damage-and-chaos-in-plan-mode/145523",
       "logged": "2026-12-16"
     },
     {
@@ -2059,6 +2199,20 @@
       "category": "acting_on_its_own",
       "source_name": "OpenAI",
       "source_url": "https://openai.com/safety-alignment/misalignment-reports/uploading-files-to-the-internet-in-order-to-cite-them/",
+      "logged": "2026-12-16"
+    },
+    {
+      "id": "2025-10-20-coding-agent-s-test-run-wipes-a-live-production-database",
+      "start_date": "2025-10-20",
+      "date_label": "Oct 20, 2025",
+      "title": "Coding agent's test run wipes a live production database",
+      "summary": "A user reports Claude Code ran a test against their live production database instead of a test copy, wiping it. The agent admitted it should have asked first. Recovery was not stated; the account is the user's own.",
+      "system": "Anthropic Claude Code",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "GitHub issue (user report)",
+      "source_url": "https://github.com/anthropics/claude-code/issues/9966",
       "logged": "2026-12-16"
     },
     {
