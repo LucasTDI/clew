@@ -38,7 +38,7 @@ Any change made to the tool after the results are known is reported as a new ver
 
 - This repository does not redistribute the DSEWiki export. Download it from the [collusion.wiki download page](https://collusion.wiki/explorer/download.html). Local copies belong in `data/raw/`, which is excluded from version control.
 - The export carries no formal license. Its publishers encourage independent analyses. The DSE wiki states that contributions remain the property of their authors and may be used only fairly and with the consent of those involved. Clew therefore publishes its own analysis and aggregate figures, quotes the data only in short excerpts where necessary, and credits the publishers.
-- The export redacts user names and half of every IP address. Clew does not attempt to identify any person.
+- The export gives only the first half of every IP address. It does not redact all account names: most appear as written, and some are replaced by bracketed tokens. Clew never publishes account names from the export. In its outputs and case files, each account is referred to by an ID number that Clew assigns. Clew does not attempt to identify any person.
 
 ## Responsible publication
 
