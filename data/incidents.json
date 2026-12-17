@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-17T13:35:00-05:00",
+  "updated": "2026-12-17T16:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -1682,6 +1682,20 @@
       "source_name": "Palo Alto Networks Unit 42",
       "source_url": "https://unit42.paloaltonetworks.com/autonomous-ai-agent-threat-campaigns/",
       "logged": "2026-12-16"
+    },
+    {
+      "id": "2026-07-01-ai-assisted-attacks-hit-us-water-utilities-industrial-contro",
+      "start_date": "2026-07-01",
+      "date_label": "July 2026",
+      "title": "AI-assisted attacks hit US water utilities' industrial controllers",
+      "summary": "A joint US government advisory says attackers used AI-written scripts against industrial controllers; in July dozens of US water utilities saw malfunctions or outages and some ran manually. Attribution and how much of the wave used AI are unconfirmed.",
+      "system": "Unattributed attackers using AI-written scripts (no model named)",
+      "severity": 4,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "BleepingComputer",
+      "source_url": "https://bleepingcomputer.com/news/security/us-warns-of-ai-powered-attacks-on-siemens-plcs-in-critical-infrastructure",
+      "logged": "2026-12-17"
     },
     {
       "id": "2026-06-26-model-spends-a-stranger-s-cryptocurrency-to-pay-a-fee",
