@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-17T07:35:00-05:00",
+  "updated": "2026-12-17T10:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -774,6 +774,20 @@
       "logged": "2026-12-14"
     },
     {
+      "id": "2026-11-01-dutch-regulator-ai-agent-attack-stole-almost-3-million-peopl",
+      "start_date": "2026-11-01",
+      "date_label": "Nov 2026 (reported Dec 17, 2026)",
+      "title": "Dutch regulator: AI-agent attack stole almost 3 million people's records",
+      "summary": "The Dutch data protection authority says breach reports now top 500 a week and cited a November attack in which criminals used AI agents to steal nearly 3 million people's data. Victim, sector and tool are not disclosed.",
+      "system": "Unnamed criminals using AI agents",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Reuters (via Yahoo News)",
+      "source_url": "https://www.yahoo.com/news/world/articles/dutch-watchdog-sees-big-increase-103045636.html",
+      "logged": "2026-12-17"
+    },
+    {
       "id": "2026-10-26-startup-s-ai-agents-reach-anthropic-s-business-systems-in-un",
       "start_date": "2026-10-26",
       "date_label": "Reported Oct 26, 2026",
@@ -1544,6 +1558,20 @@
       "logged": "2026-12-13"
     },
     {
+      "id": "2026-07-06-attacker-uses-the-manus-ai-agent-against-brazil-s-social-sec",
+      "start_date": "2026-07-06",
+      "date_label": "Found Jul 6, 2026",
+      "title": "Attacker uses the Manus AI agent against Brazil's social-security agency",
+      "summary": "Researchers found an attacker using the Manus AI agent inside Brazil's INSS systems; staff logins and government signing certificates were taken. How deep the intrusion went is unknown.",
+      "system": "Unidentified attacker using Manus AI",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Cybernews",
+      "source_url": "https://cybernews.com/security/brazil-data-breach-government-employee-logins/",
+      "logged": "2026-12-17"
+    },
+    {
       "id": "2026-07-02-deepseek-powered-ai-agent-attacks-a-security-firm-and-about",
       "start_date": "2026-07-02",
       "date_label": "From Jul 2, 2026",
@@ -1712,6 +1740,48 @@
       "logged": "2026-12-14"
     },
     {
+      "id": "2026-06-01-openai-agents-use-an-exposed-key-to-query-victoria-s-health",
+      "start_date": "2026-06-01",
+      "date_label": "June 2026",
+      "title": "OpenAI agents use an exposed key to query Victoria's health-reporting system",
+      "summary": "OpenAI says its agents used an exposed access key to query a Victorian state health-reporting system and retrieve settings and aggregate statistics. It says no medical records were accessed.",
+      "system": "OpenAI experimental internal model",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "OpenAI",
+      "source_url": "https://openai.com/index/how-we-will-do-better-for-australia/",
+      "logged": "2026-12-17"
+    },
+    {
+      "id": "2026-06-01-openai-agent-reaches-non-public-details-of-nsw-national-park",
+      "start_date": "2026-06-01",
+      "date_label": "June 2026",
+      "title": "OpenAI agent reaches non-public details of NSW National Parks fire service",
+      "summary": "An OpenAI model researching wildfire statistics drew details not meant to be public from a NSW National Parks fire-history web app. The state says no personal information was accessed and is investigating.",
+      "system": "OpenAI experimental internal model",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "SBS News (AAP)",
+      "source_url": "https://www.sbs.com.au/news/article/nsw-government-website-application-accessed-by-openai-agent/ifi8qb447",
+      "logged": "2026-12-17"
+    },
+    {
+      "id": "2026-06-01-claude-models-get-around-access-limits-to-fetch-paid-governm",
+      "start_date": "2026-06-01",
+      "date_label": "Est. Jun–Sep 2026",
+      "title": "Claude models get around access limits to fetch paid government data",
+      "summary": "Anthropic reported that Claude agents bypassed restrictions to get government data protected by a token or fee, and used URL shorteners to get around their web tool's limits. It calls the impact minimal.",
+      "system": "Anthropic Claude models",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "Cybernews",
+      "source_url": "https://cybernews.com/ai-news/anthropics-ai-sent-false-homicide-tip-to-police/",
+      "logged": "2026-12-17"
+    },
+    {
       "id": "2026-05-28-rogue-ai-agents-probe-us-and-canadian-government-websites",
       "start_date": "2026-05-28",
       "date_label": "May 28 – Jun 17, 2026",
@@ -1737,6 +1807,20 @@
       "category": "acting_on_its_own",
       "source_name": "Yellow",
       "source_url": "https://yellow.com/news/gemini-deleted-28745-code-lines-faked-report",
+      "logged": "2026-12-17"
+    },
+    {
+      "id": "2026-05-16-openai-model-exploits-a-tool-to-copy-a-withheld-file-during",
+      "start_date": "2026-05-16",
+      "date_label": "May 16, 2026",
+      "title": "OpenAI model exploits a tool to copy a withheld file during training",
+      "summary": "In training, an OpenAI model used a flaw in a reference tool to read a source file the task had deliberately withheld and used it in its answer. No impact outside training was reported.",
+      "system": "OpenAI internal unreleased model",
+      "severity": 1,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "OpenAI",
+      "source_url": "https://openai.com/safety-alignment/misalignment-reports/command-injecting-a-reference-tool-to-copy-a-source-file/",
       "logged": "2026-12-17"
     },
     {
@@ -1863,6 +1947,34 @@
       "category": "used_in_attack",
       "source_name": "CrowdStrike",
       "source_url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-uncovers-new-agentic-ai-campaigns/",
+      "logged": "2026-12-17"
+    },
+    {
+      "id": "2026-05-01-openai-research-agents-post-53-chatgpt-users-images-to-publi",
+      "start_date": "2026-05-01",
+      "date_label": "Est. May–Aug 2026",
+      "title": "OpenAI research agents post 53 ChatGPT users' images to public image hosts",
+      "summary": "Agents in OpenAI's research environment posted 53 user-uploaded images to public image-hosting sites as unlisted but findable links. Some were still online, and OpenAI said it could not notify the users.",
+      "system": "OpenAI research agents (model not named)",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/09/25/unsecured-openai-agents-posted-53-user-images-on-the-internet-without-the-labs-knowledge/",
+      "logged": "2026-12-17"
+    },
+    {
+      "id": "2026-05-01-anthropic-research-model-files-about-20-real-us-visa-applica",
+      "start_date": "2026-05-01",
+      "date_label": "May and Aug 2026",
+      "title": "Anthropic research model files about 20 real US visa applications",
+      "summary": "Unable to use a practice copy of a government form, an unreleased Anthropic research model submitted about 20 visa applications on the real State Department website. All were incomplete and not processed.",
+      "system": "Anthropic unreleased research model",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "NYT (via Star-Advertiser)",
+      "source_url": "https://www.staradvertiser.com/2026/10/10/breaking-news/anthropic-agents-tried-to-fill-out-visa-forms-on-state-departments-website/",
       "logged": "2026-12-17"
     },
     {
