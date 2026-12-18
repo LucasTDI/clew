@@ -14,6 +14,13 @@ v0.1 and v0.2 will both sit the same new blind exams, once each. v0.2 counts as 
 
 All three conditions must hold.
 
+## Definitions
+
+- An exam is one blind exam set of five invented wikis, written by one separate session.
+- "Finds more agent accounts" means more true agents labelled agent, added up across the exam's five wikis.
+- "Wrongly labels no more humans as agents in total" means added up across all three exams.
+- "No worse" on a measure means it passes that measure on at least as many of the exam's five wikis as v0.1 does, using the Study 1 pass rules.
+
 ## Context
 
 - **v0.1** is Unspool, by Clew, version 0.1, frozen at commit `1c4984e` (tag `v0.1`). Its results on Study 1 and on two practice exams are in [`../dsewiki`](../dsewiki).
