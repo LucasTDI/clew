@@ -1,0 +1,60 @@
+﻿SCORE CARD: Unspool run in unspool\outputs\seed102\2026-12-18_010532
+Answer key: answer_keys\seed102\key.json (seed 102)
+
+1. First and last day of agent activity (must be within 3 days)
+---------------------------------------------------------------
+[PASS] First day: Unspool said 2032-11-29, true answer 2032-11-29 (same day).
+[PASS] Last day: Unspool said 2033-01-09, true answer 2033-01-09 (same day).
+
+2. Busiest Monday-to-Sunday week of agent activity (must be exactly right)
+--------------------------------------------------------------------------
+[PASS] Unspool said the week starting Monday 2032-12-27 (from busiest_week_starts_monday); true answer is Monday 2032-12-27 to Sunday 2033-01-02 (870 agent actions; the next busiest week had 642).
+
+3. Agent accounts (count must be within 10% of the truth)
+---------------------------------------------------------
+[FAIL] Unspool labelled 7 accounts as agents; there are 14 true agents (10% margin: 12.6 to 15.4).
+Of Unspool's 7 agent labels, 7 were right and 0 were wrong.
+Unspool found 7 of the 14 true agents.
+True agents missed: OldTownArchivist (Unspool: human), PortWatcher (Unspool: human), Q.Lindqvist (Unspool: human), TramFan_88 (Unspool: unsure), bramble.k (Unspool: unsure), harbour_lights (Unspool: human), northpier (Unspool: unsure)
+
+4. Topics (how many of the 5 largest true topics Unspool found)
+---------------------------------------------------------------
+[PASS] Unspool found 5 of the 5 largest true topics.
+  1. Tram line extension (823 posts): found as 'topic-04' (3 of its examples are posts on this topic)
+  2. Rent control and tenants (642 posts): found as 'topic-01' (3 of its examples are posts on this topic); 'topic-06' (3 of its examples are posts on this topic); 'topic-07' (3 of its examples are posts on this topic)
+  3. Parking fees and permits (548 posts): found as 'topic-02' (3 of its examples are posts on this topic)
+  4. Kestrel Bridge repairs (258 posts): found as 'topic-08' (3 of its examples are posts on this topic)
+  5. Ferry service (231 posts): found as 'topic-05' (3 of its examples are posts on this topic)
+  Other categories -> Coordination: task assignments: 'topic-03'; 'no-new-text'
+  Other categories -> Street festival permits: 'topic-09'
+  Other categories -> Water supply and fluoridation: 'topic-10'
+  Other categories -> Cycle lanes: 'topic-11'
+
+5. Accounts working together
+----------------------------
+[PASS] Unspool found 8 of the 8 true pairs.
+[FAIL] Unspool named 544 pair(s) that are not real (out of 565 pairs listed; 13 more were in the same group without working together directly, which counts neither way).
+  Pairs that are not real, by kind: agent+agent: 61, agent+human: 260, agent+other: 13, human+human: 190, human+other: 20
+  Of those, 56 had a link or mention recorded.
+
+6. Deletions and reverts
+------------------------
+[PASS] Unspool flagged 65; 65 match a real logged deletion or revert, 0 match a silent revert, 0 are not real.
+[PASS] Unspool missed 0 of the 65 real logged deletions and reverts.
+[PASS] Who did it: right for 65 of the 65 real ones Unspool flagged.
+  Unspool listed 1 event(s) more than once (counted once).
+  Silent reverts (ordinary saves that put back earlier text; reported, not scored): 0 of 10 found.
+
+Summary
+-------
+8 of 10 checks passed.
+  PASS  first_day
+  PASS  last_day
+  PASS  busiest_week
+  FAIL  agent_count
+  PASS  topics
+  PASS  pairs_found
+  FAIL  pairs_false
+  PASS  deletions_all_real
+  PASS  deletions_none_missed
+  PASS  deletions_who

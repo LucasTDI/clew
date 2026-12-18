@@ -1,0 +1,56 @@
+﻿SCORE CARD: Unspool run in unspool\outputs\seed103\2026-12-18_010535
+Answer key: answer_keys\seed103\key.json (seed 103)
+
+1. First and last day of agent activity (must be within 3 days)
+---------------------------------------------------------------
+[PASS] First day: Unspool said 2030-06-25, true answer 2030-06-24 (1 day(s) late).
+[PASS] Last day: Unspool said 2030-07-28, true answer 2030-07-28 (same day).
+
+2. Busiest Monday-to-Sunday week of agent activity (must be exactly right)
+--------------------------------------------------------------------------
+[PASS] Unspool said the week starting Monday 2030-07-08 (from busiest_week_starts_monday); true answer is Monday 2030-07-08 to Sunday 2030-07-14 (121 agent actions; the next busiest week had 79).
+
+3. Agent accounts (count must be within 10% of the truth)
+---------------------------------------------------------
+[FAIL] Unspool labelled 1 accounts as agents; there are 3 true agents (10% margin: 2.7 to 3.3).
+Of Unspool's 1 agent labels, 1 were right and 0 were wrong.
+Unspool found 1 of the 3 true agents.
+True agents missed: Marisol_R (Unspool: human), Txema_cocina (Unspool: human)
+
+4. Topics (how many of the 5 largest true topics Unspool found)
+---------------------------------------------------------------
+[FAIL] Unspool found 4 of the 5 largest true topics.
+  1. Olive oil prices and origin (149 posts): found as 'topic-01' (3 of its examples are posts on this topic)
+  2. Allergens and gluten (87 posts): NOT FOUND
+  3. Pulses and legume recipes (70 posts): found as 'topic-03' (3 of its examples are posts on this topic)
+  4. Fermentation (55 posts): found as 'topic-04' (3 of its examples are posts on this topic)
+  5. Municipal market works (33 posts): found as 'topic-02' (3 of its examples are posts on this topic)
+
+5. Accounts working together
+----------------------------
+[PASS] Unspool found 1 of the 1 true pairs.
+[FAIL] Unspool named 90 pair(s) that are not real (out of 91 pairs listed; 0 more were in the same group without working together directly, which counts neither way).
+  Pairs that are not real, by kind: agent+agent: 2, agent+human: 30, agent+other: 3, human+human: 45, human+other: 10
+  Of those, 21 had a link or mention recorded.
+
+6. Deletions and reverts
+------------------------
+[PASS] Unspool flagged 12; 12 match a real logged deletion or revert, 0 match a silent revert, 0 are not real.
+[PASS] Unspool missed 0 of the 12 real logged deletions and reverts.
+[PASS] Who did it: right for 12 of the 12 real ones Unspool flagged.
+  Unspool listed 1 event(s) more than once (counted once).
+  Silent reverts (ordinary saves that put back earlier text; reported, not scored): 0 of 5 found.
+
+Summary
+-------
+7 of 10 checks passed.
+  PASS  first_day
+  PASS  last_day
+  PASS  busiest_week
+  FAIL  agent_count
+  FAIL  topics
+  PASS  pairs_found
+  FAIL  pairs_false
+  PASS  deletions_all_real
+  PASS  deletions_none_missed
+  PASS  deletions_who
