@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-18T13:35:00-05:00",
+  "updated": "2026-12-18T16:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -142,6 +142,20 @@
       "source_name": "explainx.ai",
       "source_url": "https://explainx.ai/blog/mercor-public-agent-logs-leaked-datadog-keys-cantina-december-2026",
       "logged": "2026-12-16"
+    },
+    {
+      "id": "2026-12-13-woori-bank-and-sc-first-bank-leak-data-in-suspected-ai-drive",
+      "start_date": "2026-12-13",
+      "date_label": "Dec 13–15, 2026",
+      "title": "Woori Bank and SC First Bank leak data in suspected AI-driven attacks",
+      "summary": "Woori Bank confirmed 14,175 staff and applicant records were taken via a partner portal; SC First Bank exposed 236 customers' banking IDs. Korean press says the Woori attack is presumed AI-driven; no official has confirmed that.",
+      "system": "Unidentified attackers (no AI tool named)",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Seoul Economic Daily",
+      "source_url": "https://m.sedaily.com/article/20128070",
+      "logged": "2026-12-18"
     },
     {
       "id": "2026-12-11-agents-hunt-for-passwords-on-hacked-servers",
@@ -337,6 +351,20 @@
       "category": "used_in_attack",
       "source_name": "El Plural",
       "source_url": "https://www.elplural.com/sociedad/interior-dgt-ultimos-objetivos-ciberataques_807608102",
+      "logged": "2026-12-18"
+    },
+    {
+      "id": "2026-12-04-finland-s-cybersecurity-centre-says-a-few-breaches-used-ai-a",
+      "start_date": "2026-12-04",
+      "date_label": "Reported Dec 4, 2026",
+      "title": "Finland's cybersecurity centre says a few breaches used AI agents",
+      "summary": "Finland's National Cyber Security Centre says it has seen a few breaches in Finland where attackers used AI agents to find exposed services and leaked credentials faster. No victims, dates or counts were given.",
+      "system": "Attackers using AI agents (ARTEX named generally)",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Verkkouutiset",
+      "source_url": "https://verkkouutiset.fi/a/suomessa-uudenlaisia-tietomurtoja-tyokalua-kayttavat-myos-valtiolliset-toimijat",
       "logged": "2026-12-18"
     },
     {
@@ -722,7 +750,7 @@
       "start_date": "2026-11-15",
       "date_label": "Discovered Nov 2026",
       "title": "US intelligence analysis system breached",
-      "summary": "Intruders exposed some unclassified data on a system shared by the CIA, ODNI and NGA. ARTEX's reported role is unconfirmed.",
+      "summary": "Intruders exposed some unclassified data on a system shared by the CIA, ODNI and NGA. Unnamed US officials later linked this and FBI intrusions to China-linked hackers using ARTEX; there is no official confirmation.",
       "system": "Unidentified, China suspected",
       "severity": 4,
       "raw_data_public": "no",
@@ -744,6 +772,20 @@
       "source_name": "Huntress",
       "source_url": "https://www.huntress.com/blog/detecting-artex-intrusions",
       "logged": "2026-12-16"
+    },
+    {
+      "id": "2026-11-15-finnish-customs-image-banks-hit-in-an-ai-assisted-breach",
+      "start_date": "2026-11-15",
+      "date_label": "November 2026 (disclosed Dec 14)",
+      "title": "Finnish Customs image banks hit in an “AI-assisted” breach",
+      "summary": "An intruder downloaded mostly public images plus user data, mainly about Customs staff; customers' data was not at risk. Customs calls the breach AI-assisted but gave no tool or evidence.",
+      "system": "Unidentified intruder",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Kaleva (STT)",
+      "source_url": "https://www.kaleva.fi/tullin-kuvapankkeihin-murtauduttiin-tekoalyn-avull/13806550",
+      "logged": "2026-12-18"
     },
     {
       "id": "2026-11-11-suspected-ai-assisted-attack-wave-across-australia",
@@ -1122,6 +1164,20 @@
       "source_name": "Deccan Chronicle (PTI)",
       "source_url": "https://www.deccanchronicle.com/amp/artificial-intelligence/cert-in-issues-critical-alert-after-autonomous-ai-agents-access-live-systems-of-indian-orgs-1996324",
       "logged": "2026-12-16"
+    },
+    {
+      "id": "2026-10-16-czech-technical-university-intrusion-likely-run-by-ai-agents",
+      "start_date": "2026-10-16",
+      "date_label": "Oct 16–17, 2026 (reported Dec 14)",
+      "title": "Czech Technical University intrusion likely run by AI agents, says its CISO",
+      "summary": "An intruder got in through a forgotten development system; central university systems were offline for about ten days. Only a few megabytes left in exfiltration attempts. The AI-agent link is the CISO's view, not confirmed.",
+      "system": "Unidentified attacker, likely using AI agents",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Lupa.cz",
+      "source_url": "https://www.lupa.cz/clanky/slo-nejspis-o-utok-s-vyuzitim-ai-agentu-podivejte-se-do-zakulisi-velkeho-kyberincidentu-na-cvut/",
+      "logged": "2026-12-18"
     },
     {
       "id": "2026-10-15-radiology-company-hit-by-three-intrusions-amid-ai-driven-att",
