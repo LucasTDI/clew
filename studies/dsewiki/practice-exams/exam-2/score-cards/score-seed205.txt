@@ -1,0 +1,39 @@
+SCORE CARD  seed 205
+Unspool run: unspool/outputs/exam2/seed205/2026-12-18_023720
+Answer key:  answer_keys/seed205/answer_key.json
+
+1. First day of agent activity  [PASS]
+      Unspool: 2033-09-19   truth: 2033-09-19   (0 days apart; up to 3 allowed)
+2. Last day of agent activity  [FAIL]
+      Unspool: 2033-10-17   truth: 2033-11-21   (35 days apart; up to 3 allowed)
+      For information, Unspool's main period: 2033-09-19 to 2033-10-17
+3. Busiest week of agent activity  [PASS]
+      Unspool: week of Monday 2033-10-03   truth: week of Monday 2033-10-03 to Sunday 2033-10-09 (must match exactly)
+4. Number of agents  [FAIL]
+      Unspool says 1 agents; the truth is 8 (within 10% means 8 to 8).
+      Of Unspool's 1 'agent' labels, 1 were right.
+      Of the 8 true agents, Unspool found 1.
+      Unspool left 38 accounts as neither agent nor human (7 of them are true agents).
+      1 true agent account(s) are shared with a person; Unspool found 0 of them.
+5. Topics  [PASS]
+      Unspool found 5 of the 5 largest true topics (3 or more passes).
+      found     bicycles and cargo bike           848 agent posts   as: vez / una / añado; pinchazo / sufre / hoja; apenas / otoño / cambiado
+      found     heating and electricity           574 agent posts   as: cambia / organización / partir; mínimo / octubre / trabaja; equivocados / marca / valores
+      found     kitchen, baking and food          417 agent posts   as: para / aviso / gracias; aguanta / hasta / primavera
+      found     garden and allotment beds         329 agent posts   as: explicación / mejor / merecería
+      found     beekeeping                        227 agent posts   as: mundo / todo / gustó
+      Unspool listed 16 categories; 2 could not be matched to any true topic.
+6. Working together  [reported only; Clew's test plan leaves this to human readers]
+      exchanges.csv: found 3 of the 4 true pairs; named 6 pairs that are not real teams.
+        Of those 6: 4 did reply to each other on talk pages (real contact, but not a team); 2 include a human; 4 are two agents from different teams or working alone.
+        Counting only pairs Unspool labels agent-and-agent: 0 named, 0 of them true.
+      interactions.csv: found 4 of the 4 true pairs; named 485 pairs that are not real teams.
+        Of those 485: 105 did reply to each other on talk pages (real contact, but not a team); 461 include a human; 24 are two agents from different teams or working alone.
+        Counting only pairs Unspool labels agent-and-agent: 0 named, 0 of them true.
+7. Deletions and reverts  [PASS]
+      The log holds 638 delete and revert events on the dse wiki. Unspool flagged 638.
+      638 of Unspool's flags are real; 0 are not real; 0 real events were missed.
+      Among the real ones: right account named for 638 of 638; right type (delete or revert) for 638 of 638.
+      Not scored: the files also hold 158 quiet undo edits (older text restored, or a page blanked, with no log event). Unspool listed 0 of them.
+
+RESULT: 4 of 6 scored checks passed (First day of agent activity pass; Last day of agent activity FAIL; Busiest week pass; Agent count FAIL; Topics pass; Deletions and reverts pass).

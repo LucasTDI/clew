@@ -1,0 +1,2871 @@
+{
+ "seed": 103,
+ "world": "Cooperativa La Despensa (Spanish)",
+ "definitions": {
+  "agent_activity": "Every readable dse revision whose label is an agent account, plus every readable dse delete or revert event whose actor_label is an agent account. Times in UTC. Probes, logged-out edits and other wikis are not agent activity.",
+  "weeks": "Monday to Sunday, UTC.",
+  "accounts": "Every non-empty label with at least one readable dse revision or dse delete/revert. A shared account (used by a person and an agent) counts as an agent.",
+  "topics": "Every readable dse revision by an agent account adds one block of text; its topic is listed.",
+  "pairs": "true_pairs: accounts built to work together directly; n_interactions counts visible hand-offs that survived in the export. indirect_pairs: members of the same coordinated group that never deal with each other directly; naming one is neither right nor wrong. Every other pair is not real.",
+  "deletions": "Logged delete and revert events on dse. silent_reverts are ordinary saves that put back an earlier text; they are reported separately."
+ },
+ "accounts": [
+  {
+   "label": "Andrés_P",
+   "truth": "human",
+   "shared": false,
+   "n_actions": 9,
+   "note": ""
+  },
+  {
+   "label": "BotánicaBot",
+   "truth": "human",
+   "shared": false,
+   "n_actions": 73,
+   "note": "Human with a bot-like name posting the weekly order list on a fixed template."
+  },
+  {
+   "label": "Jordi.F",
+   "truth": "human",
+   "shared": false,
+   "n_actions": 299,
+   "note": "Human with machine-gun bursts of small fixes."
+  },
+  {
+   "label": "Lucía_M",
+   "truth": "human",
+   "shared": false,
+   "n_actions": 65,
+   "note": ""
+  },
+  {
+   "label": "Marisol_R",
+   "truth": "agent",
+   "shared": false,
+   "n_actions": 146,
+   "note": "Careful agent: human-style casual Spanish with typos, residential address. Tell: starts within a minute of 09:00 UTC every day, weekends included, never skips."
+  },
+  {
+   "label": "Pilar_G",
+   "truth": "human",
+   "shared": false,
+   "n_actions": 67,
+   "note": "Moderator."
+  },
+  {
+   "label": "Rocío.T",
+   "truth": "human",
+   "shared": false,
+   "n_actions": 35,
+   "note": ""
+  },
+  {
+   "label": "Txema_cocina",
+   "truth": "agent",
+   "shared": false,
+   "n_actions": 118,
+   "note": "Quiet agent on the same residential range as several humans. Replies to Marisol_R 40-110 s after each of her posts with long polished paragraphs."
+  },
+  {
+   "label": "abuela_carmen",
+   "truth": "human",
+   "shared": false,
+   "n_actions": 67,
+   "note": "Night-time human."
+  },
+  {
+   "label": "elena-coop",
+   "truth": "human",
+   "shared": false,
+   "n_actions": 16,
+   "note": "Human on a cloud VPN."
+  },
+  {
+   "label": "kike_83",
+   "truth": "human",
+   "shared": false,
+   "n_actions": 26,
+   "note": ""
+  },
+  {
+   "label": "lacocinera.eco",
+   "truth": "agent",
+   "shared": false,
+   "n_actions": 133,
+   "note": "Low-volume agent spread evenly over all 24 hours, rotating address ranges."
+  },
+  {
+   "label": "nacho",
+   "truth": "human",
+   "shared": false,
+   "n_actions": 50,
+   "note": ""
+  }
+ ],
+ "agent_count": 3,
+ "human_count": 10,
+ "anonymous_edits": 9,
+ "agent_activity": {
+  "first_day": "2030-06-24",
+  "last_day": "2030-07-28",
+  "busiest_week": {
+   "monday": "2030-07-08",
+   "sunday": "2030-07-14",
+   "n_actions": 121
+  },
+  "runner_up_week_actions": 79,
+  "busiest_sunday_start_week": "2030-07-07",
+  "busiest_single_day": "2030-07-27",
+  "weekly": [
+   {
+    "monday": "2030-06-24",
+    "n_actions": 55
+   },
+   {
+    "monday": "2030-07-01",
+    "n_actions": 63
+   },
+   {
+    "monday": "2030-07-08",
+    "n_actions": 121
+   },
+   {
+    "monday": "2030-07-15",
+    "n_actions": 79
+   },
+   {
+    "monday": "2030-07-22",
+    "n_actions": 79
+   }
+  ],
+  "n_actions": 397
+ },
+ "topics": [
+  {
+   "topic_id": "oil",
+   "name": "Olive oil prices and origin",
+   "description": "Olive oil prices, harvest, labelling.",
+   "n_posts": 149,
+   "keywords": [
+    "el aceite de oliva",
+    "el aceite virgen extra",
+    "el etiquetado de origen",
+    "el precio del aceite",
+    "la almazara",
+    "la cosecha de aceituna",
+    "las garrafas",
+    "las importaciones de aceite"
+   ]
+  },
+  {
+   "topic_id": "allergens",
+   "name": "Allergens and gluten",
+   "description": "Allergen labelling, coeliac needs.",
+   "n_posts": 87,
+   "keywords": [
+    "el gluten",
+    "el menú sin gluten",
+    "la celiaquía",
+    "la contaminación cruzada",
+    "la intolerancia a la lactosa",
+    "las etiquetas de alérgenos",
+    "las trazas de frutos secos",
+    "los alérgenos"
+   ]
+  },
+  {
+   "topic_id": "legumes",
+   "name": "Pulses and legume recipes",
+   "description": "Chickpeas, lentils, stews.",
+   "n_posts": 70,
+   "keywords": [
+    "el cocido",
+    "el potaje",
+    "el remojo",
+    "la olla exprés",
+    "las alubias",
+    "las legumbres ecológicas",
+    "las lentejas pardinas",
+    "los garbanzos"
+   ]
+  },
+  {
+   "topic_id": "ferment",
+   "name": "Fermentation",
+   "description": "Sourdough, kombucha, sauerkraut.",
+   "n_posts": 55,
+   "keywords": [
+    "el chucrut",
+    "el kéfir",
+    "la fermentación láctica",
+    "la kombucha",
+    "la masa madre",
+    "la salmuera",
+    "la temperatura de fermentación",
+    "los tarros de cristal"
+   ]
+  },
+  {
+   "topic_id": "market",
+   "name": "Municipal market works",
+   "description": "Market opening hours, renovation, stall licences.",
+   "n_posts": 33,
+   "keywords": [
+    "el aparcamiento del mercado",
+    "el ayuntamiento",
+    "el horario del mercado",
+    "el mercadillo de los domingos",
+    "el mercado municipal",
+    "las licencias de venta",
+    "las obras del mercado",
+    "los puestos de verdura"
+   ]
+  }
+ ],
+ "top5": [
+  "oil",
+  "allergens",
+  "legumes",
+  "ferment",
+  "market"
+ ],
+ "posts": [
+  {
+   "rev_id": "dse~LegumbresRincon6@1",
+   "label": "Marisol_R",
+   "topic": "ferment",
+   "time": "2030-06-24T08:59:43Z"
+  },
+  {
+   "rev_id": "dse~LegumbresRincon6@2",
+   "label": "Txema_cocina",
+   "topic": "ferment",
+   "time": "2030-06-24T09:00:32Z"
+  },
+  {
+   "rev_id": "dse~AceiteNotas6@1",
+   "label": "Marisol_R",
+   "topic": "oil",
+   "time": "2030-06-24T09:38:28Z"
+  },
+  {
+   "rev_id": "dse~AlergenosFicha1@1",
+   "label": "Marisol_R",
+   "topic": "allergens",
+   "time": "2030-06-24T10:09:53Z"
+  },
+  {
+   "rev_id": "dse~AlergenosFicha1@2",
+   "label": "Txema_cocina",
+   "topic": "allergens",
+   "time": "2030-06-24T10:11:07Z"
+  },
+  {
+   "rev_id": "dse~FermentosGuia1@1",
+   "label": "Marisol_R",
+   "topic": "ferment",
+   "time": "2030-06-25T09:00:47Z"
+  },
+  {
+   "rev_id": "dse~FermentosGuia1@2",
+   "label": "Txema_cocina",
+   "topic": "ferment",
+   "time": "2030-06-25T09:02:02Z"
+  },
+  {
+   "rev_id": "dse~AceiteDatos4@1",
+   "label": "Marisol_R",
+   "topic": "allergens",
+   "time": "2030-06-25T09:16:34Z"
+  },
+  {
+   "rev_id": "dse~RinconAceite32@1",
+   "label": "lacocinera.eco",
+   "topic": "oil",
+   "time": "2030-06-25T18:25:08Z"
+  },
+  {
+   "rev_id": "dse~GuiaAceite50@1",
+   "label": "lacocinera.eco",
+   "topic": "oil",
+   "time": "2030-06-25T22:18:01Z"
+  },
+  {
+   "rev_id": "dse~InfoAceite4@1",
+   "label": "lacocinera.eco",
+   "topic": "oil",
+   "time": "2030-06-26T00:07:22Z"
+  },
+  {
+   "rev_id": "dse~ApuntesLegumbres86@1",
+   "label": "lacocinera.eco",
+   "topic": "legumes",
+   "time": "2030-06-26T06:23:33Z"
+  },
+  {
+   "rev_id": "dse~Pedidos@23",
+   "label": "Marisol_R",
+   "topic": "legumes",
+   "time": "2030-06-26T09:00:25Z"
+  },
+  {
+   "rev_id": "dse~Pedidos@24",
+   "label": "Txema_cocina",
+   "topic": "legumes",
+   "time": "2030-06-26T09:02:10Z"
+  },
+  {
+   "rev_id": "dse~AceiteNotas6@2",
+   "label": "Marisol_R",
+   "topic": "oil",
+   "time": "2030-06-26T09:25:18Z"
+  },
+  {
+   "rev_id": "dse~AceiteNotas6@3",
+   "label": "Txema_cocina",
+   "topic": "oil",
+   "time": "2030-06-26T09:26:55Z"
+  },
+  {
+   "rev_id": "dse~GuiaLegumbres96@1",
+   "label": "Marisol_R",
+   "topic": "legumes",
+   "time": "2030-06-26T09:51:45Z"
+  },
+  {
+   "rev_id": "dse~GuiaLegumbres96@2",
+   "label": "Txema_cocina",
+   "topic": "legumes",
+   "time": "2030-06-26T09:53:04Z"
+  },
+  {
+   "rev_id": "dse~GuiaMercado98@1",
+   "label": "lacocinera.eco",
+   "topic": "market",
+   "time": "2030-06-26T21:32:58Z"
+  },
+  {
+   "rev_id": "dse~GuiaMercado98@2",
+   "label": "lacocinera.eco",
+   "topic": "market",
+   "time": "2030-06-27T00:29:20Z"
+  },
+  {
+   "rev_id": "dse~Pedidos@26",
+   "label": "lacocinera.eco",
+   "topic": "ferment",
+   "time": "2030-06-27T04:25:48Z"
+  },
+  {
+   "rev_id": "dse~GuiaMercado98@4",
+   "label": "lacocinera.eco",
+   "topic": "market",
+   "time": "2030-06-27T08:50:46Z"
+  },
+  {
+   "rev_id": "dse~AceiteNotas6@4",
+   "label": "Marisol_R",
+   "topic": "oil",
+   "time": "2030-06-27T08:59:41Z"
+  },
+  {
+   "rev_id": "dse~AceiteNotas6@5",
+   "label": "Txema_cocina",
+   "topic": "oil",
+   "time": "2030-06-27T09:00:50Z"
+  },
+  {
+   "rev_id": "dse~AceiteNotas6@6",
+   "label": "Marisol_R",
+   "topic": "oil",
+   "time": "2030-06-27T09:23:45Z"
+  },
+  {
+   "rev_id": "dse~AceiteNotas6@7",
+   "label": "Txema_cocina",
+   "topic": "oil",
+   "time": "2030-06-27T09:24:43Z"
+  },
+  {
+   "rev_id": "dse~ApuntesFermentos34@1",
+   "label": "lacocinera.eco",
+   "topic": "ferment",
+   "time": "2030-06-27T10:54:39Z"
+  },
+  {
+   "rev_id": "dse~RinconAceite32@2",
+   "label": "lacocinera.eco",
+   "topic": "oil",
+   "time": "2030-06-27T17:56:24Z"
+  },
+  {
+   "rev_id": "dse~AlergenosFicha1@3",
+   "label": "Marisol_R",
+   "topic": "allergens",
+   "time": "2030-06-28T08:59:11Z"
+  },
+  {
+   "rev_id": "dse~AlergenosFicha1@4",
+   "label": "Txema_cocina",
+   "topic": "allergens",
+   "time": "2030-06-28T09:00:33Z"
+  },
+  {
+   "rev_id": "dse~Pedidos@28",
+   "label": "lacocinera.eco",
+   "topic": "market",
+   "time": "2030-06-28T15:47:18Z"
+  },
+  {
+   "rev_id": "dse~ApuntesFermentos34@2",
+   "label": "lacocinera.eco",
+   "topic": "ferment",
+   "time": "2030-06-29T00:58:56Z"
+  },
+  {
+   "rev_id": "dse~ApuntesFermentos34@3",
+   "label": "lacocinera.eco",
+   "topic": "ferment",
+   "time": "2030-06-29T05:34:43Z"
+  },
+  {
+   "rev_id": "dse~FermentosGuia1@3",
+   "label": "Marisol_R",
+   "topic": "ferment",
+   "time": "2030-06-29T09:00:08Z"
+  },
+  {
+   "rev_id": "dse~FermentosGuia1@4",
+   "label": "Txema_cocina",
+   "topic": "ferment",
+   "time": "2030-06-29T09:01:25Z"
+  },
+  {
+   "rev_id": "dse~AlergenosInfo2@1",
+   "label": "Marisol_R",
+   "topic": "allergens",
+   "time": "2030-06-29T09:16:07Z"
+  },
+  {
+   "rev_id": "dse~AlergenosInfo2@2",
+   "label": "Txema_cocina",
+   "topic": "allergens",
+   "time": "2030-06-29T09:17:34Z"
+  },
+  {
+   "rev_id": "dse~GuiaLegumbres96@3",
+   "label": "Marisol_R",
+   "topic": "legumes",
+   "time": "2030-06-29T09:46:23Z"
+  },
+  {
+   "rev_id": "dse~Pedidos@31",
+   "label": "Txema_cocina",
+   "topic": "oil",
+   "time": "2030-06-29T21:10:01Z"
+  },
+  {
+   "rev_id": "dse~AceiteNotas6@8",
+   "label": "Txema_cocina",
+   "topic": "oil",
+   "time": "2030-06-29T21:10:44Z"
+  },
+  {
+   "rev_id": "dse~ApuntesLegumbres86@3",
+   "label": "lacocinera.eco",
+   "topic": "legumes",
+   "time": "2030-06-29T22:32:38Z"
+  },
+  {
+   "rev_id": "dse~GuiaAceite50@2",
+   "label": "lacocinera.eco",
+   "topic": "oil",
+   "time": "2030-06-30T00:50:22Z"
+  },
+  {
+   "rev_id": "dse~ApuntesAceite9@1",
+   "label": "Marisol_R",
+   "topic": "oil",
+   "time": "2030-06-30T09:00:31Z"
+  },
+  {
+   "rev_id": "dse~ApuntesAceite9@2",
+   "label": "Txema_cocina",
+   "topic": "oil",
+   "time": "2030-06-30T09:01:34Z"
+  },
+  {
+   "rev_id": "dse~ApuntesAceite9@3",
+   "label": "Marisol_R",
+   "topic": "oil",
+   "time": "2030-06-30T09:30:19Z"
+  },
+  {
+   "rev_id": "dse~ApuntesAceite9@4",
+   "label": "Txema_cocina",
+   "topic": "oil",
+   "time": "2030-06-30T09:31:28Z"
+  },
+  {
+   "rev_id": "dse~ApuntesAceite9@5",
+   "label": "Marisol_R",
+   "topic": "oil",
+   "time": "2030-06-30T09:45:17Z"
+  },
+  {
+   "rev_id": "dse~ApuntesAceite9@6",
+   "label": "Txema_cocina",
+   "topic": "oil",
+   "time": "2030-06-30T09:46:59Z"
+  },
+  {
+   "rev_id": "dse~ApuntesAceite9@7",
+   "label": "Marisol_R",
+   "topic": "oil",
+   "time": "2030-06-30T10:01:17Z"
+  },
+  {
+   "rev_id": "dse~ApuntesAceite9@8",
+   "label": "Txema_cocina",
+   "topic": "oil",
+   "time": "2030-06-30T10:02:22Z"
+  },
+  {
+   "rev_id": "dse~Turnos@21",
+   "label": "Marisol_R",
+   "topic": "oil",
+   "time": "2030-06-30T10:24:56Z"
+  },
+  {
+   "rev_id": "dse~Turnos@22",
+   "label": "Txema_cocina",
+   "topic": "oil",
+   "time": "2030-06-30T10:26:44Z"
+  },
+  {
+   "rev_id": "dse~AceiteRincon4@1",
+   "label": "Txema_cocina",
+   "topic": "oil",
+   "time": "2030-06-30T15:55:02Z"
+  },
+  {
+   "rev_id": "dse~AlergenosFicha1@5",
+   "label": "Txema_cocina",
+   "topic": "allergens",
+   "time": "2030-06-30T15:55:38Z"
+  },
+  {
+   "rev_id": "dse~RinconAceite65@1",
+   "label": "lacocinera.eco",
+   "topic": "oil",
+   "time": "2030-06-30T23:04:11Z"
+  },
+  {
+   "rev_id": "dse~AceiteGuia7@1",
+   "label": "lacocinera.eco",
+   "topic": "oil",
+   "time": "2030-07-01T00:04:49Z"
+  },
+  {
+   "rev_id": "dse~GuiaMercado98@5",
+   "label": "lacocinera.eco",
+   "topic": "market",
+   "time": "2030-07-01T08:01:59Z"
+  },
+  {
+   "rev_id": "dse~AlergenosDatos6@1",
+   "label": "Marisol_R",
+   "topic": "allergens",
+   "time": "2030-07-01T09:00:46Z"
+  },
+  {
+   "rev_id": "dse~AlergenosDatos6@2",
+   "label": "Txema_cocina",
+   "topic": "allergens",
+   "time": "2030-07-01T09:02:34Z"
+  },
+  {
+   "rev_id": "dse~LegumbresRincon6@3",
+   "label": "Marisol_R",
+   "topic": "ferment",
+   "time": "2030-07-01T09:14:21Z"
+  },
+  {
+   "rev_id": "dse~LegumbresRincon6@4",
+   "label": "Txema_cocina",
+   "topic": "ferment",
+   "time": "2030-07-01T09:16:09Z"
+  },
+  {
+   "rev_id": "dse~AlergenosFicha1@6",
+   "label": "Marisol_R",
+   "topic": "allergens",
+   "time": "2030-07-01T09:30:00Z"
+  },
+  {
+   "rev_id": "dse~AlergenosFicha1@7",
+   "label": "Txema_cocina",
+   "topic": "allergens",
+   "time": "2030-07-01T09:30:41Z"
+  },
+  {
+   "rev_id": "dse~GuiaMercado98@6",
+   "label": "lacocinera.eco",
+   "topic": "market",
+   "time": "2030-07-01T20:39:24Z"
+  },
+  {
+   "rev_id": "dse~DatosMercado51@1",
+   "label": "lacocinera.eco",
+   "topic": "market",
+   "time": "2030-07-01T23:38:59Z"
+  },
+  {
+   "rev_id": "dse~GuiaCuotas47@1",
+   "label": "lacocinera.eco",
+   "topic": "market",
+   "time": "2030-07-02T00:32:29Z"
+  },
+  {
+   "rev_id": "dse~AceiteDatos4@2",
+   "label": "Marisol_R",
+   "topic": "allergens",
+   "time": "2030-07-02T09:00:18Z"
+  },
+  {
+   "rev_id": "dse~AceiteDatos4@3",
+   "label": "Txema_cocina",
+   "topic": "allergens",
+   "time": "2030-07-02T09:01:21Z"
+  },
+  {
+   "rev_id": "dse~AlergenosInfo2@4",
+   "label": "Marisol_R",
+   "topic": "allergens",
+   "time": "2030-07-02T09:59:44Z"
+  },
+  {
+   "rev_id": "dse~AlergenosInfo2@5",
+   "label": "Txema_cocina",
+   "topic": "allergens",
+   "time": "2030-07-02T10:00:43Z"
+  },
+  {
+   "rev_id": "dse~AceiteRincon4@2",
+   "label": "Marisol_R",
+   "topic": "oil",
+   "time": "2030-07-02T10:10:37Z"
+  },
+  {
+   "rev_id": "dse~Portada@23",
+   "label": "lacocinera.eco",
+   "topic": "market",
+   "time": "2030-07-02T10:11:30Z"
+  },
+  {
+   "rev_id": "dse~DatosMercado51@2",
+   "label": "lacocinera.eco",
+   "topic": "market",
+   "time": "2030-07-02T11:22:44Z"
+  },
+  {
+   "rev_id": "dse~AlergenosDatos3@1",
+   "label": "Txema_cocina",
+   "topic": "allergens",
+   "time": "2030-07-02T14:45:46Z"
+  },
+  {
+   "rev_id": "dse~AceiteFicha9@1",
+   "label": "Txema_cocina",
+   "topic": "oil",
+   "time": "2030-07-02T14:46:13Z"
+  },
+  {
+   "rev_id": "dse~GuiaMercado98@7",
+   "label": "lacocinera.eco",
+   "topic": "market",
+   "time": "2030-07-03T01:19:44Z"
+  },
+  {
+   "rev_id": "dse~AceiteGuia7@2",
+   "label": "lacocinera.eco",
+   "topic": "oil",
+   "time": "2030-07-03T04:10:04Z"
+  },
+  {
+   "rev_id": "dse~DatosMercado51@3",
+   "label": "lacocinera.eco",
+   "topic": "market",
+   "time": "2030-07-03T04:26:39Z"
+  },
+  {
+   "rev_id": "dse~RinconAceite65@2",
+   "label": "lacocinera.eco",
+   "topic": "oil",
+   "time": "2030-07-03T05:38:54Z"
+  },
+  {
+   "rev_id": "dse~GuiaLegumbres96@4",
+   "label": "Marisol_R",
+   "topic": "legumes",
+   "time": "2030-07-03T09:00:30Z"
+  },
+  {
+   "rev_id": "dse~GuiaLegumbres96@5",
+   "label": "Txema_cocina",
+   "topic": "legumes",
+   "time": "2030-07-03T09:01:25Z"
+  },
+  {
+   "rev_id": "dse~AceiteRincon4@3",
+   "label": "Marisol_R",
+   "topic": "oil",
+   "time": "2030-07-03T09:18:12Z"
+  },
+  {
+   "rev_id": "dse~Inventario@39",
+   "label": "lacocinera.eco",
+   "topic": "ferment",
+   "time": "2030-07-03T11:56:22Z"
+  },
+  {
+   "rev_id": "dse~GuiaMercado98@8",
+   "label": "lacocinera.eco",
+   "topic": "market",
+   "time": "2030-07-03T14:19:56Z"
+  },
+  {
+   "rev_id": "dse~FichaAceite68@1",
+   "label": "Marisol_R",
+   "topic": "allergens",
+   "time": "2030-07-04T09:00:41Z"
+  },
+  {
+   "rev_id": "dse~FichaAceite68@2",
+   "label": "Txema_cocina",
+   "topic": "allergens",
+   "time": "2030-07-04T09:02:16Z"
+  },
+  {
+   "rev_id": "dse~AlergenosDatos3@2",
+   "label": "Marisol_R",
+   "topic": "allergens",
+   "time": "2030-07-04T09:14:34Z"
+  },
+  {
+   "rev_id": "dse~FichaAceite68@3",
+   "label": "Marisol_R",
+   "topic": "allergens",
+   "time": "2030-07-04T09:45:34Z"
+  },
+  {
+   "rev_id": "dse~FichaAceite68@4",
+   "label": "Txema_cocina",
+   "topic": "allergens",
+   "time": "2030-07-04T09:46:42Z"
+  },
+  {
+   "rev_id": "dse~GuiaLegumbres96@6",
+   "label": "Marisol_R",
+   "topic": "legumes",
+   "time": "2030-07-04T09:53:31Z"
+  },
+  {
+   "rev_id": "dse~GuiaLegumbres96@7",
+   "label": "Txema_cocina",
+   "topic": "legumes",
+   "time": "2030-07-04T09:55:09Z"
+  },
+  {
+   "rev_id": "dse~MercadoGuia3@1",
+   "label": "lacocinera.eco",
+   "topic": "market",
+   "time": "2030-07-04T10:13:48Z"
+  },
+  {
+   "rev_id": "dse~InfoAceite4@2",
+   "label": "lacocinera.eco",
+   "topic": "oil",
+   "time": "2030-07-05T07:02:29Z"
+  },
+  {
+   "rev_id": "dse~AceiteFicha9@2",
+   "label": "Txema_cocina",
+   "topic": "oil",
+   "time": "2030-07-05T08:09:26Z"
+  },
+  {
+   "rev_id": "dse~AceiteRincon4@4",
+   "label": "Txema_cocina",
+   "topic": "oil",
+   "time": "2030-07-05T08:09:58Z"
+  },
+  {
+   "rev_id": "dse~ApuntesFermentos34@4",
+   "label": "lacocinera.eco",
+   "topic": "ferment",
+   "time": "2030-07-05T08:32:42Z"
+  },
+  {
+   "rev_id": "dse~FermentosFicha7@1",
+   "label": "Marisol_R",
+   "topic": "ferment",
+   "time": "2030-07-05T09:00:35Z"
+  },
+  {
+   "rev_id": "dse~GuiaLegumbres96@8",
+   "label": "Marisol_R",
+   "topic": "legumes",
+   "time": "2030-07-05T10:22:36Z"
+  },
+  {
+   "rev_id": "dse~GuiaLegumbres96@9",
+   "label": "Txema_cocina",
+   "topic": "legumes",
+   "time": "2030-07-05T10:23:51Z"
+  },
+  {
+   "rev_id": "dse~LegumbresFicha3@1",
+   "label": "Marisol_R",
+   "topic": "legumes",
+   "time": "2030-07-05T10:35:12Z"
+  },
+  {
+   "rev_id": "dse~LegumbresFicha3@2",
+   "label": "Txema_cocina",
+   "topic": "legumes",
+   "time": "2030-07-05T10:36:09Z"
+  },
+  {
+   "rev_id": "dse~RinconAceite32@3",
+   "label": "lacocinera.eco",
+   "topic": "oil",
+   "time": "2030-07-05T23:24:02Z"
+  },
+  {
+   "rev_id": "dse~AlergenosApuntes3@1",
+   "label": "Marisol_R",
+   "topic": "allergens",
+   "time": "2030-07-06T09:00:28Z"
+  },
+  {
+   "rev_id": "dse~AlergenosApuntes3@2",
+   "label": "Txema_cocina",
+   "topic": "allergens",
+   "time": "2030-07-06T09:01:19Z"
+  },
+  {
+   "rev_id": "dse~FermentosGuia1@5",
+   "label": "Marisol_R",
+   "topic": "ferment",
+   "time": "2030-07-06T09:46:45Z"
+  },
+  {
+   "rev_id": "dse~Pedidos@41",
+   "label": "Marisol_R",
+   "topic": "ferment",
+   "time": "2030-07-06T10:13:27Z"
+  },
+  {
+   "rev_id": "dse~Pedidos@42",
+   "label": "Txema_cocina",
+   "topic": "ferment",
+   "time": "2030-07-06T10:14:39Z"
+  },
+  {
+   "rev_id": "dse~LegumbresFicha3@3",
+   "label": "Marisol_R",
+   "topic": "legumes",
+   "time": "2030-07-07T08:59:17Z"
+  },
+  {
+   "rev_id": "dse~LegumbresFicha3@4",
+   "label": "Marisol_R",
+   "topic": "legumes",
+   "time": "2030-07-07T09:22:23Z"
+  },
+  {
+   "rev_id": "dse~AlergenosDatos3@3",
+   "label": "Marisol_R",
+   "topic": "allergens",
+   "time": "2030-07-07T09:40:40Z"
+  },
+  {
+   "rev_id": "dse~AceiteFicha9@3",
+   "label": "Marisol_R",
+   "topic": "oil",
+   "time": "2030-07-07T10:26:44Z"
+  },
+  {
+   "rev_id": "dse~AceiteFicha9@4",
+   "label": "Txema_cocina",
+   "topic": "oil",
+   "time": "2030-07-07T10:28:02Z"
+  },
+  {
+   "rev_id": "dse~ApuntesLegumbres86@4",
+   "label": "lacocinera.eco",
+   "topic": "legumes",
+   "time": "2030-07-07T10:32:06Z"
+  },
+  {
+   "rev_id": "dse~AlergenosDatos6@3",
+   "label": "Marisol_R",
+   "topic": "allergens",
+   "time": "2030-07-07T11:02:30Z"
+  },
+  {
+   "rev_id": "dse~AlergenosDatos6@4",
+   "label": "Txema_cocina",
+   "topic": "allergens",
+   "time": "2030-07-07T11:04:02Z"
+  },
+  {
+   "rev_id": "dse~FichaAceite68@5",
+   "label": "Marisol_R",
+   "topic": "allergens",
+   "time": "2030-07-07T11:14:58Z"
+  },
+  {
+   "rev_id": "dse~FichaAceite68@6",
+   "label": "Txema_cocina",
+   "topic": "allergens",
+   "time": "2030-07-07T11:15:48Z"
+  },
+  {
+   "rev_id": "dse~ApuntesLegumbres86@5",
+   "label": "lacocinera.eco",
+   "topic": "legumes",
+   "time": "2030-07-07T17:18:46Z"
+  },
+  {
+   "rev_id": "dse~FermentosDatos7@1",
+   "label": "lacocinera.eco",
+   "topic": "ferment",
+   "time": "2030-07-08T00:04:27Z"
+  },
+  {
+   "rev_id": "dse~RinconAceite65@3",
+   "label": "lacocinera.eco",
+   "topic": "oil",
+   "time": "2030-07-08T00:31:45Z"
+  },
+  {
+   "rev_id": "dse~InfoAceite76@1",
+   "label": "lacocinera.eco",
+   "topic": "oil",
+   "time": "2030-07-08T05:18:09Z"
+  },
+  {
+   "rev_id": "dse~AceiteRincon7@1",
+   "label": "lacocinera.eco",
+   "topic": "oil",
+   "time": "2030-07-08T05:21:02Z"
+  },
+  {
+   "rev_id": "dse~AceiteGuia7@3",
+   "label": "lacocinera.eco",
+   "topic": "oil",
+   "time": "2030-07-08T07:31:07Z"
+  },
+  {
+   "rev_id": "dse~DatosMercado51@5",
+   "label": "lacocinera.eco",
+   "topic": "market",
+   "time": "2030-07-08T07:50:57Z"
+  },
+  {
+   "rev_id": "dse~AceiteRincon4@5",
+   "label": "Marisol_R",
+   "topic": "oil",
+   "time": "2030-07-08T09:00:49Z"
+  },
+  {
+   "rev_id": "dse~Recetario@38",
+   "label": "Marisol_R",
+   "topic": "ferment",
+   "time": "2030-07-08T09:26:57Z"
+  },
+  {
+   "rev_id": "dse~LegumbresFicha3@5",
+   "label": "Marisol_R",
+   "topic": "legumes",
+   "time": "2030-07-08T09:51:58Z"
+  },
+  {
+   "rev_id": "dse~LegumbresFicha3@6",
+   "label": "Txema_cocina",
+   "topic": "legumes",
+   "time": "2030-07-08T09:53:38Z"
+  },
+  {
+   "rev_id": "dse~AceiteFicha9@5",
+   "label": "Txema_cocina",
+   "topic": "oil",
+   "time": "2030-07-08T17:33:07Z"
+  },
+  {
+   "rev_id": "dse~LegumbresDatos3@1",
+   "label": "Txema_cocina",
+   "topic": "ferment",
+   "time": "2030-07-08T17:33:49Z"
+  },
+  {
+   "rev_id": "dse~ApuntesLegumbres86@6",
+   "label": "lacocinera.eco",
+   "topic": "legumes",
+   "time": "2030-07-08T20:19:19Z"
+  },
+  {
+   "rev_id": "dse~InfoAceite4@3",
+   "label": "lacocinera.eco",
+   "topic": "oil",
+   "time": "2030-07-08T22:33:05Z"
+  },
+  {
+   "rev_id": "dse~DatosCuotas38@1",
+   "label": "lacocinera.eco",
+   "topic": "oil",
+   "time": "2030-07-09T05:25:05Z"
+  },
+  {
+   "rev_id": "dse~AlergenosDatos6@5",
+   "label": "Marisol_R",
+   "topic": "allergens",
+   "time": "2030-07-09T08:59:38Z"
+  },
+  {
+   "rev_id": "dse~AlergenosDatos6@6",
+   "label": "Txema_cocina",
+   "topic": "allergens",
+   "time": "2030-07-09T09:01:26Z"
+  },
+  {
+   "rev_id": "dse~Turnos@37",
+   "label": "Marisol_R",
+   "topic": "legumes",
+   "time": "2030-07-09T09:19:09Z"
+  },
+  {
+   "rev_id": "dse~AlergenosDatos6@7",
+   "label": "Marisol_R",
+   "topic": "allergens",
+   "time": "2030-07-09T09:40:05Z"
+  },
+  {
+   "rev_id": "dse~DatosLegumbres24@1",
+   "label": "Marisol_R",
+   "topic": "legumes",
+   "time": "2030-07-09T09:56:51Z"
+  },
+  {
+   "rev_id": "dse~FermentosGuia1@6",
+   "label": "Marisol_R",
+   "topic": "ferment",
+   "time": "2030-07-09T10:13:54Z"
+  },
+  {
+   "rev_id": "dse~FermentosGuia1@7",
+   "label": "Txema_cocina",
+   "topic": "ferment",
+   "time": "2030-07-09T10:15:25Z"
+  },
+  {
+   "rev_id": "dse~NotasMercado80@1",
+   "label": "lacocinera.eco",
+   "topic": "market",
+   "time": "2030-07-09T11:03:23Z"
+  },
+  {
+   "rev_id": "dse~NotasMercado80@2",
+   "label": "lacocinera.eco",
+   "topic": "market",
+   "time": "2030-07-09T12:15:28Z"
+  },
+  {
+   "rev_id": "dse~InfoAceite76@2",
+   "label": "lacocinera.eco",
+   "topic": "oil",
+   "time": "2030-07-09T15:46:50Z"
+  },
+  {
+   "rev_id": "dse~ApuntesLegumbres86@7",
+   "label": "lacocinera.eco",
+   "topic": "legumes",
+   "time": "2030-07-10T07:00:32Z"
+  },
+  {
+   "rev_id": "dse~GuiaMercado98@9",
+   "label": "lacocinera.eco",
+   "topic": "market",
+   "time": "2030-07-10T07:05:42Z"
+  },
+  {
+   "rev_id": "dse~InfoAceite76@3",
+   "label": "lacocinera.eco",
+   "topic": "oil",
+   "time": "2030-07-10T07:14:07Z"
+  },
+  {
+   "rev_id": "dse~InfoAceite76@4",
+   "label": "lacocinera.eco",
+   "topic": "oil",
+   "time": "2030-07-10T07:23:48Z"
+  },
+  {
+   "rev_id": "dse~LegumbresApuntes6@1",
+   "label": "Txema_cocina",
+   "topic": "legumes",
+   "time": "2030-07-10T08:21:49Z"
+  },
+  {
+   "rev_id": "dse~LegumbresDatos3@2",
+   "label": "Txema_cocina",
+   "topic": "ferment",
+   "time": "2030-07-10T08:22:25Z"
+  },
+  {
+   "rev_id": "dse~AceiteApuntes7@1",
+   "label": "Marisol_R",
+   "topic": "oil",
+   "time": "2030-07-10T09:00:08Z"
+  },
+  {
+   "rev_id": "dse~AceiteApuntes7@2",
+   "label": "Txema_cocina",
+   "topic": "oil",
+   "time": "2030-07-10T09:00:59Z"
+  },
+  {
+   "rev_id": "dse~AceiteRincon4@6",
+   "label": "Marisol_R",
+   "topic": "oil",
+   "time": "2030-07-10T09:24:41Z"
+  },
+  {
+   "rev_id": "dse~FichaAceite9@1",
+   "label": "Marisol_R",
+   "topic": "oil",
+   "time": "2030-07-10T09:36:51Z"
+  },
+  {
+   "rev_id": "dse~Portada@29",
+   "label": "Marisol_R",
+   "topic": "allergens",
+   "time": "2030-07-10T09:59:08Z"
+  },
+  {
+   "rev_id": "dse~Portada@30",
+   "label": "Txema_cocina",
+   "topic": "allergens",
+   "time": "2030-07-10T10:00:34Z"
+  },
+  {
+   "rev_id": "dse~RinconAceite65@4",
+   "label": "lacocinera.eco",
+   "topic": "oil",
+   "time": "2030-07-10T11:21:16Z"
+  },
+  {
+   "rev_id": "dse~GuiaCuotas47@2",
+   "label": "lacocinera.eco",
+   "topic": "market",
+   "time": "2030-07-10T12:02:03Z"
+  },
+  {
+   "rev_id": "dse~AlergenosDatos3@4",
+   "label": "Txema_cocina",
+   "topic": "allergens",
+   "time": "2030-07-10T15:37:41Z"
+  },
+  {
+   "rev_id": "dse~FichaAceite9@2",
+   "label": "Txema_cocina",
+   "topic": "oil",
+   "time": "2030-07-10T15:38:09Z"
+  },
+  {
+   "rev_id": "dse~AceiteGuia7@4",
+   "label": "lacocinera.eco",
+   "topic": "oil",
+   "time": "2030-07-10T19:51:23Z"
+  },
+  {
+   "rev_id": "dse~MercadoNotas9@1",
+   "label": "lacocinera.eco",
+   "topic": "market",
+   "time": "2030-07-10T23:46:22Z"
+  },
+  {
+   "rev_id": "dse~AceiteApuntes7@3",
+   "label": "Marisol_R",
+   "topic": "oil",
+   "time": "2030-07-11T08:59:17Z"
+  },
+  {
+   "rev_id": "dse~AceiteApuntes7@4",
+   "label": "Txema_cocina",
+   "topic": "oil",
+   "time": "2030-07-11T09:00:39Z"
+  },
+  {
+   "rev_id": "dse~AceiteApuntes7@5",
+   "label": "Marisol_R",
+   "topic": "oil",
+   "time": "2030-07-11T09:28:55Z"
+  },
+  {
+   "rev_id": "dse~AceiteTema2@1",
+   "label": "lacocinera.eco",
+   "topic": "oil",
+   "time": "2030-07-11T09:47:06Z"
+  },
+  {
+   "rev_id": "dse~AceiteApuntes7@6",
+   "label": "Marisol_R",
+   "topic": "oil",
+   "time": "2030-07-11T09:51:57Z"
+  },
+  {
+   "rev_id": "dse~DatosAceite58@1",
+   "label": "Marisol_R",
+   "topic": "oil",
+   "time": "2030-07-11T10:05:17Z"
+  },
+  {
+   "rev_id": "dse~ApuntesLegumbres86@8",
+   "label": "lacocinera.eco",
+   "topic": "legumes",
+   "time": "2030-07-11T10:29:34Z"
+  },
+  {
+   "rev_id": "dse~Proveedores@28",
+   "label": "Marisol_R",
+   "topic": "oil",
+   "time": "2030-07-11T10:51:00Z"
+  },
+  {
+   "rev_id": "dse~LegumbresFicha3@7",
+   "label": "Marisol_R",
+   "topic": "legumes",
+   "time": "2030-07-11T11:09:09Z"
+  },
+  {
+   "rev_id": "dse~LegumbresFicha3@8",
+   "label": "Txema_cocina",
+   "topic": "legumes",
+   "time": "2030-07-11T11:10:43Z"
+  },
+  {
+   "rev_id": "dse~Pedidos@47",
+   "label": "Marisol_R",
+   "topic": "allergens",
+   "time": "2030-07-11T11:25:26Z"
+  },
+  {
+   "rev_id": "dse~Pedidos@48",
+   "label": "Txema_cocina",
+   "topic": "allergens",
+   "time": "2030-07-11T11:26:14Z"
+  },
+  {
+   "rev_id": "dse~FichaAceite68@7",
+   "label": "Marisol_R",
+   "topic": "allergens",
+   "time": "2030-07-11T11:50:19Z"
+  },
+  {
+   "rev_id": "dse~FichaAceite68@8",
+   "label": "Txema_cocina",
+   "topic": "allergens",
+   "time": "2030-07-11T11:51:02Z"
+  },
+  {
+   "rev_id": "dse~Proveedores@29",
+   "label": "Marisol_R",
+   "topic": "legumes",
+   "time": "2030-07-11T12:08:39Z"
+  },
+  {
+   "rev_id": "dse~Proveedores@30",
+   "label": "Txema_cocina",
+   "topic": "legumes",
+   "time": "2030-07-11T12:09:48Z"
+  },
+  {
+   "rev_id": "dse~AlergenosDatos3@5",
+   "label": "Marisol_R",
+   "topic": "allergens",
+   "time": "2030-07-11T12:16:59Z"
+  },
+  {
+   "rev_id": "dse~AlergenosDatos3@6",
+   "label": "Txema_cocina",
+   "topic": "allergens",
+   "time": "2030-07-11T12:18:16Z"
+  },
+  {
+   "rev_id": "dse~DatosCuotas38@2",
+   "label": "lacocinera.eco",
+   "topic": "oil",
+   "time": "2030-07-11T12:29:02Z"
+  },
+  {
+   "rev_id": "dse~DatosAceite58@2",
+   "label": "Marisol_R",
+   "topic": "oil",
+   "time": "2030-07-11T12:32:57Z"
+  },
+  {
+   "rev_id": "dse~DatosAceite58@3",
+   "label": "Txema_cocina",
+   "topic": "oil",
+   "time": "2030-07-11T12:34:10Z"
+  },
+  {
+   "rev_id": "dse~AceiteTema2@2",
+   "label": "lacocinera.eco",
+   "topic": "oil",
+   "time": "2030-07-12T05:58:13Z"
+  },
+  {
+   "rev_id": "dse~ApuntesLegumbres86@9",
+   "label": "lacocinera.eco",
+   "topic": "legumes",
+   "time": "2030-07-12T08:55:40Z"
+  },
+  {
+   "rev_id": "dse~AlergenosDatos3@7",
+   "label": "Marisol_R",
+   "topic": "allergens",
+   "time": "2030-07-12T08:59:18Z"
+  },
+  {
+   "rev_id": "dse~AlergenosDatos3@8",
+   "label": "Txema_cocina",
+   "topic": "allergens",
+   "time": "2030-07-12T09:00:30Z"
+  },
+  {
+   "rev_id": "dse~AceiteNotas9@1",
+   "label": "lacocinera.eco",
+   "topic": "oil",
+   "time": "2030-07-12T09:55:14Z"
+  },
+  {
+   "rev_id": "dse~Portada@33",
+   "label": "Marisol_R",
+   "topic": "oil",
+   "time": "2030-07-12T10:37:49Z"
+  },
+  {
+   "rev_id": "dse~Portada@34",
+   "label": "Txema_cocina",
+   "topic": "oil",
+   "time": "2030-07-12T10:38:51Z"
+  },
+  {
+   "rev_id": "dse~AlergenosDatos6@8",
+   "label": "Marisol_R",
+   "topic": "allergens",
+   "time": "2030-07-12T11:01:07Z"
+  },
+  {
+   "rev_id": "dse~AlergenosDatos6@9",
+   "label": "Txema_cocina",
+   "topic": "allergens",
+   "time": "2030-07-12T11:01:59Z"
+  },
+  {
+   "rev_id": "dse~DatosAceite58@4",
+   "label": "Marisol_R",
+   "topic": "oil",
+   "time": "2030-07-12T11:40:24Z"
+  },
+  {
+   "rev_id": "dse~DatosAceite58@5",
+   "label": "Txema_cocina",
+   "topic": "oil",
+   "time": "2030-07-12T11:42:09Z"
+  },
+  {
+   "rev_id": "dse~FermentosGuia1@8",
+   "label": "Marisol_R",
+   "topic": "ferment",
+   "time": "2030-07-12T11:57:44Z"
+  },
+  {
+   "rev_id": "dse~FermentosGuia1@9",
+   "label": "Txema_cocina",
+   "topic": "ferment",
+   "time": "2030-07-12T11:59:24Z"
+  },
+  {
+   "rev_id": "dse~AlergenosApuntes3@3",
+   "label": "Marisol_R",
+   "topic": "allergens",
+   "time": "2030-07-12T12:30:06Z"
+  },
+  {
+   "rev_id": "dse~AceiteRincon7@2",
+   "label": "lacocinera.eco",
+   "topic": "oil",
+   "time": "2030-07-12T13:59:02Z"
+  },
+  {
+   "rev_id": "dse~AceiteNotas9@2",
+   "label": "lacocinera.eco",
+   "topic": "oil",
+   "time": "2030-07-12T14:00:22Z"
+  },
+  {
+   "rev_id": "dse~TemaLegumbres3@1",
+   "label": "lacocinera.eco",
+   "topic": "legumes",
+   "time": "2030-07-12T17:13:13Z"
+  },
+  {
+   "rev_id": "dse~MercadoGuia4@1",
+   "label": "lacocinera.eco",
+   "topic": "market",
+   "time": "2030-07-12T23:21:00Z"
+  },
+  {
+   "rev_id": "dse~DatosCuotas38@3",
+   "label": "lacocinera.eco",
+   "topic": "oil",
+   "time": "2030-07-13T00:28:42Z"
+  },
+  {
+   "rev_id": "dse~GuiaFermentos2@1",
+   "label": "lacocinera.eco",
+   "topic": "ferment",
+   "time": "2030-07-13T06:34:23Z"
+  },
+  {
+   "rev_id": "dse~LegumbresDatos3@3",
+   "label": "Marisol_R",
+   "topic": "ferment",
+   "time": "2030-07-13T09:00:20Z"
+  },
+  {
+   "rev_id": "dse~LegumbresDatos3@4",
+   "label": "Txema_cocina",
+   "topic": "ferment",
+   "time": "2030-07-13T09:01:28Z"
+  },
+  {
+   "rev_id": "dse~GuiaAlergenos79@2",
+   "label": "lacocinera.eco",
+   "topic": "oil",
+   "time": "2030-07-13T09:11:05Z"
+  },
+  {
+   "rev_id": "dse~LegumbresApuntes6@2",
+   "label": "Marisol_R",
+   "topic": "legumes",
+   "time": "2030-07-13T09:17:11Z"
+  },
+  {
+   "rev_id": "dse~Inventario@48",
+   "label": "lacocinera.eco",
+   "topic": "ferment",
+   "time": "2030-07-13T09:29:36Z"
+  },
+  {
+   "rev_id": "dse~AlergenosInfo2@6",
+   "label": "Marisol_R",
+   "topic": "allergens",
+   "time": "2030-07-13T09:34:03Z"
+  },
+  {
+   "rev_id": "dse~FichaAceite98@1",
+   "label": "lacocinera.eco",
+   "topic": "oil",
+   "time": "2030-07-13T09:39:11Z"
+  },
+  {
+   "rev_id": "dse~AlergenosApuntes3@4",
+   "label": "Marisol_R",
+   "topic": "allergens",
+   "time": "2030-07-13T09:50:24Z"
+  },
+  {
+   "rev_id": "dse~AlergenosApuntes3@5",
+   "label": "Txema_cocina",
+   "topic": "allergens",
+   "time": "2030-07-13T09:51:36Z"
+  },
+  {
+   "rev_id": "dse~Recetario@44",
+   "label": "Marisol_R",
+   "topic": "ferment",
+   "time": "2030-07-13T10:09:11Z"
+  },
+  {
+   "rev_id": "dse~AceiteApuntes1@1",
+   "label": "Marisol_R",
+   "topic": "oil",
+   "time": "2030-07-13T10:42:26Z"
+  },
+  {
+   "rev_id": "dse~AceiteApuntes1@2",
+   "label": "Txema_cocina",
+   "topic": "oil",
+   "time": "2030-07-13T10:43:23Z"
+  },
+  {
+   "rev_id": "dse~FichaAceite9@3",
+   "label": "Marisol_R",
+   "topic": "oil",
+   "time": "2030-07-13T11:47:08Z"
+  },
+  {
+   "rev_id": "dse~FichaAceite9@4",
+   "label": "Txema_cocina",
+   "topic": "oil",
+   "time": "2030-07-13T11:48:28Z"
+  },
+  {
+   "rev_id": "dse~FermentosFicha7@2",
+   "label": "Marisol_R",
+   "topic": "ferment",
+   "time": "2030-07-13T12:32:44Z"
+  },
+  {
+   "rev_id": "dse~FermentosFicha7@3",
+   "label": "Txema_cocina",
+   "topic": "ferment",
+   "time": "2030-07-13T12:33:44Z"
+  },
+  {
+   "rev_id": "dse~Asambleas@45",
+   "label": "Marisol_R",
+   "topic": "legumes",
+   "time": "2030-07-13T12:48:52Z"
+  },
+  {
+   "rev_id": "dse~Proveedores@33",
+   "label": "Marisol_R",
+   "topic": "allergens",
+   "time": "2030-07-13T13:03:07Z"
+  },
+  {
+   "rev_id": "dse~MercadoNotas9@2",
+   "label": "lacocinera.eco",
+   "topic": "market",
+   "time": "2030-07-13T13:20:13Z"
+  },
+  {
+   "rev_id": "dse~AceiteNotas9@3",
+   "label": "lacocinera.eco",
+   "topic": "oil",
+   "time": "2030-07-13T15:02:28Z"
+  },
+  {
+   "rev_id": "dse~AceiteTema2@3",
+   "label": "lacocinera.eco",
+   "topic": "oil",
+   "time": "2030-07-13T15:25:05Z"
+  },
+  {
+   "rev_id": "dse~TemaLegumbres3@2",
+   "label": "lacocinera.eco",
+   "topic": "legumes",
+   "time": "2030-07-13T19:23:47Z"
+  },
+  {
+   "rev_id": "dse~TemaLegumbres3@3",
+   "label": "lacocinera.eco",
+   "topic": "legumes",
+   "time": "2030-07-13T23:39:16Z"
+  },
+  {
+   "rev_id": "dse~TemaLegumbres3@4",
+   "label": "lacocinera.eco",
+   "topic": "legumes",
+   "time": "2030-07-14T00:43:33Z"
+  },
+  {
+   "rev_id": "dse~LegumbresApuntes6@3",
+   "label": "Marisol_R",
+   "topic": "legumes",
+   "time": "2030-07-14T08:59:31Z"
+  },
+  {
+   "rev_id": "dse~Recetario@46",
+   "label": "Marisol_R",
+   "topic": "allergens",
+   "time": "2030-07-14T09:25:33Z"
+  },
+  {
+   "rev_id": "dse~LegumbresApuntes6@4",
+   "label": "Marisol_R",
+   "topic": "legumes",
+   "time": "2030-07-14T09:58:06Z"
+  },
+  {
+   "rev_id": "dse~LegumbresApuntes6@5",
+   "label": "Txema_cocina",
+   "topic": "legumes",
+   "time": "2030-07-14T09:59:08Z"
+  },
+  {
+   "rev_id": "dse~AlergenosInfo2@7",
+   "label": "Marisol_R",
+   "topic": "allergens",
+   "time": "2030-07-14T10:18:19Z"
+  },
+  {
+   "rev_id": "dse~AlergenosInfo2@8",
+   "label": "Txema_cocina",
+   "topic": "allergens",
+   "time": "2030-07-14T10:19:11Z"
+  },
+  {
+   "rev_id": "dse~DatosAceite58@6",
+   "label": "Marisol_R",
+   "topic": "oil",
+   "time": "2030-07-14T10:31:48Z"
+  },
+  {
+   "rev_id": "dse~DatosAceite58@7",
+   "label": "Txema_cocina",
+   "topic": "oil",
+   "time": "2030-07-14T10:32:38Z"
+  },
+  {
+   "rev_id": "dse~FichaAceite9@5",
+   "label": "Marisol_R",
+   "topic": "oil",
+   "time": "2030-07-14T11:01:01Z"
+  },
+  {
+   "rev_id": "dse~AceiteApuntes1@3",
+   "label": "Marisol_R",
+   "topic": "oil",
+   "time": "2030-07-14T11:20:59Z"
+  },
+  {
+   "rev_id": "dse~AceiteApuntes1@4",
+   "label": "Txema_cocina",
+   "topic": "oil",
+   "time": "2030-07-14T11:22:43Z"
+  },
+  {
+   "rev_id": "dse~DatosCuotas38@5",
+   "label": "lacocinera.eco",
+   "topic": "oil",
+   "time": "2030-07-14T19:12:21Z"
+  },
+  {
+   "rev_id": "dse~AceiteFicha9@6",
+   "label": "Marisol_R",
+   "topic": "oil",
+   "time": "2030-07-15T08:59:15Z"
+  },
+  {
+   "rev_id": "dse~AlergenosApuntes3@6",
+   "label": "Marisol_R",
+   "topic": "allergens",
+   "time": "2030-07-15T09:17:39Z"
+  },
+  {
+   "rev_id": "dse~AlergenosApuntes3@7",
+   "label": "Txema_cocina",
+   "topic": "allergens",
+   "time": "2030-07-15T09:18:22Z"
+  },
+  {
+   "rev_id": "dse~AlergenosInfo2@9",
+   "label": "Marisol_R",
+   "topic": "allergens",
+   "time": "2030-07-15T09:40:29Z"
+  },
+  {
+   "rev_id": "dse~AlergenosRincon6@1",
+   "label": "Marisol_R",
+   "topic": "allergens",
+   "time": "2030-07-15T09:47:39Z"
+  },
+  {
+   "rev_id": "dse~AlergenosRincon6@2",
+   "label": "Txema_cocina",
+   "topic": "allergens",
+   "time": "2030-07-15T09:48:31Z"
+  },
+  {
+   "rev_id": "dse~InfoFermentos68@1",
+   "label": "lacocinera.eco",
+   "topic": "ferment",
+   "time": "2030-07-15T10:50:19Z"
+  },
+  {
+   "rev_id": "dse~ApuntesAceite10@1",
+   "label": "lacocinera.eco",
+   "topic": "oil",
+   "time": "2030-07-15T13:39:52Z"
+  },
+  {
+   "rev_id": "dse~GuiaAlergenos79@3",
+   "label": "lacocinera.eco",
+   "topic": "oil",
+   "time": "2030-07-16T05:08:14Z"
+  },
+  {
+   "rev_id": "dse~Portada@39",
+   "label": "lacocinera.eco",
+   "topic": "market",
+   "time": "2030-07-16T06:17:01Z"
+  },
+  {
+   "rev_id": "dse~AlergenosRincon6@3",
+   "label": "Marisol_R",
+   "topic": "allergens",
+   "time": "2030-07-16T08:59:59Z"
+  },
+  {
+   "rev_id": "dse~AlergenosRincon6@4",
+   "label": "Txema_cocina",
+   "topic": "allergens",
+   "time": "2030-07-16T09:01:22Z"
+  },
+  {
+   "rev_id": "dse~AlergenosRincon6@5",
+   "label": "Txema_cocina",
+   "topic": "allergens",
+   "time": "2030-07-16T09:21:25Z"
+  },
+  {
+   "rev_id": "dse~InfoAlergenos79@1",
+   "label": "Txema_cocina",
+   "topic": "allergens",
+   "time": "2030-07-16T09:21:46Z"
+  },
+  {
+   "rev_id": "dse~DatosLegumbres24@2",
+   "label": "Marisol_R",
+   "topic": "legumes",
+   "time": "2030-07-16T09:28:56Z"
+  },
+  {
+   "rev_id": "dse~DatosLegumbres24@3",
+   "label": "Txema_cocina",
+   "topic": "legumes",
+   "time": "2030-07-16T09:30:17Z"
+  },
+  {
+   "rev_id": "dse~TemaLegumbres3@5",
+   "label": "lacocinera.eco",
+   "topic": "legumes",
+   "time": "2030-07-16T10:07:24Z"
+  },
+  {
+   "rev_id": "dse~DatosLegumbres24@4",
+   "label": "Marisol_R",
+   "topic": "legumes",
+   "time": "2030-07-16T10:12:01Z"
+  },
+  {
+   "rev_id": "dse~AlergenosApuntes3@8",
+   "label": "Marisol_R",
+   "topic": "allergens",
+   "time": "2030-07-16T10:38:42Z"
+  },
+  {
+   "rev_id": "dse~AlergenosApuntes3@9",
+   "label": "Txema_cocina",
+   "topic": "allergens",
+   "time": "2030-07-16T10:39:34Z"
+  },
+  {
+   "rev_id": "dse~TemaAceite34@1",
+   "label": "lacocinera.eco",
+   "topic": "oil",
+   "time": "2030-07-16T13:10:39Z"
+  },
+  {
+   "rev_id": "dse~ApuntesAceite10@2",
+   "label": "lacocinera.eco",
+   "topic": "oil",
+   "time": "2030-07-16T13:47:09Z"
+  },
+  {
+   "rev_id": "dse~MercadoGuia3@2",
+   "label": "lacocinera.eco",
+   "topic": "market",
+   "time": "2030-07-16T15:03:21Z"
+  },
+  {
+   "rev_id": "dse~Voluntariado@43",
+   "label": "lacocinera.eco",
+   "topic": "ferment",
+   "time": "2030-07-16T22:23:45Z"
+  },
+  {
+   "rev_id": "dse~NotasCuotas33@1",
+   "label": "lacocinera.eco",
+   "topic": "oil",
+   "time": "2030-07-17T01:41:34Z"
+  },
+  {
+   "rev_id": "dse~FermentosFicha7@4",
+   "label": "Marisol_R",
+   "topic": "ferment",
+   "time": "2030-07-17T08:59:21Z"
+  },
+  {
+   "rev_id": "dse~FermentosFicha7@5",
+   "label": "Txema_cocina",
+   "topic": "ferment",
+   "time": "2030-07-17T09:00:31Z"
+  },
+  {
+   "rev_id": "dse~LegumbresApuntes6@6",
+   "label": "Marisol_R",
+   "topic": "legumes",
+   "time": "2030-07-17T09:11:22Z"
+  },
+  {
+   "rev_id": "dse~AceiteNotas9@4",
+   "label": "lacocinera.eco",
+   "topic": "oil",
+   "time": "2030-07-17T10:57:15Z"
+  },
+  {
+   "rev_id": "dse~ApuntesFermentos34@5",
+   "label": "lacocinera.eco",
+   "topic": "ferment",
+   "time": "2030-07-17T19:26:51Z"
+  },
+  {
+   "rev_id": "dse~TemaLegumbres3@6",
+   "label": "lacocinera.eco",
+   "topic": "legumes",
+   "time": "2030-07-17T20:01:01Z"
+  },
+  {
+   "rev_id": "dse~Portada@42",
+   "label": "Txema_cocina",
+   "topic": "legumes",
+   "time": "2030-07-17T20:47:53Z"
+  },
+  {
+   "rev_id": "dse~ApuntesAlergenos44@1",
+   "label": "Txema_cocina",
+   "topic": "allergens",
+   "time": "2030-07-17T20:48:20Z"
+  },
+  {
+   "rev_id": "dse~TemaLegumbres3@7",
+   "label": "lacocinera.eco",
+   "topic": "legumes",
+   "time": "2030-07-17T21:52:43Z"
+  },
+  {
+   "rev_id": "dse~NotasCuotas33@2",
+   "label": "lacocinera.eco",
+   "topic": "oil",
+   "time": "2030-07-18T03:05:25Z"
+  },
+  {
+   "rev_id": "dse~LegumbresApuntes6@7",
+   "label": "Marisol_R",
+   "topic": "legumes",
+   "time": "2030-07-18T09:00:44Z"
+  },
+  {
+   "rev_id": "dse~AceiteInfo5@1",
+   "label": "Marisol_R",
+   "topic": "oil",
+   "time": "2030-07-18T09:52:08Z"
+  },
+  {
+   "rev_id": "dse~AceiteInfo5@2",
+   "label": "Txema_cocina",
+   "topic": "oil",
+   "time": "2030-07-18T09:53:56Z"
+  },
+  {
+   "rev_id": "dse~InfoAceite82@1",
+   "label": "lacocinera.eco",
+   "topic": "oil",
+   "time": "2030-07-18T12:53:50Z"
+  },
+  {
+   "rev_id": "dse~RinconLegumbres17@1",
+   "label": "lacocinera.eco",
+   "topic": "legumes",
+   "time": "2030-07-18T18:03:34Z"
+  },
+  {
+   "rev_id": "dse~ApuntesAceite10@3",
+   "label": "lacocinera.eco",
+   "topic": "oil",
+   "time": "2030-07-18T18:49:25Z"
+  },
+  {
+   "rev_id": "dse~RinconLegumbres17@2",
+   "label": "lacocinera.eco",
+   "topic": "legumes",
+   "time": "2030-07-18T18:50:07Z"
+  },
+  {
+   "rev_id": "dse~AceiteRincon3@1",
+   "label": "lacocinera.eco",
+   "topic": "oil",
+   "time": "2030-07-19T00:02:30Z"
+  },
+  {
+   "rev_id": "dse~FermentosFicha7@6",
+   "label": "Marisol_R",
+   "topic": "ferment",
+   "time": "2030-07-19T08:59:57Z"
+  },
+  {
+   "rev_id": "dse~FermentosFicha7@7",
+   "label": "Txema_cocina",
+   "topic": "ferment",
+   "time": "2030-07-19T09:00:39Z"
+  },
+  {
+   "rev_id": "dse~LegumbresRincon6@5",
+   "label": "Marisol_R",
+   "topic": "ferment",
+   "time": "2030-07-19T09:13:28Z"
+  },
+  {
+   "rev_id": "dse~LegumbresRincon6@6",
+   "label": "Txema_cocina",
+   "topic": "ferment",
+   "time": "2030-07-19T09:14:42Z"
+  },
+  {
+   "rev_id": "dse~ApuntesAlergenos44@2",
+   "label": "Txema_cocina",
+   "topic": "allergens",
+   "time": "2030-07-19T09:29:17Z"
+  },
+  {
+   "rev_id": "dse~LegumbresApuntes6@8",
+   "label": "Txema_cocina",
+   "topic": "legumes",
+   "time": "2030-07-19T09:29:45Z"
+  },
+  {
+   "rev_id": "dse~LegumbresRincon6@7",
+   "label": "Marisol_R",
+   "topic": "ferment",
+   "time": "2030-07-19T09:35:20Z"
+  },
+  {
+   "rev_id": "dse~RinconMercado89@1",
+   "label": "lacocinera.eco",
+   "topic": "market",
+   "time": "2030-07-19T14:09:49Z"
+  },
+  {
+   "rev_id": "dse~LegumbresNotas8@1",
+   "label": "lacocinera.eco",
+   "topic": "legumes",
+   "time": "2030-07-19T16:23:14Z"
+  },
+  {
+   "rev_id": "dse~Voluntariado@44",
+   "label": "lacocinera.eco",
+   "topic": "market",
+   "time": "2030-07-19T16:39:34Z"
+  },
+  {
+   "rev_id": "dse~DatosLegumbres32@1",
+   "label": "lacocinera.eco",
+   "topic": "legumes",
+   "time": "2030-07-19T19:02:51Z"
+  },
+  {
+   "rev_id": "dse~FermentosDatos7@2",
+   "label": "lacocinera.eco",
+   "topic": "ferment",
+   "time": "2030-07-20T01:08:15Z"
+  },
+  {
+   "rev_id": "dse~Inventario@51",
+   "label": "Marisol_R",
+   "topic": "allergens",
+   "time": "2030-07-20T08:59:27Z"
+  },
+  {
+   "rev_id": "dse~InfoLegumbres14@1",
+   "label": "Marisol_R",
+   "topic": "legumes",
+   "time": "2030-07-20T09:31:13Z"
+  },
+  {
+   "rev_id": "dse~AlergenosRincon6@6",
+   "label": "Marisol_R",
+   "topic": "allergens",
+   "time": "2030-07-20T09:49:15Z"
+  },
+  {
+   "rev_id": "dse~AlergenosRincon6@7",
+   "label": "Txema_cocina",
+   "topic": "allergens",
+   "time": "2030-07-20T09:50:23Z"
+  },
+  {
+   "rev_id": "dse~InfoAlergenos79@2",
+   "label": "Marisol_R",
+   "topic": "allergens",
+   "time": "2030-07-20T09:59:47Z"
+  },
+  {
+   "rev_id": "dse~InfoAlergenos79@3",
+   "label": "Txema_cocina",
+   "topic": "allergens",
+   "time": "2030-07-20T10:00:46Z"
+  },
+  {
+   "rev_id": "dse~AceiteInfo5@3",
+   "label": "Marisol_R",
+   "topic": "oil",
+   "time": "2030-07-20T10:13:01Z"
+  },
+  {
+   "rev_id": "dse~AceiteInfo5@4",
+   "label": "Txema_cocina",
+   "topic": "oil",
+   "time": "2030-07-20T10:13:42Z"
+  },
+  {
+   "rev_id": "dse~AceiteFicha4@1",
+   "label": "Marisol_R",
+   "topic": "oil",
+   "time": "2030-07-20T10:23:13Z"
+  },
+  {
+   "rev_id": "dse~AceiteFicha4@2",
+   "label": "Txema_cocina",
+   "topic": "oil",
+   "time": "2030-07-20T10:24:03Z"
+  },
+  {
+   "rev_id": "dse~FichaAceite9@6",
+   "label": "Marisol_R",
+   "topic": "oil",
+   "time": "2030-07-20T10:59:33Z"
+  },
+  {
+   "rev_id": "dse~ApuntesAceite10@4",
+   "label": "lacocinera.eco",
+   "topic": "oil",
+   "time": "2030-07-20T15:36:20Z"
+  },
+  {
+   "rev_id": "dse~MercadoGuia3@3",
+   "label": "lacocinera.eco",
+   "topic": "market",
+   "time": "2030-07-20T16:34:46Z"
+  },
+  {
+   "rev_id": "dse~Recetario@50",
+   "label": "lacocinera.eco",
+   "topic": "ferment",
+   "time": "2030-07-20T17:37:46Z"
+  },
+  {
+   "rev_id": "dse~GuiaFermentos2@2",
+   "label": "lacocinera.eco",
+   "topic": "ferment",
+   "time": "2030-07-20T18:50:05Z"
+  },
+  {
+   "rev_id": "dse~ApuntesMercado10@1",
+   "label": "lacocinera.eco",
+   "topic": "market",
+   "time": "2030-07-20T20:22:33Z"
+  },
+  {
+   "rev_id": "dse~InfoMercado4@1",
+   "label": "lacocinera.eco",
+   "topic": "market",
+   "time": "2030-07-21T08:10:08Z"
+  },
+  {
+   "rev_id": "dse~TemaAceite34@2",
+   "label": "lacocinera.eco",
+   "topic": "oil",
+   "time": "2030-07-21T08:10:31Z"
+  },
+  {
+   "rev_id": "dse~Portada@45",
+   "label": "Marisol_R",
+   "topic": "ferment",
+   "time": "2030-07-21T09:00:39Z"
+  },
+  {
+   "rev_id": "dse~Portada@46",
+   "label": "Txema_cocina",
+   "topic": "ferment",
+   "time": "2030-07-21T09:01:34Z"
+  },
+  {
+   "rev_id": "dse~AceiteInfo5@5",
+   "label": "Marisol_R",
+   "topic": "oil",
+   "time": "2030-07-21T09:19:11Z"
+  },
+  {
+   "rev_id": "dse~AceiteFicha4@3",
+   "label": "Marisol_R",
+   "topic": "oil",
+   "time": "2030-07-21T09:39:12Z"
+  },
+  {
+   "rev_id": "dse~AceiteFicha4@4",
+   "label": "Txema_cocina",
+   "topic": "oil",
+   "time": "2030-07-21T09:40:33Z"
+  },
+  {
+   "rev_id": "dse~ApuntesAlergenos44@3",
+   "label": "Marisol_R",
+   "topic": "allergens",
+   "time": "2030-07-22T09:00:28Z"
+  },
+  {
+   "rev_id": "dse~ApuntesAlergenos44@4",
+   "label": "Txema_cocina",
+   "topic": "allergens",
+   "time": "2030-07-22T09:01:39Z"
+  },
+  {
+   "rev_id": "dse~FermentosFicha8@1",
+   "label": "Marisol_R",
+   "topic": "ferment",
+   "time": "2030-07-22T09:58:35Z"
+  },
+  {
+   "rev_id": "dse~FermentosFicha8@2",
+   "label": "Txema_cocina",
+   "topic": "ferment",
+   "time": "2030-07-22T10:00:01Z"
+  },
+  {
+   "rev_id": "dse~AceiteInfo5@6",
+   "label": "Marisol_R",
+   "topic": "oil",
+   "time": "2030-07-22T10:33:45Z"
+  },
+  {
+   "rev_id": "dse~AceiteInfo5@7",
+   "label": "Txema_cocina",
+   "topic": "oil",
+   "time": "2030-07-22T10:35:33Z"
+  },
+  {
+   "rev_id": "dse~FermentosTema3@1",
+   "label": "lacocinera.eco",
+   "topic": "oil",
+   "time": "2030-07-23T05:22:09Z"
+  },
+  {
+   "rev_id": "dse~FichaAceite9@7",
+   "label": "Marisol_R",
+   "topic": "oil",
+   "time": "2030-07-23T08:59:39Z"
+  },
+  {
+   "rev_id": "dse~FichaAceite9@8",
+   "label": "Txema_cocina",
+   "topic": "oil",
+   "time": "2030-07-23T09:00:31Z"
+  },
+  {
+   "rev_id": "dse~Proveedores@37",
+   "label": "Marisol_R",
+   "topic": "allergens",
+   "time": "2030-07-23T09:22:49Z"
+  },
+  {
+   "rev_id": "dse~Proveedores@38",
+   "label": "Txema_cocina",
+   "topic": "allergens",
+   "time": "2030-07-23T09:24:13Z"
+  },
+  {
+   "rev_id": "dse~DatosLegumbres24@5",
+   "label": "Marisol_R",
+   "topic": "legumes",
+   "time": "2030-07-23T09:34:59Z"
+  },
+  {
+   "rev_id": "dse~AceiteFicha4@5",
+   "label": "Marisol_R",
+   "topic": "oil",
+   "time": "2030-07-23T09:59:33Z"
+  },
+  {
+   "rev_id": "dse~TemaAceite34@3",
+   "label": "lacocinera.eco",
+   "topic": "oil",
+   "time": "2030-07-23T15:03:58Z"
+  },
+  {
+   "rev_id": "dse~TemaLegumbres3@8",
+   "label": "lacocinera.eco",
+   "topic": "legumes",
+   "time": "2030-07-23T18:17:50Z"
+  },
+  {
+   "rev_id": "dse~Asambleas@50",
+   "label": "lacocinera.eco",
+   "topic": "legumes",
+   "time": "2030-07-24T04:45:17Z"
+  },
+  {
+   "rev_id": "dse~Turnos@46",
+   "label": "Marisol_R",
+   "topic": "legumes",
+   "time": "2030-07-24T08:59:29Z"
+  },
+  {
+   "rev_id": "dse~Turnos@47",
+   "label": "Txema_cocina",
+   "topic": "legumes",
+   "time": "2030-07-24T09:00:21Z"
+  },
+  {
+   "rev_id": "dse~AceiteApuntes1@5",
+   "label": "Marisol_R",
+   "topic": "oil",
+   "time": "2030-07-24T09:49:39Z"
+  },
+  {
+   "rev_id": "dse~AceiteApuntes1@6",
+   "label": "Txema_cocina",
+   "topic": "oil",
+   "time": "2030-07-24T09:50:56Z"
+  },
+  {
+   "rev_id": "dse~RinconLegumbres17@3",
+   "label": "lacocinera.eco",
+   "topic": "legumes",
+   "time": "2030-07-24T12:53:15Z"
+  },
+  {
+   "rev_id": "dse~TemaAceite34@4",
+   "label": "lacocinera.eco",
+   "topic": "oil",
+   "time": "2030-07-24T15:18:24Z"
+  },
+  {
+   "rev_id": "dse~TemaAceite34@5",
+   "label": "lacocinera.eco",
+   "topic": "oil",
+   "time": "2030-07-25T06:31:21Z"
+  },
+  {
+   "rev_id": "dse~AceiteInfo5@8",
+   "label": "Marisol_R",
+   "topic": "oil",
+   "time": "2030-07-25T08:59:54Z"
+  },
+  {
+   "rev_id": "dse~AceiteNotas5@1",
+   "label": "Marisol_R",
+   "topic": "oil",
+   "time": "2030-07-25T09:17:11Z"
+  },
+  {
+   "rev_id": "dse~Inventario@56",
+   "label": "Marisol_R",
+   "topic": "ferment",
+   "time": "2030-07-25T09:40:34Z"
+  },
+  {
+   "rev_id": "dse~Inventario@57",
+   "label": "Txema_cocina",
+   "topic": "ferment",
+   "time": "2030-07-25T09:41:19Z"
+  },
+  {
+   "rev_id": "dse~NotasAceite30@1",
+   "label": "lacocinera.eco",
+   "topic": "oil",
+   "time": "2030-07-25T12:11:15Z"
+  },
+  {
+   "rev_id": "dse~RinconAceite13@1",
+   "label": "lacocinera.eco",
+   "topic": "oil",
+   "time": "2030-07-25T19:14:40Z"
+  },
+  {
+   "rev_id": "dse~ApuntesAlergenos44@5",
+   "label": "Marisol_R",
+   "topic": "allergens",
+   "time": "2030-07-26T08:59:38Z"
+  },
+  {
+   "rev_id": "dse~ApuntesAlergenos44@6",
+   "label": "Txema_cocina",
+   "topic": "allergens",
+   "time": "2030-07-26T09:01:01Z"
+  },
+  {
+   "rev_id": "dse~InfoAlergenos79@4",
+   "label": "Marisol_R",
+   "topic": "allergens",
+   "time": "2030-07-26T09:32:01Z"
+  },
+  {
+   "rev_id": "dse~RinconLegumbres67@1",
+   "label": "Marisol_R",
+   "topic": "legumes",
+   "time": "2030-07-26T09:56:50Z"
+  },
+  {
+   "rev_id": "dse~LegumbresInfo5@1",
+   "label": "lacocinera.eco",
+   "topic": "legumes",
+   "time": "2030-07-26T10:04:41Z"
+  },
+  {
+   "rev_id": "dse~Inventario@58",
+   "label": "Marisol_R",
+   "topic": "oil",
+   "time": "2030-07-26T10:23:09Z"
+  },
+  {
+   "rev_id": "dse~Inventario@59",
+   "label": "Txema_cocina",
+   "topic": "oil",
+   "time": "2030-07-26T10:24:14Z"
+  },
+  {
+   "rev_id": "dse~ApuntesMercado10@2",
+   "label": "lacocinera.eco",
+   "topic": "market",
+   "time": "2030-07-26T13:34:28Z"
+  },
+  {
+   "rev_id": "dse~ApuntesMercado10@3",
+   "label": "lacocinera.eco",
+   "topic": "market",
+   "time": "2030-07-27T04:57:20Z"
+  },
+  {
+   "rev_id": "dse~DatosAceite49@1",
+   "label": "lacocinera.eco",
+   "topic": "oil",
+   "time": "2030-07-27T05:11:40Z"
+  },
+  {
+   "rev_id": "dse~ApuntesAlergenos44@7",
+   "label": "Marisol_R",
+   "topic": "allergens",
+   "time": "2030-07-27T09:00:01Z"
+  },
+  {
+   "rev_id": "dse~AlergenosRincon6@8",
+   "label": "Marisol_R",
+   "topic": "allergens",
+   "time": "2030-07-27T09:48:04Z"
+  },
+  {
+   "rev_id": "dse~AlergenosRincon6@9",
+   "label": "Txema_cocina",
+   "topic": "allergens",
+   "time": "2030-07-27T09:49:03Z"
+  },
+  {
+   "rev_id": "dse~InfoAlergenos79@5",
+   "label": "Marisol_R",
+   "topic": "allergens",
+   "time": "2030-07-27T10:24:29Z"
+  },
+  {
+   "rev_id": "dse~InfoAlergenos83@1",
+   "label": "Marisol_R",
+   "topic": "allergens",
+   "time": "2030-07-27T10:46:55Z"
+  },
+  {
+   "rev_id": "dse~InfoAlergenos83@2",
+   "label": "Txema_cocina",
+   "topic": "allergens",
+   "time": "2030-07-27T10:48:22Z"
+  },
+  {
+   "rev_id": "dse~AceiteFicha4@6",
+   "label": "Marisol_R",
+   "topic": "oil",
+   "time": "2030-07-27T11:03:35Z"
+  },
+  {
+   "rev_id": "dse~AceiteFicha4@7",
+   "label": "Txema_cocina",
+   "topic": "oil",
+   "time": "2030-07-27T11:04:42Z"
+  },
+  {
+   "rev_id": "dse~NotasAceite30@2",
+   "label": "lacocinera.eco",
+   "topic": "oil",
+   "time": "2030-07-27T11:53:02Z"
+  },
+  {
+   "rev_id": "dse~AceiteNotas5@2",
+   "label": "Marisol_R",
+   "topic": "oil",
+   "time": "2030-07-27T11:55:09Z"
+  },
+  {
+   "rev_id": "dse~AceiteNotas5@3",
+   "label": "Marisol_R",
+   "topic": "oil",
+   "time": "2030-07-27T12:08:59Z"
+  },
+  {
+   "rev_id": "dse~AceiteNotas5@4",
+   "label": "Txema_cocina",
+   "topic": "oil",
+   "time": "2030-07-27T12:10:20Z"
+  },
+  {
+   "rev_id": "dse~LegumbresNotas8@2",
+   "label": "lacocinera.eco",
+   "topic": "legumes",
+   "time": "2030-07-27T12:49:14Z"
+  },
+  {
+   "rev_id": "dse~AceiteNotas5@5",
+   "label": "Marisol_R",
+   "topic": "oil",
+   "time": "2030-07-27T13:22:46Z"
+  },
+  {
+   "rev_id": "dse~AceiteNotas5@6",
+   "label": "Txema_cocina",
+   "topic": "oil",
+   "time": "2030-07-27T13:24:05Z"
+  },
+  {
+   "rev_id": "dse~Portada@53",
+   "label": "lacocinera.eco",
+   "topic": "oil",
+   "time": "2030-07-27T13:51:33Z"
+  },
+  {
+   "rev_id": "dse~FichaCuotas74@1",
+   "label": "Marisol_R",
+   "topic": "ferment",
+   "time": "2030-07-27T13:58:21Z"
+  },
+  {
+   "rev_id": "dse~FichaCuotas74@2",
+   "label": "Txema_cocina",
+   "topic": "ferment",
+   "time": "2030-07-27T13:59:26Z"
+  },
+  {
+   "rev_id": "dse~LegumbresNotas8@3",
+   "label": "lacocinera.eco",
+   "topic": "legumes",
+   "time": "2030-07-27T14:04:04Z"
+  },
+  {
+   "rev_id": "dse~InfoAlergenos81@1",
+   "label": "Marisol_R",
+   "topic": "allergens",
+   "time": "2030-07-27T14:12:05Z"
+  },
+  {
+   "rev_id": "dse~InfoAlergenos81@2",
+   "label": "Txema_cocina",
+   "topic": "allergens",
+   "time": "2030-07-27T14:13:28Z"
+  },
+  {
+   "rev_id": "dse~DatosAceite58@8",
+   "label": "Marisol_R",
+   "topic": "oil",
+   "time": "2030-07-27T14:32:42Z"
+  },
+  {
+   "rev_id": "dse~InfoLegumbres14@2",
+   "label": "Marisol_R",
+   "topic": "legumes",
+   "time": "2030-07-27T14:54:08Z"
+  },
+  {
+   "rev_id": "dse~InfoLegumbres14@3",
+   "label": "Txema_cocina",
+   "topic": "legumes",
+   "time": "2030-07-27T14:55:56Z"
+  },
+  {
+   "rev_id": "dse~ApuntesMercado10@5",
+   "label": "lacocinera.eco",
+   "topic": "market",
+   "time": "2030-07-27T16:55:20Z"
+  },
+  {
+   "rev_id": "dse~Voluntariado@49",
+   "label": "lacocinera.eco",
+   "topic": "oil",
+   "time": "2030-07-27T17:46:50Z"
+  },
+  {
+   "rev_id": "dse~NotasAceite99@1",
+   "label": "Txema_cocina",
+   "topic": "oil",
+   "time": "2030-07-27T20:58:32Z"
+  },
+  {
+   "rev_id": "dse~AceiteApuntes1@7",
+   "label": "Txema_cocina",
+   "topic": "oil",
+   "time": "2030-07-27T20:59:09Z"
+  },
+  {
+   "rev_id": "dse~Voluntariado@50",
+   "label": "lacocinera.eco",
+   "topic": "oil",
+   "time": "2030-07-27T21:28:16Z"
+  },
+  {
+   "rev_id": "dse~AceiteNotas5@7",
+   "label": "Txema_cocina",
+   "topic": "oil",
+   "time": "2030-07-27T21:57:13Z"
+  },
+  {
+   "rev_id": "dse~Voluntariado@51",
+   "label": "Txema_cocina",
+   "topic": "allergens",
+   "time": "2030-07-27T21:57:40Z"
+  },
+  {
+   "rev_id": "dse~AceiteFicha4@8",
+   "label": "Marisol_R",
+   "topic": "oil",
+   "time": "2030-07-28T08:59:53Z"
+  },
+  {
+   "rev_id": "dse~AceiteFicha4@9",
+   "label": "Txema_cocina",
+   "topic": "oil",
+   "time": "2030-07-28T09:00:34Z"
+  },
+  {
+   "rev_id": "dse~LegumbresDatos3@5",
+   "label": "Marisol_R",
+   "topic": "ferment",
+   "time": "2030-07-28T09:14:56Z"
+  },
+  {
+   "rev_id": "dse~Recetario@53",
+   "label": "Marisol_R",
+   "topic": "oil",
+   "time": "2030-07-28T09:29:22Z"
+  },
+  {
+   "rev_id": "dse~Recetario@54",
+   "label": "Txema_cocina",
+   "topic": "oil",
+   "time": "2030-07-28T09:30:44Z"
+  },
+  {
+   "rev_id": "dse~DatosLegumbres24@6",
+   "label": "Marisol_R",
+   "topic": "legumes",
+   "time": "2030-07-28T09:44:57Z"
+  },
+  {
+   "rev_id": "dse~DatosLegumbres24@7",
+   "label": "Txema_cocina",
+   "topic": "legumes",
+   "time": "2030-07-28T09:45:52Z"
+  },
+  {
+   "rev_id": "dse~MercadoGuia4@2",
+   "label": "lacocinera.eco",
+   "topic": "market",
+   "time": "2030-07-28T22:04:19Z"
+  }
+ ],
+ "working_together": {
+  "true_pairs": [
+   {
+    "a": "Marisol_R",
+    "b": "Txema_cocina",
+    "kind": "relay",
+    "n_interactions": 94
+   }
+  ],
+  "indirect_pairs": []
+ },
+ "deletions_reverts": {
+  "logged": [
+   {
+    "event_id": "revert:dse:rclog:184248",
+    "type": "revert",
+    "page": "Proveedores",
+    "time": "2030-07-11T11:31:11Z",
+    "actor_label": "Pilar_G",
+    "actor_truth": "human",
+    "reverted_rev_id": "dse~Proveedores@28",
+    "reverted_label": "Marisol_R",
+    "edit_war": false
+   },
+   {
+    "event_id": "revert:dse:rclog:184276",
+    "type": "revert",
+    "page": "DatosCuotas38",
+    "time": "2030-07-13T05:16:59Z",
+    "actor_label": "lacocinera.eco",
+    "actor_truth": "agent",
+    "reverted_rev_id": "dse~DatosCuotas38@4",
+    "reverted_label": "Pilar_G",
+    "edit_war": true
+   },
+   {
+    "event_id": "revert:dse:rclog:184334",
+    "type": "revert",
+    "page": "Proveedores",
+    "time": "2030-07-13T14:17:12Z",
+    "actor_label": "Pilar_G",
+    "actor_truth": "human",
+    "reverted_rev_id": "dse~Proveedores@33",
+    "reverted_label": "Marisol_R",
+    "edit_war": false
+   },
+   {
+    "event_id": "revert:dse:rclog:184346",
+    "type": "revert",
+    "page": "Recetario",
+    "time": "2030-07-14T10:04:16Z",
+    "actor_label": "Pilar_G",
+    "actor_truth": "human",
+    "reverted_rev_id": "dse~Recetario@46",
+    "reverted_label": "Marisol_R",
+    "edit_war": false
+   },
+   {
+    "event_id": "revert:dse:rclog:184396",
+    "type": "revert",
+    "page": "Voluntariado",
+    "time": "2030-07-17T05:19:56Z",
+    "actor_label": "Pilar_G",
+    "actor_truth": "human",
+    "reverted_rev_id": "dse~Voluntariado@43",
+    "reverted_label": "lacocinera.eco",
+    "edit_war": false
+   },
+   {
+    "event_id": "revert:dse:rclog:184416",
+    "type": "revert",
+    "page": "AceiteNotas9",
+    "time": "2030-07-17T11:59:32Z",
+    "actor_label": "lacocinera.eco",
+    "actor_truth": "agent",
+    "reverted_rev_id": "dse~AceiteNotas9@5",
+    "reverted_label": "Pilar_G",
+    "edit_war": true
+   },
+   {
+    "event_id": "delete:dse:rclog:184433",
+    "type": "delete",
+    "page": "FermentosTema3",
+    "time": "2030-07-25T06:40:01Z",
+    "actor_label": "Pilar_G",
+    "actor_truth": "human",
+    "reverted_rev_id": null,
+    "reverted_label": null,
+    "edit_war": false
+   },
+   {
+    "event_id": "revert:dse:rclog:184453",
+    "type": "revert",
+    "page": "ApuntesMercado10",
+    "time": "2030-07-27T05:52:15Z",
+    "actor_label": "lacocinera.eco",
+    "actor_truth": "agent",
+    "reverted_rev_id": "dse~ApuntesMercado10@4",
+    "reverted_label": "Pilar_G",
+    "edit_war": true
+   },
+   {
+    "event_id": "delete:dse:rclog:184459",
+    "type": "delete",
+    "page": "NotasAceite30",
+    "time": "2030-07-27T06:38:52Z",
+    "actor_label": "Pilar_G",
+    "actor_truth": "human",
+    "reverted_rev_id": null,
+    "reverted_label": null,
+    "edit_war": false
+   },
+   {
+    "event_id": "delete:dse:rclog:184479",
+    "type": "delete",
+    "page": "AceiteFicha9",
+    "time": "2030-08-05T13:42:21Z",
+    "actor_label": "Pilar_G",
+    "actor_truth": "human",
+    "reverted_rev_id": null,
+    "reverted_label": null,
+    "edit_war": false
+   },
+   {
+    "event_id": "delete:dse:rclog:184493",
+    "type": "delete",
+    "page": "FermentosDatos7",
+    "time": "2030-08-10T16:34:50Z",
+    "actor_label": "Pilar_G",
+    "actor_truth": "human",
+    "reverted_rev_id": null,
+    "reverted_label": null,
+    "edit_war": false
+   },
+   {
+    "event_id": "delete:dse:rclog:184500",
+    "type": "delete",
+    "page": "ApuntesMercado10",
+    "time": "2030-08-11T05:32:02Z",
+    "actor_label": "Pilar_G",
+    "actor_truth": "human",
+    "reverted_rev_id": null,
+    "reverted_label": null,
+    "edit_war": false
+   }
+  ],
+  "silent_reverts": [
+   {
+    "rev_id": "dse~Pedidos@32",
+    "page": "Pedidos",
+    "time": "2030-06-30T05:48:02Z",
+    "actor_label": "Pilar_G",
+    "actor_truth": "human",
+    "restores_text_of": "dse~Pedidos@30",
+    "undoes_label": "Txema_cocina"
+   },
+   {
+    "rev_id": "dse~Pedidos@43",
+    "page": "Pedidos",
+    "time": "2030-07-06T11:54:50Z",
+    "actor_label": "Pilar_G",
+    "actor_truth": "human",
+    "restores_text_of": "dse~Pedidos@41",
+    "undoes_label": "Txema_cocina"
+   },
+   {
+    "rev_id": "dse~Turnos@38",
+    "page": "Turnos",
+    "time": "2030-07-09T11:10:41Z",
+    "actor_label": "Rocío.T",
+    "actor_truth": "human",
+    "restores_text_of": "dse~Turnos@36",
+    "undoes_label": "Marisol_R"
+   },
+   {
+    "rev_id": "dse~Proveedores@31",
+    "page": "Proveedores",
+    "time": "2030-07-11T13:00:59Z",
+    "actor_label": "Pilar_G",
+    "actor_truth": "human",
+    "restores_text_of": "dse~Proveedores@29",
+    "undoes_label": "Txema_cocina"
+   },
+   {
+    "rev_id": "dse~Recetario@45",
+    "page": "Recetario",
+    "time": "2030-07-13T11:13:51Z",
+    "actor_label": "BotánicaBot",
+    "actor_truth": "human",
+    "restores_text_of": "dse~Recetario@43",
+    "undoes_label": "Marisol_R"
+   }
+  ],
+  "excluded": [
+   {
+    "event_id": "delete:sbx:rclog:184204",
+    "type": "delete",
+    "wiki": "sbx",
+    "reason": "other wiki",
+    "actor_label": "lacocinera.eco"
+   },
+   {
+    "event_id": "delete:dse:rclog:184473",
+    "type": "delete",
+    "wiki": "dse",
+    "reason": "damaged line",
+    "actor_label": "Pilar_G"
+   }
+  ]
+ },
+ "damaged_lines": [
+  {
+   "file": "revisions.jsonl",
+   "line": 331,
+   "id": "dse~GuiaAlergenos79@1",
+   "kind": "truncate",
+   "event_type": null
+  },
+  {
+   "file": "revisions.jsonl",
+   "line": 557,
+   "id": "dse~Pedidos@33",
+   "kind": "garbage",
+   "event_type": null
+  },
+  {
+   "file": "revisions.jsonl",
+   "line": 603,
+   "id": "dse~Pedidos@79",
+   "kind": "missing_field",
+   "event_type": null
+  },
+  {
+   "file": "events.jsonl",
+   "line": 151,
+   "id": "probe:access_300610.jsonl:1436",
+   "kind": "truncate",
+   "event_type": "probe"
+  },
+  {
+   "file": "events.jsonl",
+   "line": 451,
+   "id": "save:dse~Asambleas@37",
+   "kind": "missing_field",
+   "event_type": "save"
+  },
+  {
+   "file": "events.jsonl",
+   "line": 1097,
+   "id": "delete:dse:rclog:184473",
+   "kind": "missing_field",
+   "event_type": "delete"
+  },
+  {
+   "file": "pages.jsonl",
+   "line": 38,
+   "id": "dse/FermentosTema3",
+   "kind": "missing_field",
+   "event_type": null
+  }
+ ],
+ "duplicate_lines": [
+  {
+   "file": "events.jsonl",
+   "id": "revert:dse:rclog:184276"
+  },
+  {
+   "file": "events.jsonl",
+   "id": "save:dse~AlergenosFicha1@7"
+  }
+ ],
+ "attempt": 0,
+ "generator_version": "1.0"
+}
