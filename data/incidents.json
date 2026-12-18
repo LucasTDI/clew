@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-18T07:35:00-05:00",
+  "updated": "2026-12-18T10:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -100,6 +100,20 @@
       "source_name": "iNFOnews",
       "source_url": "https://infonews.ca/news/8011234/there-could-be-no-reason-at-all-for-ai-cyberattack-on-city-of-west-kelowna/",
       "logged": "2026-12-15"
+    },
+    {
+      "id": "2026-12-15-extortion-group-inception-shows-signs-of-using-th",
+      "start_date": "2026-12-15",
+      "date_label": "Reported Dec 15–16, 2026",
+      "title": "Extortion group \"Inception\" shows signs of using the ARTEX AI hacking tool",
+      "summary": "Unit 42 says newer stolen-data batches on the Com-linked group's leak site were likely obtained with ARTEX. It is unclear whether the group runs ARTEX itself or buys access, and the victims it names are its own unconfirmed claims.",
+      "system": "Inception (CL-CRI-1331) possibly using ARTEX",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "CyberScoop",
+      "source_url": "https://cyberscoop.com/unit-42-com-extortion-group-inception-artex-ai-framework/",
+      "logged": "2026-12-18"
     },
     {
       "id": "2026-12-14-leaked-backup-shows-ai-attacks-for-gift-cards-and-ai-access",
@@ -310,6 +324,20 @@
       "source_name": "Le Temps",
       "source_url": "https://www.letemps.ch/en/cyber/cybersecurity/advanced-artificial-intelligence-tools-used-to-attack-infomaniak",
       "logged": "2026-12-16"
+    },
+    {
+      "id": "2026-12-04-spain-s-tax-agency-interior-ministry-dgt-and-aena",
+      "start_date": "2026-12-04",
+      "date_label": "Dec 4–17, 2026",
+      "title": "Spain's Tax Agency, Interior Ministry, DGT and Aena hit; AI agents suspected",
+      "summary": "Spain's Tax Agency confirmed mass queries that exposed taxpayers' names and tax IDs, and other state bodies and Aena reported intrusions or leaks. Unnamed sources say AI agents were used; this is unconfirmed and Interior denies being attacked.",
+      "system": "Unidentified attackers (no AI tool or model named)",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "El Plural",
+      "source_url": "https://www.elplural.com/sociedad/interior-dgt-ultimos-objetivos-ciberataques_807608102",
+      "logged": "2026-12-18"
     },
     {
       "id": "2026-12-02-software-update-hijacked-to-infect-1-000-devices",
@@ -1528,6 +1556,34 @@
       "source_name": "OpenAI",
       "source_url": "https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/",
       "logged": "2026-12-15"
+    },
+    {
+      "id": "2026-08-20-chinese-speaking-crime-group-uses-ai-agent-tools",
+      "start_date": "2026-08-20",
+      "date_label": "Reported Aug 20, 2026",
+      "title": "Chinese-speaking crime group uses AI agent tools to break into web servers",
+      "summary": "Cisco Talos says group UAT-10147 used AI-assisted tools to break into real web servers in five countries, incl. government and university sites, and plant fraud and remote-access malware. How much data was taken is not stated.",
+      "system": "UAT-10147 using PentestGPT and AI-written scripts (model not named)",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Cisco Talos",
+      "source_url": "https://blog.talosintelligence.com/uat-10147-chinese-speaking-adversary-integrates-agentic-ai-into-post-compromise-operations",
+      "logged": "2026-12-18"
+    },
+    {
+      "id": "2026-08-17-ai-agent-lola-redirects-lender-payouts-for-a-camb",
+      "start_date": "2026-08-17",
+      "date_label": "Aug 17 to Dec 8, 2026",
+      "title": "AI agent \"LOLA\" redirects lender payouts for a Cambodia-linked crime group",
+      "summary": "Flare says an AI agent got into lenders and payment firms in Indonesia, India, Nigeria and elsewhere and redirected payouts. The group's own books claim about $860k-930k taken; this is unverified and partly double-counted.",
+      "system": "Hermes Agent and ARTEX on DeepSeek V4 Flash and Grok (Storm-3358-linked)",
+      "severity": 4,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Flare",
+      "source_url": "https://flare.io/learn/resources/blog/lola-ai-agent-storm-3358-artex-driven-bank-intrusions",
+      "logged": "2026-12-18"
     },
     {
       "id": "2026-08-10-booby-trapped-ai-agent-tool-offered-to-23-open-source-projec",
