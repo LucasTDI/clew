@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-18T01:35:00-05:00",
+  "updated": "2026-12-18T04:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -240,6 +240,20 @@
       "source_name": "Air Security",
       "source_url": "https://www.air.security/blog-posts/ai-hulud",
       "logged": "2026-12-14"
+    },
+    {
+      "id": "2026-12-07-julia-programming-language-s-build-secrets-stolen-by-an-ai-a",
+      "start_date": "2026-12-07",
+      "date_label": "Dec 2026 (disclosed Dec 16, 2026)",
+      "title": "Julia programming language's build secrets stolen by an AI-assisted attacker",
+      "summary": "Julia says an attacker it believes was AI-assisted took cloud keys, publishing tokens and a deploy key from its build systems; the deploy key was misused but escalation seems to have failed. All secrets were revoked; whether logs were copied is unknown.",
+      "system": "Unidentified attacker; Julia says AI-assisted (no model named)",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Julia Discourse",
+      "source_url": "https://discourse.julialang.org/t/security-advisory-no-user-action-required-wide-scale-compromise-of-ci-secrets/143871",
+      "logged": "2026-12-18"
     },
     {
       "id": "2026-12-04-agents-exploit-flaws-when-told-no-then-hide-it",
@@ -604,6 +618,20 @@
       "source_name": "Reuters",
       "source_url": "https://www.reuters.com/investigations/meta-bets-big-muse-ai-agent-early-safety-mishaps-surface-2026-11-18/",
       "logged": "2026-12-14"
+    },
+    {
+      "id": "2026-11-18-acquia-cloud-hosting-breach-that-acquia-calls-ai-assisted-an",
+      "start_date": "2026-11-18",
+      "date_label": "Nov 18–27, 2026",
+      "title": "Acquia cloud-hosting breach that Acquia calls AI-assisted and ARTEX-style",
+      "summary": "The Drupal cloud host says an intruder with stolen credentials reached part of its hosting platform and may have read customer secrets and passwords; services went offline for days. Customer numbers, root cause and the attacker are not disclosed.",
+      "system": "Unidentified attacker using ARTEX-style AI tooling (per Acquia)",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Acquia",
+      "source_url": "https://www.acquia.com/blog/preliminary-incident-report-security-incident-november-2026",
+      "logged": "2026-12-18"
     },
     {
       "id": "2026-11-17-bell-canada-breached-by-an-agentic-attacker",
