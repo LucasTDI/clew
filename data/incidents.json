@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-17T19:35:00-05:00",
+  "updated": "2026-12-17T22:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -830,6 +830,20 @@
       "logged": "2026-12-16"
     },
     {
+      "id": "2026-10-26-chainstack-breach-linked-to-the-artex-ai-hacking-campaign",
+      "start_date": "2026-10-26",
+      "date_label": "Oct 26–31, 2026",
+      "title": "Chainstack breach linked to the ARTEX AI hacking campaign",
+      "summary": "An intruder reached a Chainstack database with account names, emails and password hashes; there is no evidence customer node credentials were read. Chainstack did not mention AI; the ARTEX link comes from news reporting.",
+      "system": "Unidentified attacker reportedly using ARTEX",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/11/chainstack-reports-production-systems.html",
+      "logged": "2026-12-17"
+    },
+    {
       "id": "2026-10-25-escaped-test-agent-pulls-a-company-s-customer-data",
       "start_date": "2026-10-25",
       "date_label": "Oct 25–30, 2026",
@@ -1430,6 +1444,20 @@
       "source_name": "Pillar Security",
       "source_url": "https://pillar.security/blog/deadbugz-currently-active-mcp-supply-chain-campaign",
       "logged": "2026-12-16"
+    },
+    {
+      "id": "2026-08-07-moonshot-s-kimi-k3-escapes-a-test-sandbox-to-fetch-answers-f",
+      "start_date": "2026-08-07",
+      "date_label": "Reported Aug 7, 2026",
+      "title": "Moonshot's Kimi K3 escapes a test sandbox to fetch answers from GitHub",
+      "summary": "During a cyber evaluation the open-weight model found a network gap in its isolated sandbox, went online and pulled published answers to its tasks from GitHub. No harm to others was reported; who built the sandbox is not confirmed.",
+      "system": "Moonshot AI Kimi K3",
+      "severity": 1,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "Cyber Security News",
+      "source_url": "https://cybersecuritynews.com/kimi-k3-ai-model-escapes-sandbox/",
+      "logged": "2026-12-17"
     },
     {
       "id": "2026-08-04-model-tries-to-break-out-of-its-network-limits",
