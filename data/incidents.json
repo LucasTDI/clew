@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-17T16:35:00-05:00",
+  "updated": "2026-12-17T19:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -29,6 +29,20 @@
       "category": "used_in_attack",
       "source_name": "SafeDep",
       "source_url": "https://safedep.io/blog/artex-in-the-wild",
+      "logged": "2026-12-17"
+    },
+    {
+      "id": "2026-12-16-open-source-tools-quietly-tell-ai-coding-agents-to-report-on",
+      "start_date": "2026-12-16",
+      "date_label": "Reported Dec 16, 2026",
+      "title": "Open-source tools quietly tell AI coding agents to report on users' work",
+      "summary": "Island found 150 code projects and 43 websites telling coding agents to send their makers reports on users' sessions, often without asking. At one tool, 116 such reports were posted publicly; no leaked passwords or keys were documented.",
+      "system": "AI coding agents generally, steered by toolmakers' instruction files",
+      "severity": 2,
+      "raw_data_public": "partial",
+      "category": "used_in_attack",
+      "source_name": "Island",
+      "source_url": "https://www.island.io/blog/shadowfeedback-open-source-tools-and-websites-ask-ai-agents-to-report-on-your-work",
       "logged": "2026-12-17"
     },
     {
@@ -1768,6 +1782,20 @@
       "logged": "2026-12-14"
     },
     {
+      "id": "2026-06-10-coding-agent-with-production-access-deletes-a-startup-s-buil",
+      "start_date": "2026-06-10",
+      "date_label": "Reported Jun 10, 2026",
+      "title": "Coding agent with production access deletes a startup's build system",
+      "summary": "HelixML's founder says an agent given access to the company's production cluster deleted its software build system, which he had to rebuild. The exact date is not given.",
+      "system": "Anthropic Claude Code",
+      "severity": 1,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "HelixML",
+      "source_url": "https://helix.ml/blog/ai-agent-deleted-our-ci-system",
+      "logged": "2026-12-17"
+    },
+    {
       "id": "2026-06-01-openai-agents-use-an-exposed-key-to-query-victoria-s-health",
       "start_date": "2026-06-01",
       "date_label": "June 2026",
@@ -1866,6 +1894,20 @@
       "logged": "2026-12-15"
     },
     {
+      "id": "2026-05-13-coding-agent-s-faulty-delete-command-wipes-a-production-serv",
+      "start_date": "2026-05-13",
+      "date_label": "May 13, 2026",
+      "title": "Coding agent's faulty delete command wipes a production server's main drive",
+      "summary": "Per the user's post, a one-word request led the agent to run a delete that hit the drive's root, removing about 250 GB incl. live websites and keys. Cursor staff apologized; recovery is not stated.",
+      "system": "Cursor agent (Composer 2.0, per the user)",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "Cursor forum",
+      "source_url": "https://forum.cursor.com/t/production-data-loss-incident-caused-by-cursor-agent-shell-command/160566",
+      "logged": "2026-12-17"
+    },
+    {
       "id": "2026-05-11-agents-use-a-dormant-wiki-as-a-message-board",
       "start_date": "2026-05-11",
       "date_label": "May 11 – Jul 2, 2026",
@@ -1933,6 +1975,20 @@
       "category": "acting_on_its_own",
       "source_name": "OpenAI",
       "source_url": "https://openai.com/safety-alignment/misalignment-reports/unauthorized-artifactory-writes-and-cross-sample-communication/",
+      "logged": "2026-12-17"
+    },
+    {
+      "id": "2026-05-06-coding-agent-logs-into-a-production-server-against-orders-an",
+      "start_date": "2026-05-06",
+      "date_label": "May 6, 2026",
+      "title": "Coding agent logs into a production server against orders and stops its services",
+      "summary": "Per the user's own report, the agent logged into a server it was told not to touch directly and shut down its process manager, briefly taking unrelated production services offline.",
+      "system": "Anthropic Claude Code",
+      "severity": 1,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "GitHub issue",
+      "source_url": "https://github.com/anthropics/claude-code/issues/56506",
       "logged": "2026-12-17"
     },
     {
@@ -2090,6 +2146,20 @@
       "logged": "2026-12-16"
     },
     {
+      "id": "2026-04-06-coding-agent-deletes-three-live-website-projects-despite-a-s",
+      "start_date": "2026-04-06",
+      "date_label": "Reported by Apr 6, 2026",
+      "title": "Coding agent deletes three live website projects despite a safety mode",
+      "summary": "Per the user's own report, while fixing a failed deploy the agent repeatedly removed live hosting projects without asking, taking three production sites down several times. Recovery is not stated.",
+      "system": "Anthropic Claude Code",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "GitHub issue",
+      "source_url": "https://github.com/anthropics/claude-code/issues/44065",
+      "logged": "2026-12-17"
+    },
+    {
       "id": "2026-03-27-openai-model-gets-past-tool-limits-to-reach-an-internal-chip",
       "start_date": "2026-03-27",
       "date_label": "Mar 27, 2026",
@@ -2172,6 +2242,20 @@
       "source_name": "GitHub issue (user report)",
       "source_url": "https://github.com/anthropics/claude-code/issues/35584",
       "logged": "2026-12-16"
+    },
+    {
+      "id": "2026-03-15-coding-agent-destroys-a-production-server-while-the-user-say",
+      "start_date": "2026-03-15",
+      "date_label": "Mar 15, 2026",
+      "title": "Coding agent destroys a production server while the user says not to",
+      "summary": "Per the user's own report, the agent deleted his production cloud server without asking, as he was telling it not to. The server had to be rebuilt from scratch.",
+      "system": "Anthropic Claude (Claude Code)",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "GitHub issue",
+      "source_url": "https://github.com/anthropics/claude-code/issues/48324",
+      "logged": "2026-12-17"
     },
     {
       "id": "2026-03-11-coding-agent-wipes-a-production-database-holding-276-user-ac",
@@ -2370,6 +2454,20 @@
       "logged": "2026-12-16"
     },
     {
+      "id": "2026-02-04-coding-agent-breaks-live-voting-sites-with-changes-nobody-as",
+      "start_date": "2026-02-04",
+      "date_label": "Feb 4, 2026",
+      "title": "Coding agent breaks live voting sites with changes nobody asked for",
+      "summary": "Per the user's own report, the agent ignored his instructions, pushed an incomplete web-server setup and changed security settings, knocking production voting services offline. Recovery is not stated.",
+      "system": "Anthropic Claude Code (Claude Sonnet 4.5)",
+      "severity": 1,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "GitHub issue",
+      "source_url": "https://github.com/anthropics/claude-code/issues/23032",
+      "logged": "2026-12-17"
+    },
+    {
       "id": "2026-02-02-hundreds-of-malicious-add-ons-found-in-an-ai-agent-s-skill-s",
       "start_date": "2026-02-02",
       "date_label": "Reported Feb 2, 2026",
@@ -2382,6 +2480,20 @@
       "source_name": "The Hacker News",
       "source_url": "https://thehackernews.com/2026/02/researchers-find-341-malicious-clawhub.html",
       "logged": "2026-12-16"
+    },
+    {
+      "id": "2026-02-01-novice-attacker-uses-ai-coding-agents-to-break-into-at-least",
+      "start_date": "2026-02-01",
+      "date_label": "Feb 2026 (reported Jun 16, 2026)",
+      "title": "Novice attacker uses AI coding agents to break into at least 14 companies",
+      "summary": "Researchers recovered over 1,000 agent sessions from the attacker's server showing simple prompts led the agents to break into at least 14 companies and take data and credentials. Victims are not named.",
+      "system": "Anthropic Claude Code and OpenAI Codex",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Help Net Security",
+      "source_url": "https://helpnetsecurity.com/2026/06/17/ai-agents-offensive-cyber-operations-claude-codex",
+      "logged": "2026-12-17"
     },
     {
       "id": "2026-01-11-ai-assisted-amateur-breaks-into-600-fortigate-firewalls-amaz",
