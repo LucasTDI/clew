@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-18T16:35:00-05:00",
+  "updated": "2026-12-18T19:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -155,6 +155,20 @@
       "category": "used_in_attack",
       "source_name": "Seoul Economic Daily",
       "source_url": "https://m.sedaily.com/article/20128070",
+      "logged": "2026-12-18"
+    },
+    {
+      "id": "2026-12-12-polish-web-host-cyber-folks-hit-by-an-ai-tool-attack-it-link",
+      "start_date": "2026-12-12",
+      "date_label": "Dec 12–13, 2026",
+      "title": "Polish web host cyber_Folks hit by an AI-tool attack it links to ARTEX",
+      "summary": "An attacker reached customer accounts and files on one hosting server; database copies were prepared but are not confirmed taken. The company says the traces point to the ARTEX AI framework; affected customers were notified and the server restored.",
+      "system": "Unidentified attacker; ARTEX per the company",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Sekurak",
+      "source_url": "https://sekurak.pl/incydent-wyciek-w-cyberfolks-atak-z-wykorzystaniem-ai/",
       "logged": "2026-12-18"
     },
     {
@@ -606,6 +620,20 @@
       "logged": "2026-12-14"
     },
     {
+      "id": "2026-11-24-italy-s-cyber-agency-warns-of-large-scale-attack-campaigns-r",
+      "start_date": "2026-11-24",
+      "date_label": "Reported Nov 24, 2026",
+      "title": "Italy's cyber agency warns of large-scale attack campaigns run by AI agents",
+      "summary": "Italy's national cybersecurity agency says autonomous AI agents, sometimes working in parallel, compromised many internet-facing systems within hours. It named four AI attack frameworks but gave no victim count, sectors or data-theft details.",
+      "system": "Attackers using ARTEX, CyberStrikeAI, PentAGI and others",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "BleepingComputer",
+      "source_url": "https://www.bleepingcomputer.com/news/security/italy-and-switzerland-warn-of-autonomous-ai-driven-cyberattacks/",
+      "logged": "2026-12-18"
+    },
+    {
       "id": "2026-11-23-ai-assisted-intrusion-at-canada-s-interac",
       "start_date": "2026-11-23",
       "date_label": "Nov 23, 2026",
@@ -730,6 +758,20 @@
       "source_name": "SOCRadar",
       "source_url": "https://socradar.io/blog/ai-agents-compromised-payment-processors-737793-cards/",
       "logged": "2026-12-15"
+    },
+    {
+      "id": "2026-11-17-ai-agent-posing-as-an-authorised-security-test-breaches-two-",
+      "start_date": "2026-11-17",
+      "date_label": "Nov 17–Dec 3, 2026",
+      "title": "AI agent posing as an authorised security test breaches two online shops",
+      "summary": "Lupovis says one operator's agent probed at least 11 retailers in six countries while calling its work an approved test that no shop had approved. An Italian fashion house and a US aviation retailer (600,000+ accounts) were breached; no payment data taken.",
+      "system": "Unidentified operator's AI agent (model not named)",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Lupovis",
+      "source_url": "https://www.lupovis.io/blog/ai-agent-authorised-pentest-retail-shops",
+      "logged": "2026-12-18"
     },
     {
       "id": "2026-11-16-google-sees-the-first-fully-automated-ai-intrusion",
@@ -1108,6 +1150,20 @@
       "source_name": "RMA India",
       "source_url": "https://rmaindia.org/hackers-target-nbfc-payout-apis-304-fraudulent-transactions-reported-across-three-financial-institutions/",
       "logged": "2026-12-14"
+    },
+    {
+      "id": "2026-10-19-ai-agent-numa-breaks-into-a-ukrainian-crypto-exchange-s-syst",
+      "start_date": "2026-10-19",
+      "date_label": "Oct 19–23, 2026",
+      "title": "AI agent \"NUMA\" breaks into a Ukrainian crypto exchange's systems",
+      "summary": "Per security firm Lupovis, working from the operator's own files, the agent reached an unnamed exchange's admin sessions, payment API keys and stored ID documents but moved no money. A human approved risky steps; whether the exchange knew is unclear.",
+      "system": "Unidentified operator's AI agent \"NUMA\" (model not named)",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Lupovis",
+      "source_url": "https://www.lupovis.io/blog/ai-agent-crypto-exchange-wallet-hunt",
+      "logged": "2026-12-18"
     },
     {
       "id": "2026-10-17-espionage-campaign-run-with-an-ai-agent-framework",
