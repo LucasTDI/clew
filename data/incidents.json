@@ -1,8 +1,36 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-18T22:35:00-05:00",
+  "updated": "2026-12-19T01:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
+    {
+      "id": "2026-12-17-us-megabanks-suspect-china-linked-hackers-behind-wave-of-ai",
+      "start_date": "2026-12-17",
+      "date_label": "Reported Dec 17, 2026",
+      "title": "US megabanks suspect China-linked hackers behind wave of AI-fueled attacks",
+      "summary": "Per the Wall Street Journal, several top US banks believe China-linked state actors are behind a surge of AI-driven attempts to break in, many using ARTEX. Banks are not named, no losses are established and officials have not confirmed it.",
+      "system": "Unidentified attackers; ARTEX reportedly used",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "National CIO Review (citing WSJ)",
+      "source_url": "https://nationalcioreview.com/articles-insights/extra-bytes/major-u-s-banks-suspect-china-is-behind-wave-of-ai-powered-cyberattacks/",
+      "logged": "2026-12-19"
+    },
+    {
+      "id": "2026-12-17-okta-says-state-aligned-artex-operator-hit-chipmakers-regula",
+      "start_date": "2026-12-17",
+      "date_label": "Reported Dec 17, 2026",
+      "title": "Okta says state-aligned ARTEX operator hit chipmakers, regulators and media",
+      "summary": "Okta says a likely China-aligned cluster using ARTEX compromised organizations among chip firms, US regulators, think tanks, telecoms and US and UK media. No victim count or data theft is stated, and Okta names no group.",
+      "system": "O-UNC-103 using ARTEX and other agentic frameworks",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Okta Threat Intelligence",
+      "source_url": "https://www.okta.com/blog/threat-intelligence/state-aligned-artex-operator-targets-chipmakers-and-newsmakers/",
+      "logged": "2026-12-19"
+    },
     {
       "id": "2026-12-16-mercor-reportedly-breached-again-with-the-artex-ai-hacking-t",
       "start_date": "2026-12-16",
@@ -520,6 +548,20 @@
       "source_name": "Castanet",
       "source_url": "https://www.castanet.net/news/BC/639827/Kelowna-based-telecommunications-company-hit-by-AI-driven-cyberattack",
       "logged": "2026-12-15"
+    },
+    {
+      "id": "2026-11-29-nhn-cloud-and-payco-breach-exposes-about-6-million-users-art",
+      "start_date": "2026-11-29",
+      "date_label": "Nov 29, 2026 onward",
+      "title": "NHN Cloud and Payco breach exposes about 6 million users; ARTEX traces reported",
+      "summary": "Attackers broke into NHN Cloud and reached the Payco payment service, exposing data of about 6 million members. An unnamed official says ARTEX traces were seen, but its role is unconfirmed; card data reportedly was not taken.",
+      "system": "Unidentified attacker; ARTEX suspected",
+      "severity": 4,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Yonhap (via Korean Center)",
+      "source_url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1451136",
+      "logged": "2026-12-19"
     },
     {
       "id": "2026-11-26-ai-enabled-attack-takes-uk-benefits-services-offline",
@@ -1346,6 +1388,20 @@
       "source_name": "BleepingComputer",
       "source_url": "https://bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks",
       "logged": "2026-12-14"
+    },
+    {
+      "id": "2026-09-29-ai-linked-oktos-attack-kit-used-on-indonesian-payment-firms",
+      "start_date": "2026-09-29",
+      "date_label": "Late Sept to early Dec 2026",
+      "title": "AI-linked Oktos attack kit used on Indonesian payment firms and 60+ websites",
+      "summary": "SOCRadar says the Oktos toolkit, which plugs AI models into attack tools, was used against Indonesian payment gateways and that an actor compromised 60+ e-commerce and gambling sites. Victim counts and any data theft are unconfirmed.",
+      "system": "Oktos framework driven by the Hermes agent",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "SOCRadar",
+      "source_url": "https://socradar.io/blog/oktos-agentic-c2-framework/",
+      "logged": "2026-12-19"
     },
     {
       "id": "2026-09-28-artex-used-against-south-korea-s-biggest-banks",
@@ -3166,6 +3222,20 @@
       "source_name": "The Hacker News",
       "source_url": "https://thehackernews.com/2025/08/malicious-nx-packages-in-s1ngularity.html",
       "logged": "2026-12-16"
+    },
+    {
+      "id": "2025-08-08-stolen-tokens-from-drift-s-ai-chat-agent-used-to-raid-salesf",
+      "start_date": "2025-08-08",
+      "date_label": "Aug 8–18, 2025",
+      "title": "Stolen tokens from Drift's AI chat agent used to raid Salesforce customers",
+      "summary": "Attackers used stolen access tokens of Salesloft's Drift AI chat agent to pull data from customers' Salesforce systems and hunt for credentials. Google put potentially affected organizations above 700; the tokens were revoked.",
+      "system": "UNC6395 abusing the Drift AI chat agent integration",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "BleepingComputer",
+      "source_url": "https://www.bleepingcomputer.com/news/security/salesloft-breached-to-steal-oauth-tokens-for-salesforce-data-theft-attacks",
+      "logged": "2026-12-19"
     },
     {
       "id": "2025-07-18-replit-s-ai-agent-deletes-a-live-database-during-a-code-free",
