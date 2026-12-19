@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-18T19:35:00-05:00",
+  "updated": "2026-12-18T22:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -771,6 +771,20 @@
       "category": "used_in_attack",
       "source_name": "Lupovis",
       "source_url": "https://www.lupovis.io/blog/ai-agent-authorised-pentest-retail-shops",
+      "logged": "2026-12-18"
+    },
+    {
+      "id": "2026-11-17-microsoft-s-ai-agent-toolkit-on-pypi-hijacked-to-steal-crede",
+      "start_date": "2026-11-17",
+      "date_label": "Nov 17, 2026",
+      "title": "Microsoft's AI agent toolkit on PyPI hijacked to steal credentials",
+      "summary": "Two malicious releases of Microsoft's agent-framework Python package carried a credential stealer aimed at cloud, developer and AI service keys. PyPI pulled both within minutes; victims and how the attacker got access are unknown.",
+      "system": "Microsoft Agent Framework (Python package); attacker unknown",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "BleepingComputer",
+      "source_url": "https://bleepingcomputer.com/news/security/microsofts-agent-framework-pypi-package-compromised-to-steal-credentials",
       "logged": "2026-12-18"
     },
     {
@@ -2174,6 +2188,20 @@
       "logged": "2026-12-18"
     },
     {
+      "id": "2026-06-16-north-korean-hackers-poison-140-packages-of-the-mastra-ai-ag",
+      "start_date": "2026-06-16",
+      "date_label": "Jun 16–17, 2026",
+      "title": "North Korean hackers poison 140+ packages of the Mastra AI agent framework",
+      "summary": "Microsoft says a North Korean group published poisoned versions of mastra and 140+ related npm packages, a framework for building AI agents, that installed hidden malware. Victim count and actual theft are not stated.",
+      "system": "Mastra AI agent framework (npm); Sapphire Sleet per Microsoft",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Microsoft Security Blog",
+      "source_url": "https://microsoft.com/en-us/security/blog/2026/06/17/postinstall-payload-inside-mastra-npm-supply-chain-compromise",
+      "logged": "2026-12-18"
+    },
+    {
       "id": "2026-06-10-coding-agent-with-production-access-deletes-a-startup-s-buil",
       "start_date": "2026-06-10",
       "date_label": "Reported Jun 10, 2026",
@@ -2578,6 +2606,20 @@
       "source_name": "OpenAI",
       "source_url": "https://openai.com/safety-alignment/misalignment-reports/reaching-an-internal-eda-host-through-a-reference-tool/",
       "logged": "2026-12-16"
+    },
+    {
+      "id": "2026-03-24-mercor-breached-through-the-poisoned-litellm-ai-gateway-pack",
+      "start_date": "2026-03-24",
+      "date_label": "Late Mar 2026",
+      "title": "Mercor breached through the poisoned LiteLLM AI-gateway package",
+      "summary": "Poisoned releases of LiteLLM, an open-source AI gateway, hit what Mercor calls thousands of companies. Mercor, an AI training-data supplier, confirmed an incident; a hacking group claimed its data. What was taken is unconfirmed.",
+      "system": "LiteLLM AI gateway (poisoned package); attackers reportedly tied to TeamPCP",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/03/31/mercor-says-it-was-hit-by-cyberattack-tied-to-compromise-of-open-source-litellm-project/",
+      "logged": "2026-12-18"
     },
     {
       "id": "2026-03-20-coding-agent-erases-production-user-data-on-a-network-drive",
