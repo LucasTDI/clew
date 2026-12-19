@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-19T01:35:00-05:00",
+  "updated": "2026-12-19T04:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -226,6 +226,20 @@
       "source_name": "Nextgov",
       "source_url": "https://www.nextgov.com/cybersecurity/2026/12/cyber-command-other-defense-department-systems-targeted-foreign-hackers-sources-say/417722/",
       "logged": "2026-12-15"
+    },
+    {
+      "id": "2026-12-10-hijacked-release-of-an-ai-assistant-research-tool-ships-malw",
+      "start_date": "2026-12-10",
+      "date_label": "Dec 10, 2026",
+      "title": "Hijacked release of an AI-assistant research tool ships malware",
+      "summary": "A malicious version of zotero-mcp-server, which links AI assistants to a user's research library, was published from the maintainer's hijacked account and pulled the same day. How many people installed it and whether anything was stolen is unknown.",
+      "system": "zotero-mcp-server (MCP server for AI assistants); attacker unknown",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "StepSecurity",
+      "source_url": "https://www.stepsecurity.io/blog/zotero-mcp-server-pypi-compromised",
+      "logged": "2026-12-19"
     },
     {
       "id": "2026-12-09-retirement-insurer-athene-breached",
@@ -2578,6 +2592,20 @@
       "source_name": "TechSpot",
       "source_url": "https://www.techspot.com/news/112207-ai-coding-agent-running-claude-wiped-startup-database.html",
       "logged": "2026-12-16"
+    },
+    {
+      "id": "2026-04-19-vercel-breached-via-a-stolen-token-from-context-ai-s-ai-offi",
+      "start_date": "2026-04-19",
+      "date_label": "Disclosed Apr 19, 2026",
+      "title": "Vercel breached via a stolen token from Context.ai's AI office tool",
+      "summary": "An attacker used an access token taken from Context.ai, a third-party AI productivity tool, to get into a Vercel employee's account and some Vercel systems; a limited set of customers' credentials were exposed. Counts and stolen data are not disclosed.",
+      "system": "Context.ai AI Office Suite; attacker unidentified",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/04/vercel-breach-tied-to-context-ai-hack.html",
+      "logged": "2026-12-19"
     },
     {
       "id": "2026-04-17-meta-s-ai-support-tool-used-to-hijack-20-225-instagram-accou",
