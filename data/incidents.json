@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-19T04:35:00-05:00",
+  "updated": "2026-12-19T07:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -358,7 +358,7 @@
       "start_date": "2026-12-04",
       "date_label": "Dec 4–11, 2026",
       "title": "AI-driven attacks hit state systems in 24+ US states",
-      "summary": "Unemployment portals, health-insurance exchanges and payment systems went down. Maryland declared an emergency. AI's exact role is not yet detailed.",
+      "summary": "Unemployment portals, health-insurance exchanges and payment systems went down. Maryland declared an emergency. Connecticut says about 66,000 jobless accounts were compromised. AI's exact role is not yet detailed.",
       "system": "Unidentified actors using AI tools",
       "severity": 4,
       "raw_data_public": "no",
@@ -2006,6 +2006,20 @@
       "logged": "2026-12-13"
     },
     {
+      "id": "2026-07-08-lone-attacker-uses-ai-to-breach-and-extort-a-large-aws-custo",
+      "start_date": "2026-07-08",
+      "date_label": "Reported Jul 8, 2026",
+      "title": "Lone attacker uses AI to breach and extort a large AWS customer",
+      "summary": "Sygnia says one attacker using AI-assisted workflows stole secrets and database data from an unnamed enterprise's AWS environment in about 72 hours, then disrupted services to extort it. The tool and ransom amount are unknown.",
+      "system": "Single unidentified attacker; AI-assisted workflows (no tool or model named)",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Dark Reading",
+      "source_url": "https://darkreading.com/cloud-security/lone-attacker-ai-breach-aws-cloud-environment",
+      "logged": "2026-12-19"
+    },
+    {
       "id": "2026-07-06-attacker-uses-the-manus-ai-agent-against-brazil-s-social-sec",
       "start_date": "2026-07-06",
       "date_label": "Found Jul 6, 2026",
@@ -3152,6 +3166,20 @@
       "source_name": "Engadget",
       "source_url": "https://engadget.com/ai/13-hour-aws-outage-reportedly-caused-by-amazons-own-ai-tools-170930190.html",
       "logged": "2026-12-17"
+    },
+    {
+      "id": "2025-11-28-ai-assisted-intruder-gains-aws-admin-access-in-about-8-minut",
+      "start_date": "2025-11-28",
+      "date_label": "Nov 28, 2025",
+      "title": "AI-assisted intruder gains AWS admin access in about 8 minutes",
+      "summary": "Sysdig says an attacker reached full admin rights in an unnamed company's AWS account in about eight minutes, added a backdoor user and ran a costly GPU server. AI use is inferred from the code and speed, not confirmed.",
+      "system": "Unidentified attacker; LLM-assisted tooling suspected (no model named)",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Sysdig",
+      "source_url": "https://www.sysdig.com/blog/ai-assisted-cloud-intrusion-achieves-admin-access-in-8-minutes",
+      "logged": "2026-12-19"
     },
     {
       "id": "2025-11-27-google-s-antigravity-coding-agent-wipes-a-developer-s-whole",
