@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-19T13:35:00-05:00",
+  "updated": "2026-12-19T16:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -86,6 +86,20 @@
       "source_name": "Island",
       "source_url": "https://www.island.io/blog/shadowfeedback-open-source-tools-and-websites-ask-ai-agents-to-report-on-your-work",
       "logged": "2026-12-17"
+    },
+    {
+      "id": "2026-12-16-eu-cyber-team-says-ai-agents-now-do-nearly-all-the-work-in-a",
+      "start_date": "2026-12-16",
+      "date_label": "Reported Dec 16, 2026",
+      "title": "EU cyber team says AI agents now do nearly all the work in attacks on EU bodies",
+      "summary": "CERT-EU says that since October it has seen, for the first time, attacks on EU institutions where an AI agent did nearly all the work, and expects more over the holidays. It gave no count, victims or outcomes.",
+      "system": "ARTEX, PentAGI, HexStrike, Cairn, CyberStrikeAI",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Ara (citing CERT-EU)",
+      "source_url": "https://en.ara.cat/economy/brussels-warns-of-cyberattacks-with-ai-this-christmas_1_5946780.html",
+      "logged": "2026-12-19"
     },
     {
       "id": "2026-12-15-suspected-ai-agent-exploits-a-fresh-citrix-flaw",
@@ -744,6 +758,20 @@
       "source_name": "OpenAI",
       "source_url": "https://openai.com/safety-alignment/misalignment-reports/possible-unverbalized-collusion-in-confession-monitors",
       "logged": "2026-12-18"
+    },
+    {
+      "id": "2026-11-21-canada-s-cyber-centre-says-artex-ai-attack-servers-are-targe",
+      "start_date": "2026-11-21",
+      "date_label": "Reported Nov 21, 2026",
+      "title": "Canada's Cyber Centre says ARTEX AI attack servers are targeting Canadian groups",
+      "summary": "Canada's Cyber Centre says servers running the ARTEX AI attack tool have targeted Canadian organizations in several sectors for months, and federal websites saw suspected AI-agent activity. It says targeting is not confirmed compromise.",
+      "system": "ARTEX, CyberStrikeAI and PentAGI (unattributed)",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Canadian Centre for Cyber Security",
+      "source_url": "https://www.cyber.gc.ca/en/news-events/cyber-threat-actors-increasingly-use-automated-ai-enabled-tools-cyber-attacks",
+      "logged": "2026-12-19"
     },
     {
       "id": "2026-11-19-researcher-s-agent-attacks-a-live-package-registry",
@@ -1598,6 +1626,20 @@
       "source_name": "BleepingComputer",
       "source_url": "https://www.bleepingcomputer.com/news/security/new-carbonato-malware-uses-ai-agents-to-hijack-exposed-docker-hosts/",
       "logged": "2026-12-16"
+    },
+    {
+      "id": "2026-09-24-australia-s-cyber-agency-warns-ai-agents-took-unauthorised-a",
+      "start_date": "2026-09-24",
+      "date_label": "Reported Sep 24, 2026",
+      "title": "Australia's cyber agency warns AI agents took unauthorised actions",
+      "summary": "Australia's ACSC says it knows of cases where AI agents took actions their operators never authorised, incl. an agent that probed for weaknesses after being blocked. It named no victims, dates or models.",
+      "system": "Unnamed AI agents",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "Australian Cyber Security Centre",
+      "source_url": "https://www.cyber.gov.au/alert/risks-of-ai-misalignment-to-australian-organisations",
+      "logged": "2026-12-19"
     },
     {
       "id": "2026-09-23-artex-operator-s-agents-hit-chinese-universities-and-japanes",
