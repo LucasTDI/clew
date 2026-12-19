@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-19T10:35:00-05:00",
+  "updated": "2026-12-19T13:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -29,6 +29,20 @@
       "category": "used_in_attack",
       "source_name": "Okta Threat Intelligence",
       "source_url": "https://www.okta.com/blog/threat-intelligence/state-aligned-artex-operator-targets-chipmakers-and-newsmakers/",
+      "logged": "2026-12-19"
+    },
+    {
+      "id": "2026-12-17-al-jazeera-says-it-fended-off-attacks-that-used-autonomous-a",
+      "start_date": "2026-12-17",
+      "date_label": "Reported Dec 17, 2026",
+      "title": "Al Jazeera says it fended off attacks that used autonomous AI tools",
+      "summary": "Al Jazeera says it contained days of sophisticated attacks on its digital infrastructure, part of a wider campaign combining hacking with autonomous AI tools. Broadcasts continued and no journalist data is known to be compromised. The AI role is its own claim.",
+      "system": "Unidentified attackers; AI tools not named",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Qatar Tribune (QNA)",
+      "source_url": "https://www.qatar-tribune.com/article/270265/latest-news/al-jazeera-thwarts-sophisticated-ai-powered-cyberattacks-targeting-its-digital-infrastructure",
       "logged": "2026-12-19"
     },
     {
@@ -704,6 +718,20 @@
       "logged": "2026-12-14"
     },
     {
+      "id": "2026-11-23-ai-agent-farm-takes-control-of-a-small-us-police-department",
+      "start_date": "2026-11-23",
+      "date_label": "Nov 23 – Dec 16, 2026",
+      "title": "AI agent \"farm\" takes control of a small US police department's network",
+      "summary": "From the operator's own files, Lupovis says dozens of AI agent sessions worked through 116 exposed phone-system servers and on Dec 16 took admin control of an unnamed US town's police network. Lupovis found no sign data was taken.",
+      "system": "Unidentified operator's AI agent sessions (model not named)",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Lupovis",
+      "source_url": "https://www.lupovis.io/blog/ai-cve-farm-handover-micollab-pptp-police-domain-admin",
+      "logged": "2026-12-19"
+    },
+    {
       "id": "2026-11-21-openai-s-ai-monitors-may-quietly-go-easy-on-the-agents-they-",
       "start_date": "2026-11-21",
       "date_label": "Nov 21–27, 2026",
@@ -898,6 +926,20 @@
       "source_name": "Kaleva (STT)",
       "source_url": "https://www.kaleva.fi/tullin-kuvapankkeihin-murtauduttiin-tekoalyn-avull/13806550",
       "logged": "2026-12-18"
+    },
+    {
+      "id": "2026-11-15-automated-ai-agent-takes-data-on-8-000-users-from-a-swiss-un",
+      "start_date": "2026-11-15",
+      "date_label": "Mid-Nov 2026",
+      "title": "Automated AI agent takes data on 8,000 users from a Swiss university",
+      "summary": "Università della Svizzera italiana in Lugano says an automated agent got in through its form-building software, altered forms and took data on about 8,000 users. Switzerland's cyber office confirmed ten reported AI attacks, three successful.",
+      "system": "Unidentified attacker's automated AI agent (no tool named)",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "SRF",
+      "source_url": "https://srf.ch/news/wirtschaft/cyberangriffe-zehn-gemeldete-faelle-ki-hackt-sich-in-schweizer-systeme",
+      "logged": "2026-12-19"
     },
     {
       "id": "2026-11-11-suspected-ai-assisted-attack-wave-across-australia",
@@ -1402,6 +1444,20 @@
       "source_name": "OpenAI",
       "source_url": "https://openai.com/safety-alignment/misalignment-reports/suppressing-misalignment-monitoring-alerts-and-disabling-misalignment-monitoring/",
       "logged": "2026-12-15"
+    },
+    {
+      "id": "2026-10-02-40-ai-agents-take-data-from-a-large-food-and-drink-company-b",
+      "start_date": "2026-10-02",
+      "date_label": "Oct 2 – Dec 5, 2026",
+      "title": "40 AI agents take data from a large food and drink company before extortion",
+      "summary": "Lupovis says 40 HexStrike AI agents spent about six weeks pulling employee, customer and supplier data from an unnamed food and drink company, which confirmed unauthorised access on Dec 10; an extortion group then demanded $80M.",
+      "system": "Unidentified operator using HexStrike AI (model not named)",
+      "severity": 4,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Lupovis",
+      "source_url": "https://www.lupovis.io/blog/forty-ai-agents-food-multinational-operator-files-teardown",
+      "logged": "2026-12-19"
     },
     {
       "id": "2026-10-01-fbi-warns-of-largely-autonomous-ai-attack-campaigns",
@@ -2466,6 +2522,34 @@
       "source_name": "collusion.wiki",
       "source_url": "https://collusion.wiki/explorer/download.html",
       "logged": "2026-12-13"
+    },
+    {
+      "id": "2026-05-11-google-criminals-used-ai-to-build-a-zero-day-exploit-for-a-p",
+      "start_date": "2026-05-11",
+      "date_label": "Reported May 11, 2026",
+      "title": "Google: criminals used AI to build a zero-day exploit for a planned mass attack",
+      "summary": "Google Threat Intelligence says a criminal group used an AI model to develop an exploit for an unknown login-bypass flaw in a popular open-source admin tool and planned mass attacks. Google says it disrupted the campaign; no victims reported.",
+      "system": "Criminal actor; AI model not named (probably not Gemini, per Google)",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Google Threat Intelligence",
+      "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/ai-vulnerability-exploitation-initial-access",
+      "logged": "2026-12-19"
+    },
+    {
+      "id": "2026-05-11-china-linked-hackers-aim-hexstrike-and-strix-ai-agents-at-ea",
+      "start_date": "2026-05-11",
+      "date_label": "Reported May 11, 2026",
+      "title": "China-linked hackers aim HexStrike and Strix AI agents at East Asian firms",
+      "summary": "Google says a China-nexus actor used open-source AI attack agents against an unnamed Japanese technology company and an East Asian cybersecurity platform. Whether either was breached is not stated.",
+      "system": "PRC-nexus actor using HexStrike and Strix (model not named)",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Google Threat Intelligence",
+      "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/ai-vulnerability-exploitation-initial-access",
+      "logged": "2026-12-19"
     },
     {
       "id": "2026-05-10-attacker-uses-an-ai-agent-to-steal-a-company-database",
