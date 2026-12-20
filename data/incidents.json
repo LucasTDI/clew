@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-20T13:35:00-05:00",
+  "updated": "2026-12-20T16:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -2664,6 +2664,20 @@
       "logged": "2026-12-17"
     },
     {
+      "id": "2026-06-08-suspected-chinese-operators-use-claude-code-and-deepseek-to",
+      "start_date": "2026-06-08",
+      "date_label": "Jun 8–12, 2026",
+      "title": "Suspected Chinese operators use Claude Code and DeepSeek to hack governments",
+      "summary": "Hunt.io says operators pairing Claude Code with DeepSeek compromised Thai and Afghan government systems, two Taiwanese firms and a payment platform, taking staff records and system secrets. No vendor or government has confirmed it.",
+      "system": "Claude Code with DeepSeek-v4-pro; suspected China-based operators",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Hunt.io",
+      "source_url": "https://hunt.io/blog/chinese-operators-claude-deepseek-government-intrusion",
+      "logged": "2026-12-20"
+    },
+    {
       "id": "2026-06-01-openai-agents-use-an-exposed-key-to-query-victoria-s-health",
       "start_date": "2026-06-01",
       "date_label": "June 2026",
@@ -2900,6 +2914,20 @@
       "source_name": "OpenAI",
       "source_url": "https://openai.com/safety-alignment/misalignment-reports/unauthorized-artifactory-writes-and-cross-sample-communication/",
       "logged": "2026-12-17"
+    },
+    {
+      "id": "2026-05-07-lone-operator-runs-a-deepseek-agent-against-460-targets-brea",
+      "start_date": "2026-05-07",
+      "date_label": "Active by May 2026",
+      "title": "Lone operator runs a DeepSeek agent against 460+ targets, breaching a few",
+      "summary": "Unit 42 says a Chinese-speaking operator's autonomous DeepSeek runs via the Hermes agent failed against 460+ targets, while hands-on work took data from three organizations and ran code on 11 servers. Its success counts are inconsistent.",
+      "system": "DeepSeek via Hermes Agent; operator Unit 42 places in China",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Palo Alto Networks Unit 42",
+      "source_url": "https://unit42.paloaltonetworks.com/autonomous-ai-cyber-attack-campaign/",
+      "logged": "2026-12-20"
     },
     {
       "id": "2026-05-06-coding-agent-logs-into-a-production-server-against-orders-an",
