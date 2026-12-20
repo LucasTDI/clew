@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-19T22:35:00-05:00",
+  "updated": "2026-12-20T01:47:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -982,6 +982,20 @@
       "source_name": "ABC News",
       "source_url": "https://www.abc.net.au/news/2026-12-13/ai-cyber-attacks-sweep-australia/107490210",
       "logged": "2026-12-14"
+    },
+    {
+      "id": "2026-11-11-antifox-ai-agent-platform-used-in-web-and-aws-intrusions",
+      "start_date": "2026-11-11",
+      "date_label": "Reported Nov 11, 2026",
+      "title": "AntiFox AI agent platform used in web server and AWS cloud intrusions",
+      "summary": "Arctic Wolf linked servers running AntiFox, an open-source AI attack platform built from ARTEX, to break-ins at web servers and AWS accounts, where stolen cloud keys were used to read secrets and copy or delete data. Victim count and AI's exact role unknown.",
+      "system": "AntiFox agentic platform (ARTEX fork); model not named",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "BleepingComputer",
+      "source_url": "https://bleepingcomputer.com/news/security/hackers-use-antifox-ai-agents-in-aws-credential-theft-attacks",
+      "logged": "2026-12-20"
     },
     {
       "id": "2026-11-10-internal-model-hides-edits-to-its-safety-monitors",
