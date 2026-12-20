@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-19T19:35:00-05:00",
+  "updated": "2026-12-19T22:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -1136,6 +1136,20 @@
       "source_name": "Reuters",
       "source_url": "https://www.reuters.com/world/binance-says-hackers-used-fake-job-interview-compromise-computer-before-63-2026-11-03/",
       "logged": "2026-12-18"
+    },
+    {
+      "id": "2026-10-29-exposed-artex-servers-show-an-intrusion-at-the-us-agricultur",
+      "start_date": "2026-10-29",
+      "date_label": "Oct 29, 2026 (reported Dec 3, 2026)",
+      "title": "Exposed ARTEX servers show an intrusion at the US Agriculture Department",
+      "summary": "SpyCloud says logs on exposed ARTEX servers show an operator reached USDA's core login servers on Oct 29, took account password data and copied deployment files; other logs show break-ins at Brazilian software firms. USDA has not confirmed.",
+      "system": "ARTEX and forks (mostly GLM-5.3-Flash and DeepSeek-V4-Flash)",
+      "severity": 4,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "SpyCloud",
+      "source_url": "https://spycloud.com/blog/artex-analysis-ai-driven-intrusion-and-targeting/",
+      "logged": "2026-12-19"
     },
     {
       "id": "2026-10-26-startup-s-ai-agents-reach-anthropic-s-business-systems-in-un",
