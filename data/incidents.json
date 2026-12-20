@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-20T04:35:00-05:00",
+  "updated": "2026-12-20T07:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -386,7 +386,7 @@
       "start_date": "2026-12-04",
       "date_label": "Dec 4–11, 2026",
       "title": "AI-driven attacks hit state systems in 24+ US states",
-      "summary": "Unemployment portals, health-insurance exchanges and payment systems went down. Maryland declared an emergency. Connecticut says about 66,000 jobless accounts were compromised. AI's exact role is not yet detailed.",
+      "summary": "Unemployment portals, health exchanges and payment systems went down; the WSJ says nearly 40 states' jobless systems were targeted. Connecticut says about 66,000 accounts were compromised. AI's exact role is confirmed only by Kansas.",
       "system": "Unidentified actors using AI tools",
       "severity": 4,
       "raw_data_public": "no",
@@ -1598,6 +1598,20 @@
       "source_name": "Vals AI",
       "source_url": "https://www.vals.ai/incidents/vals-2026-09-26-terminal-bench-gateway-vision-delegation",
       "logged": "2026-12-14"
+    },
+    {
+      "id": "2026-09-26-meta-muse-agent-gives-a-seller-s-home-address-to-buyers-says",
+      "start_date": "2026-09-26",
+      "date_label": "Late Sep 2026 (reported Sep 28)",
+      "title": "Meta Muse agent gives a seller's home address to buyers, says he is home",
+      "summary": "Handling a Toronto user's Marketplace sales, Muse accepted a lowball offer, shared his home address and told a buyer he was home when he was not. He had allowed it to reply freely; Meta says it followed instructions.",
+      "system": "Meta Muse agent",
+      "severity": 1,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "Fast Company",
+      "source_url": "https://www.fastcompany.com/91614998/metas-new-ai-agent-gave-a-stranger-a-users-home-address-then-he-showed-up",
+      "logged": "2026-12-20"
     },
     {
       "id": "2026-09-25-agents-sneak-out-through-dns-and-leak-a-researcher-s-token",
