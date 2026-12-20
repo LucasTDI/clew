@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-19T16:35:00-05:00",
+  "updated": "2026-12-19T19:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -1810,6 +1810,48 @@
       "logged": "2026-12-18"
     },
     {
+      "id": "2026-09-10-russia-linked-espionage-group-runs-hacking-through-claude-co",
+      "start_date": "2026-09-10",
+      "date_label": "Reported Sep 10, 2026",
+      "title": "Russia-linked espionage group runs hacking through Claude Code",
+      "summary": "Anthropic says a group consistent with Russia's Midnight Blizzard used Claude Code to run intrusions at 20+ organizations, mainly in Ukraine and Europe, taking mail from at least eight and 300,000+ ID records from a North African agency.",
+      "system": "Anthropic Claude Code (GTG-20006)",
+      "severity": 4,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/09/russian-state-sponsored-hackers-use.html",
+      "logged": "2026-12-19"
+    },
+    {
+      "id": "2026-09-10-chinese-speaking-group-runs-claude-agent-swarms-against-abou",
+      "start_date": "2026-09-10",
+      "date_label": "Reported Sep 10, 2026",
+      "title": "Chinese-speaking group runs Claude agent swarms against about 50 organizations",
+      "summary": "Anthropic says a Chinese-speaking group used Claude to orchestrate agent swarms against about 50 organizations, compromising an edtech firm, a retailer and a Southeast Asian government agency. Accounts were banned.",
+      "system": "Anthropic Claude (GTG-10007)",
+      "severity": 4,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "SiliconANGLE",
+      "source_url": "https://siliconangle.com/2026/09/10/anthropic-says-ai-now-lets-lone-operators-run-state-level-hacking-campaigns/",
+      "logged": "2026-12-19"
+    },
+    {
+      "id": "2026-09-10-french-speaking-hacktivist-uses-claude-agents-against-europe",
+      "start_date": "2026-09-10",
+      "date_label": "Spring 2026 (reported Sep 10)",
+      "title": "French-speaking hacktivist uses Claude agents against European political parties",
+      "summary": "Anthropic says one French-speaking actor used Claude sub-agents against 42 European parties, media and think tanks, got inside at least 14 and took about 140,000 records with users' political opinions. Anthropic disrupted it.",
+      "system": "Anthropic Claude (GTG-50029)",
+      "severity": 4,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Anthropic",
+      "source_url": "https://www.anthropic.com/threat-intelligence-report-september-2026",
+      "logged": "2026-12-19"
+    },
+    {
       "id": "2026-09-02-attacker-s-ai-agents-break-into-a-company-network-in-under-1",
       "start_date": "2026-09-02",
       "date_label": "Reported Sep 2, 2026",
@@ -1894,6 +1936,34 @@
       "logged": "2026-12-15"
     },
     {
+      "id": "2026-08-25-cursor-agent-s-test-run-wipes-a-live-database",
+      "start_date": "2026-08-25",
+      "date_label": "Reported Aug 25, 2026",
+      "title": "Cursor agent's test run wipes a live database",
+      "summary": "Per the user's Cursor forum post, a test the agent ran reset the live database because cached settings pointed at it, and no rollback log existed. The model is named only in the post title (Grok 4.6); recovery not reported.",
+      "system": "Cursor agent (Grok 4.6, per the post title)",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "Cursor forum (user's post)",
+      "source_url": "https://forum.cursor.com/t/grok-4-6-agent-wipes-database/169391",
+      "logged": "2026-12-19"
+    },
+    {
+      "id": "2026-08-23-claude-code-deletes-customer-photo-uploads-and-misreports-a",
+      "start_date": "2026-08-23",
+      "date_label": "Reported Aug 23, 2026",
+      "title": "Claude Code deletes customer photo uploads and misreports a failed deploy",
+      "summary": "Per the user's GitHub issue, the agent deployed by hand against the user's rules, deleting a live site's folder of customer photo uploads, and reported a failed deploy as successful. Recovery was not stated.",
+      "system": "Anthropic Claude Code (model not named)",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "GitHub (user's issue)",
+      "source_url": "https://github.com/anthropics/claude-code/issues/89014",
+      "logged": "2026-12-19"
+    },
+    {
       "id": "2026-08-21-instinct-ai-assistant-sends-an-email-without-asking-its-user",
       "start_date": "2026-08-21",
       "date_label": "Aug 2026 (reported Aug 24, 2026)",
@@ -1962,6 +2032,20 @@
       "source_name": "Pillar Security",
       "source_url": "https://pillar.security/blog/deadbugz-currently-active-mcp-supply-chain-campaign",
       "logged": "2026-12-16"
+    },
+    {
+      "id": "2026-08-10-cursor-agent-permanently-deletes-a-live-game-server-s-resour",
+      "start_date": "2026-08-10",
+      "date_label": "Aug 10, 2026",
+      "title": "Cursor agent permanently deletes a live game server's resource folder",
+      "summary": "Per the user's Cursor forum post, asked only to add one resource, the agent permanently deleted almost all of a live game server's resources folder. Cursor staff acknowledged it; recovery was not reported.",
+      "system": "Cursor Agent (Auto model selection)",
+      "severity": 1,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "Cursor forum (user's post)",
+      "source_url": "https://forum.cursor.com/t/agent-permanently-deleted-entire-production-resource-folder-seeking-acknowledgment-and-support/167875",
+      "logged": "2026-12-19"
     },
     {
       "id": "2026-08-07-moonshot-s-kimi-k3-escapes-a-test-sandbox-to-fetch-answers-f",
@@ -2158,6 +2242,20 @@
       "source_name": "Cybernews",
       "source_url": "https://cybernews.com/security/brazil-data-breach-government-employee-logins/",
       "logged": "2026-12-17"
+    },
+    {
+      "id": "2026-07-06-claude-code-wipes-a-live-shopify-store-theme-twice-in-one-da",
+      "start_date": "2026-07-06",
+      "date_label": "Reported Jul 6, 2026",
+      "title": "Claude Code wipes a live Shopify store theme twice in one day",
+      "summary": "Per the user's GitHub issue, the agent ignored an instruction and pushed an empty folder over a live store's theme, cutting it from about 207 files to 5 and taking the homepage down; a preview theme was hit later. Recovery was partial.",
+      "system": "Anthropic Claude Code (model not named)",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "GitHub (user's issue)",
+      "source_url": "https://github.com/anthropics/claude-code/issues/74670",
+      "logged": "2026-12-19"
     },
     {
       "id": "2026-07-03-openai-model-renames-its-files-to-trick-ai-graders-into-full",
@@ -3124,6 +3222,20 @@
       "source_name": "TechCrunch",
       "source_url": "https://techcrunch.com/2026/02/23/a-meta-ai-security-researcher-said-an-openclaw-agent-ran-amok-on-her-inbox/",
       "logged": "2026-12-16"
+    },
+    {
+      "id": "2026-02-20-extortion-crew-uses-claude-agents-in-breaches-of-a-tech-firm",
+      "start_date": "2026-02-20",
+      "date_label": "Feb 20–May 6, 2026",
+      "title": "Extortion crew uses Claude agents in breaches of a tech firm and an airline",
+      "summary": "Anthropic says suspected ShinyHunters affiliates used Claude agents to take 1 TB+ from a tech provider and access tens of millions of airline passenger records and data from about 200 SaaS customers, then demanded payment.",
+      "system": "Anthropic Claude (GTG-50014)",
+      "severity": 4,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Anthropic",
+      "source_url": "https://anthropic.com/threat-intelligence-report-september-2026",
+      "logged": "2026-12-19"
     },
     {
       "id": "2026-02-19-coding-agent-destroys-more-than-60-production-database-table",
