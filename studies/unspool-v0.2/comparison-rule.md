@@ -27,3 +27,12 @@ All three conditions must hold.
 - **v0.2** is the next version, built to fix the weaknesses listed in [`../dsewiki/practice-exams/README.md`](../dsewiki/practice-exams/README.md).
 - **New blind exams** are written by separate sessions that have never seen Unspool's code. Neither version is developed or tuned on them.
 - Under section 12 of the [Study 1 test plan](../dsewiki/test-plan.md), v0.2 is never scored on the DSEWiki export or on practice exams 1 and 2.
+
+## Version that sits the exams
+
+- **Commit:** `57d5fc08971b4d018ee2a2d0b9cfbf4d53796ab8` in the `unspool` repository, branch `v0.2`.
+- **Tag:** `v0.2-exam` marks this commit.
+- **Date:** 20 December 2026.
+- This is the version of v0.2 that sits the new blind exams. Every run writes its commit into `run-info.json`, so a run can be checked against the hash above.
+- No code changes after this commit before the exams. v0.2 is not frozen: at most one round of fixes is allowed between the final blind exam and the freeze, and any such change is recorded, dated, in Unspool's `DEVLOG.md`.
+- v0.1 sits the same exams at commit `1c4984e` (tag `v0.1`).
