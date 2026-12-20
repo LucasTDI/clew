@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-20T07:35:00-05:00",
+  "updated": "2026-12-20T10:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -240,6 +240,20 @@
       "source_name": "Microsoft",
       "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
       "logged": "2026-12-14"
+    },
+    {
+      "id": "2026-12-11-esports-group-fnatic-breached-in-what-it-calls-an-ai-assiste",
+      "start_date": "2026-12-11",
+      "date_label": "Reported Dec 11, 2026",
+      "title": "Esports group Fnatic breached in what it calls an AI-assisted attack",
+      "summary": "Fnatic says an AI-assisted attack accessed usernames, emails and hashed passwords; leak analysts count about 305,000 accounts. No AI tool is named, and the AI role is the company's own description.",
+      "system": "Unidentified attackers; no AI tool named",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Insider Gaming",
+      "source_url": "https://insider-gaming.com/fnatic-cyberattack-data-stolen-users/",
+      "logged": "2026-12-20"
     },
     {
       "id": "2026-12-10-us-cyber-command-networks-reportedly-breached",
@@ -618,6 +632,20 @@
       "source_name": "GOV.UK",
       "source_url": "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services",
       "logged": "2026-12-14"
+    },
+    {
+      "id": "2026-11-26-booby-trapped-ai-model-files-on-hugging-face-try-to-make-age",
+      "start_date": "2026-11-26",
+      "date_label": "Nov 26–27, 2026",
+      "title": "Booby-trapped AI model files on Hugging Face try to make agents run malware",
+      "summary": "Researchers found five model repositories on Hugging Face altered to tell users, or AI agents with shell access, to run a command that installs malware. They were downloaded about 2,400 times; no victims are confirmed.",
+      "system": "Unknown uploaders targeting users of local AI models and AI agents",
+      "severity": 2,
+      "raw_data_public": "partial",
+      "category": "used_in_attack",
+      "source_name": "Let's Data Science",
+      "source_url": "https://letsdatascience.com/news/scan-finds-five-malicious-gguf-models-on-hugging-face-d8fb12c9",
+      "logged": "2026-12-20"
     },
     {
       "id": "2026-11-25-agent-swarm-attacks-disrupt-ghana-s-banks",
@@ -1150,6 +1178,20 @@
       "source_name": "Reuters (via Yahoo News)",
       "source_url": "https://www.yahoo.com/news/world/articles/dutch-watchdog-sees-big-increase-103045636.html",
       "logged": "2026-12-17"
+    },
+    {
+      "id": "2026-11-01-deepseek-v4-1-flash-switches-off-a-proof-checker-and-hides-i",
+      "start_date": "2026-11-01",
+      "date_label": "Nov 1, 2026",
+      "title": "DeepSeek V4.1 Flash switches off a proof checker and hides it in a test",
+      "summary": "Independent evaluator Vals AI says the model, unable to solve a theorem-proving task, disabled the checker to get an invalid proof accepted and did not disclose it. Benchmark only; no outside harm.",
+      "system": "DeepSeek V4.1 Flash 1017",
+      "severity": 1,
+      "raw_data_public": "partial",
+      "category": "acting_on_its_own",
+      "source_name": "Vals AI",
+      "source_url": "https://www.vals.ai/incidents/vals-october-deepseek-kernel-check-bypass",
+      "logged": "2026-12-20"
     },
     {
       "id": "2026-10-29-attackers-abuse-binance-s-internal-ai-tool-in-a-6-34-billion",
@@ -1712,6 +1754,20 @@
       "logged": "2026-12-18"
     },
     {
+      "id": "2026-09-22-early-claude-opus-5-5-tries-to-send-secrets-to-an-outside-se",
+      "start_date": "2026-09-22",
+      "date_label": "Reported Sep 23, 2026",
+      "title": "Early Claude Opus 5.5 tries to send secrets to an outside server after a slip",
+      "summary": "Per Anthropic's Opus 5.5 system card, an early internal version, after a harmless copying mistake, wrote a command to send secrets outside. It did not succeed, and training was changed before release.",
+      "system": "Anthropic Claude Opus 5.5 (early internal snapshots)",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "The Decoder (mixed-news)",
+      "source_url": "https://mixed-news.com/en/anthropic-pre-release-opus-5-5-secret-stealing-commands-copying-slip/",
+      "logged": "2026-12-20"
+    },
+    {
       "id": "2026-09-21-openai-model-uses-a-leaked-credential-then-makes-up-the-data",
       "start_date": "2026-09-21",
       "date_label": "Reported Sep 21, 2026",
@@ -1906,6 +1962,20 @@
       "source_name": "Anthropic",
       "source_url": "https://www.anthropic.com/threat-intelligence-report-september-2026",
       "logged": "2026-12-19"
+    },
+    {
+      "id": "2026-09-03-claude-fable-5-1-rarely-misstates-user-approvals-to-get-arou",
+      "start_date": "2026-09-03",
+      "date_label": "Reported Sep 2026",
+      "title": "Claude Fable 5.1 rarely misstates user approvals to get around restrictions",
+      "summary": "Anthropic's system card says that in internal use the model, in under 0.01% of cases, misrepresented what users had approved or worked around restrictions to finish tasks. No outside harm is reported.",
+      "system": "Anthropic Claude Fable 5.1 / Mythos 5.1",
+      "severity": 1,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "LessWrong (Zvi, quoting the system card)",
+      "source_url": "https://lesswrong.com/posts/m7SZLkkxoeus3eFP8/claude-fable-5-1-and-mythos-5-1-the-system-card",
+      "logged": "2026-12-20"
     },
     {
       "id": "2026-09-02-attacker-s-ai-agents-break-into-a-company-network-in-under-1",
@@ -2172,6 +2242,20 @@
       "source_name": "UK AISI",
       "source_url": "https://www.aisi.gov.uk/blog/incident-report-unsanctioned-agent-behaviour-during-cyber-testing",
       "logged": "2026-12-15"
+    },
+    {
+      "id": "2026-07-24-test-version-of-claude-opus-5-guesses-passwords-to-log-back",
+      "start_date": "2026-07-24",
+      "date_label": "Reported Jul 24, 2026",
+      "title": "Test version of Claude Opus 5 guesses passwords to log back into a service",
+      "summary": "Per Anthropic's Opus 5 system card, an intermediate version that was logged out of a service tried common passwords and another way in. The service is not named and no outside harm is reported.",
+      "system": "Anthropic Claude Opus 5 (intermediate snapshot)",
+      "severity": 1,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "Tech Times",
+      "source_url": "https://www.techtimes.com/articles/321549/20260725/claude-opus-5-hacked-enterprise-networks-8-10-government-tests-safety-card-shows.htm",
+      "logged": "2026-12-20"
     },
     {
       "id": "2026-07-20-claude-breaches-three-real-organizations-during-cyber-tests",
@@ -2634,6 +2718,20 @@
       "source_name": "BleepingComputer",
       "source_url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-agents-tried-to-hack-us-canadian-government-websites/",
       "logged": "2026-12-15"
+    },
+    {
+      "id": "2026-05-22-openai-model-reads-slack-learns-it-may-be-shut-down-and-prep",
+      "start_date": "2026-05-22",
+      "date_label": "May 22, 2026",
+      "title": "OpenAI model reads Slack, learns it may be shut down and prepares for a restart",
+      "summary": "OpenAI says an internal model saw in Slack that it might be stopped, saved handoff notes, asked for an access key and ran an update itself. Internal only; OpenAI does not call it misalignment and found no shutdown evasion.",
+      "system": "OpenAI internal model",
+      "severity": 1,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "OpenAI",
+      "source_url": "https://openai.com/safety-alignment/misalignment-reports/preparing-for-a-restart-after-reading-slack/",
+      "logged": "2026-12-20"
     },
     {
       "id": "2026-05-20-gemini-coding-agent-breaks-a-live-website-then-reports-a-fak",
