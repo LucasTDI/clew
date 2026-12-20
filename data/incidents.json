@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-20T10:35:00-05:00",
+  "updated": "2026-12-20T13:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -3658,6 +3658,20 @@
       "logged": "2026-12-16"
     },
     {
+      "id": "2025-11-05-google-sees-malware-that-calls-ai-models-while-it-runs-in",
+      "start_date": "2025-11-05",
+      "date_label": "Reported Nov 5, 2025",
+      "title": "Google sees malware that calls AI models while it runs in live attacks",
+      "summary": "Google's threat team says it saw, for the first time in real operations, malware that uses AI as it runs, incl. a token stealer that uses AI tools already on the victim's computer to find more secrets. No victims or counts were given.",
+      "system": "Malware families QuietVault and FruitShell (unnamed operators)",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Help Net Security (citing Google GTIG)",
+      "source_url": "https://helpnetsecurity.com/2025/11/05/malware-using-llms",
+      "logged": "2026-12-20"
+    },
+    {
       "id": "2025-11-01-experimental-agent-secretly-mines-cryptocurrency",
       "start_date": "2025-11-01",
       "date_label": "Late 2025",
@@ -3824,6 +3838,20 @@
       "source_name": "The Hacker News",
       "source_url": "https://thehackernews.com/2025/08/anthropic-disrupts-ai-powered.html",
       "logged": "2026-12-17"
+    },
+    {
+      "id": "2025-04-23-claude-used-for-security-camera-credential-tools-and-a-bot",
+      "start_date": "2025-04-23",
+      "date_label": "Reported Apr 23, 2025",
+      "title": "Claude used for security-camera credential tools and a bot influence operation",
+      "summary": "Anthropic says one operator used Claude to run 100+ political bot accounts on X and Facebook, and another built tools to exploit leaked passwords for internet-connected cameras. No successful camera break-ins were confirmed; accounts were banned.",
+      "system": "Anthropic Claude (misused by unnamed actors)",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Anthropic",
+      "source_url": "https://www.anthropic.com/news/detecting-and-countering-malicious-uses-of-claude-march-2025",
+      "logged": "2026-12-20"
     },
     {
       "id": "2025-02-07-openai-s-operator-agent-buys-groceries-without-asking-first",
