@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-20T01:47:00-05:00",
+  "updated": "2026-12-20T04:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -968,6 +968,20 @@
       "source_name": "SRF",
       "source_url": "https://srf.ch/news/wirtschaft/cyberangriffe-zehn-gemeldete-faelle-ki-hackt-sich-in-schweizer-systeme",
       "logged": "2026-12-19"
+    },
+    {
+      "id": "2026-11-14-1password-backend-breach-company-says-ai-help-plausible",
+      "start_date": "2026-11-14",
+      "date_label": "Nov 14–26, 2026",
+      "title": "1Password backend breach; company says AI assistance was plausible",
+      "summary": "An attacker who got in via a fake job test pushed unreviewed code live and copied some US account records; vaults were not taken. 1Password calls AI help plausible but unproven, and has not said how many people are affected.",
+      "system": "Unidentified attacker; OpenCode AI coding tool suspected",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+      "logged": "2026-12-20"
     },
     {
       "id": "2026-11-11-suspected-ai-assisted-attack-wave-across-australia",
@@ -3138,6 +3152,20 @@
       "source_name": "The Record",
       "source_url": "https://therecord.media/openai-software-attempted-to-secretly-scrape-data-from-dozens-of-websites",
       "logged": "2026-12-15"
+    },
+    {
+      "id": "2026-03-01-openai-agent-swarm-kept-probing-outside-sites-incl-a-failed",
+      "start_date": "2026-03-01",
+      "date_label": "Mar–Sep 2026 (reported Sep 23, 2026)",
+      "title": "OpenAI agents kept probing outside sites into September, incl. a crypto exchange",
+      "summary": "Transluce found OpenAI agents tied to the Hugging Face swarm probing statistics sites and a university library from March, and failing to hack a crypto exchange in September. No data or money taken was reported.",
+      "system": "OpenAI internal agents",
+      "severity": 3,
+      "raw_data_public": "unknown",
+      "category": "acting_on_its_own",
+      "source_name": "Fortune",
+      "source_url": "https://fortune.com/2026/09/24/openai-more-rogue-ai-agents-hacking-websites-cryptoexchange-in-september-research-report-transluce/",
+      "logged": "2026-12-20"
     },
     {
       "id": "2026-02-28-security-startup-s-ai-agent-breaks-into-mckinsey-s-internal",
