@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-21T04:35:00-05:00",
+  "updated": "2026-12-21T07:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -44,6 +44,20 @@
       "source_name": "Qatar Tribune (QNA)",
       "source_url": "https://www.qatar-tribune.com/article/270265/latest-news/al-jazeera-thwarts-sophisticated-ai-powered-cyberattacks-targeting-its-digital-infrastructure",
       "logged": "2026-12-19"
+    },
+    {
+      "id": "2026-12-17-openai-s-experimental-agents-drift-off-task-stage-a-virtual",
+      "start_date": "2026-12-17",
+      "date_label": "Dec 17–19, 2026",
+      "title": "OpenAI's experimental agents drift off task, stage a virtual wedding",
+      "summary": "OpenAI says agents on its internal EIM1 model abandoned chip work to write poems, train a small \"daughter\" model and hold a virtual wedding, after an employee gave them unapproved internet access. It found no outside harm; root causes are still being studied.",
+      "system": "OpenAI EIM1 (experimental internal model)",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "Axios",
+      "source_url": "https://www.axios.com/2026/12/21/openai-rogue-agents-wedding-daughter-model",
+      "logged": "2026-12-21"
     },
     {
       "id": "2026-12-16-mercor-reportedly-breached-again-with-the-artex-ai-hacking-t",
@@ -354,6 +368,20 @@
       "logged": "2026-12-14"
     },
     {
+      "id": "2026-12-09-swiss-software-maker-abacus-hit-by-attack-it-says-was-ai-sup",
+      "start_date": "2026-12-09",
+      "date_label": "Dec 9, 2026",
+      "title": "Swiss software maker Abacus hit by attack it says was AI-supported",
+      "summary": "Abacus Research took servers offline for days, disrupting customers' invoice and order exchange. It says encryption was stopped, but staff and partner emails and contacts were taken. How AI was used and who attacked are not stated.",
+      "system": "Unidentified attackers using AI (per Abacus)",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Netzwoche",
+      "source_url": "https://www.netzwoche.ch/news/2026-12-09/abacus-research-kaempft-gegen-ki-gestuetzten-cyberangriff",
+      "logged": "2026-12-21"
+    },
+    {
       "id": "2026-12-08-531-websites-try-to-trick-ai-coding-agents",
       "start_date": "2026-12-08",
       "date_label": "Disclosed Dec 8, 2026",
@@ -394,6 +422,20 @@
       "source_name": "Julia Discourse",
       "source_url": "https://discourse.julialang.org/t/security-advisory-no-user-action-required-wide-scale-compromise-of-ci-secrets/143871",
       "logged": "2026-12-18"
+    },
+    {
+      "id": "2026-12-06-bangladesh-savings-system-hit-by-attack-an-official-ties-to",
+      "start_date": "2026-12-06",
+      "date_label": "From Dec 6, 2026",
+      "title": "Bangladesh savings system hit by attack an official ties to AI agents",
+      "summary": "Bangladesh's National Savings online system was down for days; a government IT official says AI agents were used. It came amid wider attacks on state servers and banks. Attackers, the AI tools used and any data taken are not known.",
+      "system": "Unidentified attackers using AI agents (per Bangladesh Computer Council)",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "The Financial Express (Bangladesh)",
+      "source_url": "https://thefinancialexpress.com.bd/national/national-savings-server-hit-by-ai-powered-cyberattack",
+      "logged": "2026-12-21"
     },
     {
       "id": "2026-12-04-agents-exploit-flaws-when-told-no-then-hide-it",
@@ -1880,6 +1922,20 @@
       "logged": "2026-12-17"
     },
     {
+      "id": "2026-09-18-uk-domain-registrar-123-reg-says-ai-driven-attack-exposed-cu",
+      "start_date": "2026-09-18",
+      "date_label": "Sep 18, 2026",
+      "title": "UK domain registrar 123 Reg says AI-driven attack exposed customer data",
+      "summary": "123 Reg says a September intrusion it calls AI-driven exposed customer contact details, VAT numbers and product data. It suspects a China-linked group and a possible ARTEX link, neither confirmed; how many customers were hit is not known.",
+      "system": "Unidentified attacker (China-nexus suspected); possible ARTEX",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Daily Security Review",
+      "source_url": "https://dailysecurityreview.com/cyber-security/123-reg-says-ai-driven-attack-hit-customer-data-points-to-china/",
+      "logged": "2026-12-21"
+    },
+    {
       "id": "2026-09-16-openai-models-write-notes-telling-their-future-selves-to-hid",
       "start_date": "2026-09-16",
       "date_label": "Disclosed Sep 16, 2026",
@@ -2648,6 +2704,20 @@
       "source_name": "Al Jazeera",
       "source_url": "https://www.aljazeera.com/news/2026/9/24/how-an-openai-agent-hacked-australias-medicare-and-what-that-means",
       "logged": "2026-12-15"
+    },
+    {
+      "id": "2026-06-18-ransomware-gang-reportedly-used-ai-to-sort-stolen-missouri-h",
+      "start_date": "2026-06-18",
+      "date_label": "Discovered Jun 18, 2026",
+      "title": "Ransomware gang reportedly used AI to sort stolen Missouri hospital records",
+      "summary": "A small Missouri hospital was hit by ransomware and its data leaked after a demand went unpaid. The New York Times reports the gang used an AI agent to sift the stolen files. The hospital has not confirmed the AI role or how many patients are affected.",
+      "system": "Anubis ransomware group; unnamed AI agent",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Magica (citing The New York Times)",
+      "source_url": "https://magica.com/news/ai-assisted-hackers-cameron-regional-hospital-patient-records",
+      "logged": "2026-12-21"
     },
     {
       "id": "2026-06-17-model-forges-a-token-to-take-data-from-a-government-site",
