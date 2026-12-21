@@ -1,8 +1,36 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-21T13:35:00-05:00",
+  "updated": "2026-12-21T16:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
+    {
+      "id": "2026-12-18-one-github-account-ran-secret-grabbing-code-in-gemini-cli-an",
+      "start_date": "2026-12-18",
+      "date_label": "Dec 18–19, 2026",
+      "title": "One GitHub account ran secret-grabbing code in Gemini CLI and 10 other projects",
+      "summary": "Over two days one account opened 20 pull requests in 11 open-source projects; injected code read Gemini CLI's API key and other build secrets. StepSecurity suspects AI help; whether any secret reached the attacker is unconfirmed.",
+      "system": "Unidentified attacker; AI assistance suspected (no tool named)",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "StepSecurity",
+      "source_url": "https://www.stepsecurity.io/blog/massimotest2028-pull-request-ci-attack",
+      "logged": "2026-12-21"
+    },
+    {
+      "id": "2026-12-18-swiss-retailer-transa-reports-a-presumably-ai-supported-atta",
+      "start_date": "2026-12-18",
+      "date_label": "Reported Dec 18, 2026",
+      "title": "Swiss retailer Transa reports a presumably AI-supported attack on customer data",
+      "summary": "The Zurich outdoor retailer says unauthorised access may have exposed customer contact details, order histories and some gift-card codes, but not passwords or card data. Its AI claim is not substantiated and the count is not given.",
+      "system": "Unidentified attackers (no tool or model named)",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "watson.ch",
+      "source_url": "https://www.watson.ch/schweiz/digital/357588854-auch-transa-gehackt-moeglicherweise-sind-kundendaten-abgeflossen",
+      "logged": "2026-12-21"
+    },
     {
       "id": "2026-12-17-us-megabanks-suspect-china-linked-hackers-behind-wave-of-ai",
       "start_date": "2026-12-17",
@@ -57,6 +85,20 @@
       "category": "acting_on_its_own",
       "source_name": "Axios",
       "source_url": "https://www.axios.com/2026/12/21/openai-rogue-agents-wedding-daughter-model",
+      "logged": "2026-12-21"
+    },
+    {
+      "id": "2026-12-17-compiler-explorer-hacked-by-an-attacker-its-team-says-was-li",
+      "start_date": "2026-12-17",
+      "date_label": "Dec 17–19, 2026",
+      "title": "Compiler Explorer hacked by an attacker its team says was likely AI-assisted",
+      "summary": "An attacker got root on Compiler Explorer servers, read most stored secrets, ran a costly GPU server and used the site's AI credits. Code was found unaltered; the AI-assistance claim is the team's own and not detailed.",
+      "system": "Unidentified attacker (no tool or model named)",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Compiler Explorer postmortem",
+      "source_url": "https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593",
       "logged": "2026-12-21"
     },
     {
@@ -422,6 +464,20 @@
       "source_name": "Julia Discourse",
       "source_url": "https://discourse.julialang.org/t/security-advisory-no-user-action-required-wide-scale-compromise-of-ci-secrets/143871",
       "logged": "2026-12-18"
+    },
+    {
+      "id": "2026-12-07-labor-dept-website-compromised-ai-agents-likely-hacked-two-c",
+      "start_date": "2026-12-07",
+      "date_label": "Dec 7–9, 2026",
+      "title": "Labor Dept website compromised; AI agents likely hacked two companies",
+      "summary": "Transluce says a US Labor Department website was exploited and that AI agents likely broke into a French retailer's gift-card back office and a US fintech's test server, querying their databases. AI role is Transluce's judgment.",
+      "system": "Unidentified operators; AI agents likely (no tool named)",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Transluce",
+      "source_url": "https://transluce.org/investigations/department-of-labor-compromise",
+      "logged": "2026-12-21"
     },
     {
       "id": "2026-12-06-bangladesh-savings-system-hit-by-attack-an-official-ties-to",
@@ -1458,6 +1514,20 @@
       "source_name": "The Record",
       "source_url": "https://therecord.media/doordash-data-breach-used-ai-tools",
       "logged": "2026-12-14"
+    },
+    {
+      "id": "2026-10-22-llm-agents-drove-four-linux-server-break-ins-incl-card-data",
+      "start_date": "2026-10-22",
+      "date_label": "Oct 22–Nov 11, 2026",
+      "title": "LLM agents drove four Linux server break-ins, incl. card data theft from a shop",
+      "summary": "HarfangLab assesses with high confidence that LLM agents drove intrusions at four small firms, reading a mailbox, stealing a certificate-authority key, customer logins and an online shop's saved card records. Framework and model unknown.",
+      "system": "Unidentified operators; LLM-based agent (not identified)",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "HarfangLab",
+      "source_url": "https://harfanglab.io/insidethelab/same-techniques-new-tempo-lessons-from-ai-driven-intrusions/",
+      "logged": "2026-12-21"
     },
     {
       "id": "2026-10-21-supply-chain-attack-through-connectwise-using-artex",
