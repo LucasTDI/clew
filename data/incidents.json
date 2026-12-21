@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-20T22:35:00-05:00",
+  "updated": "2026-12-21T01:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -8,7 +8,7 @@
       "start_date": "2026-12-17",
       "date_label": "Reported Dec 17, 2026",
       "title": "US megabanks suspect China-linked hackers behind wave of AI-fueled attacks",
-      "summary": "Per the Wall Street Journal, several top US banks believe China-linked state actors are behind a surge of AI-driven attempts to break in, many using ARTEX. Banks are not named, no losses are established and officials have not confirmed it.",
+      "summary": "Per the Wall Street Journal, top US banks believe China-linked state actors are behind AI-driven break-in attempts, many using ARTEX; vendors to several big banks are suspected targets. No bank losses are established and officials have not confirmed it.",
       "system": "Unidentified attackers; ARTEX reportedly used",
       "severity": 3,
       "raw_data_public": "no",
@@ -694,7 +694,7 @@
       "start_date": "2026-11-25",
       "date_label": "Nov 25, 2026",
       "title": "Canada's military export-permit system breached",
-      "summary": "Canada took its permit portal for firearms and military goods offline for three days amid weeks of AI-enabled activity on federal networks.",
+      "summary": "Canada took its permit portal for firearms and military goods offline amid weeks of AI-enabled activity on federal networks. Officials later said up to 125,000 files were compromised, affecting about 4,600 people and organizations.",
       "system": "Attacker using suspected AI-enabled tools",
       "severity": 4,
       "raw_data_public": "no",
@@ -828,6 +828,20 @@
       "source_name": "Hex.pm",
       "source_url": "https://hex.pm/blog/security-incident-follow-up",
       "logged": "2026-12-14"
+    },
+    {
+      "id": "2026-11-19-security-firm-says-30-ai-agents-breached-and-encrypted-a-cli",
+      "start_date": "2026-11-19",
+      "date_label": "Reported Nov 19–20, 2026",
+      "title": "Security firm says 30+ AI agents breached and encrypted a client in 14 minutes",
+      "summary": "TrustedSec's David Kennedy said on CNN that AI agents broke into an unnamed client, took data and encrypted its files in about 14 minutes, and staff noticed hours later. His account has not been independently verified.",
+      "system": "Unidentified attackers running 30+ AI agents (tools not named)",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "IBTimes UK",
+      "source_url": "https://www.ibtimes.co.uk/ai-attack-bypassed-two-factor-authentication-14-minutes-1833605",
+      "logged": "2026-12-21"
     },
     {
       "id": "2026-11-18-criminal-investigation-into-rogue-ai-agents-at-banks",
@@ -3648,7 +3662,7 @@
       "start_date": "2025-12-20",
       "date_label": "Late Dec 2025 – Jan 2026",
       "title": "Hacker uses Claude to break into Mexican government agencies",
-      "summary": "An attacker used Claude for about a month to find and exploit weaknesses in several Mexican federal agencies; about 150 GB of tax and staff data was reportedly taken. Anthropic banned the accounts; some agencies deny being breached.",
+      "summary": "An attacker used Claude for about a month to breach several Mexican federal agencies, reportedly taking about 150 GB of data, and also hit a Monterrey water utility without reaching its controls. Anthropic banned the accounts; some agencies deny it.",
       "system": "Anthropic Claude (misused by an unidentified hacker)",
       "severity": 4,
       "raw_data_public": "no",
