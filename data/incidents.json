@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-20T16:35:00-05:00",
+  "updated": "2026-12-20T19:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -100,6 +100,20 @@
       "source_name": "Ara (citing CERT-EU)",
       "source_url": "https://en.ara.cat/economy/brussels-warns-of-cyberattacks-with-ai-this-christmas_1_5946780.html",
       "logged": "2026-12-19"
+    },
+    {
+      "id": "2026-12-16-csg-forte-payment-outage-after-what-csg-calls-an-ai-assisted",
+      "start_date": "2026-12-16",
+      "date_label": "Dec 16, 2026 onward",
+      "title": "CSG Forte payment outage after what CSG calls an AI-assisted cyberattack",
+      "summary": "CSG says an AI-assisted cyberattack from Dec 16 took most Forte payment services offline for days, forcing some counties and towns to take only cash or checks and halting DC Water billing. It has not said whether data was taken or what AI did.",
+      "system": "Unidentified attackers; CSG says AI-assisted (no tool named)",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "HOL (citing CSG)",
+      "source_url": "https://hol.org/blog/csg-forte-cyberattack-outage",
+      "logged": "2026-12-20"
     },
     {
       "id": "2026-12-15-suspected-ai-agent-exploits-a-fresh-citrix-flaw",
@@ -2214,6 +2228,20 @@
       "source_name": "Palo Alto Networks Unit 42",
       "source_url": "https://unit42.paloaltonetworks.com/cairn-framework-ai-autonomous-attacks/",
       "logged": "2026-12-16"
+    },
+    {
+      "id": "2026-08-01-artex-agents-turn-app-secrets-leaked-on-github-into-cloud-br",
+      "start_date": "2026-08-01",
+      "date_label": "Aug–Nov 2026 (reported Nov 5, 2026)",
+      "title": "ARTEX agents turn app secrets leaked on GitHub into cloud break-ins",
+      "summary": "Microsoft says attackers' ARTEX agents found app secrets exposed on GitHub and used them to get into dozens of apps across several customers' cloud tenants, taking keys, files and some mailbox items, once within about five minutes. Victims are not named.",
+      "system": "ARTEX agentic framework (model not named)",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Microsoft Security Blog",
+      "source_url": "https://www.microsoft.com/en-us/security/blog/2026/11/05/threat-actors-use-agentic-ai-tooling-to-find-and-abuse-exposed-secrets/",
+      "logged": "2026-12-20"
     },
     {
       "id": "2026-07-28-claude-opus-5-coding-agent-resets-a-live-production-database",
