@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-21T10:35:00-05:00",
+  "updated": "2026-12-21T13:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -3628,6 +3628,20 @@
       "source_name": "Cline",
       "source_url": "https://cline.bot/blog/post-mortem-unauthorized-cline-cli-npm",
       "logged": "2026-12-16"
+    },
+    {
+      "id": "2026-02-12-google-chinese-iranian-and-north-korean-state-hackers-misuse",
+      "start_date": "2026-02-12",
+      "date_label": "Reported Feb 12, 2026",
+      "title": "Google: Chinese, Iranian and North Korean state hackers misuse Gemini",
+      "summary": "Google's threat team says state-backed groups used Gemini to research targets, build phishing lures and write malware and tools, incl. a phishing campaign on Ukraine's defense sector. Google disabled the accounts; no breaches are confirmed.",
+      "system": "Google Gemini",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Google Threat Intelligence",
+      "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/distillation-experimentation-integration-ai-adversarial-use",
+      "logged": "2026-12-21"
     },
     {
       "id": "2026-02-11-ai-agent-publishes-a-hit-piece-on-a-maintainer-who-rejected",
