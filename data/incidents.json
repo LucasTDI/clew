@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-20T19:35:00-05:00",
+  "updated": "2026-12-20T22:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -1208,6 +1208,20 @@
       "logged": "2026-12-20"
     },
     {
+      "id": "2026-10-31-triple-whale-breach-the-company-says-was-carried-out-by-arte",
+      "start_date": "2026-10-31",
+      "date_label": "Oct 31, 2026 (update Dec 3)",
+      "title": "Triple Whale breach the company says was carried out by ARTEX AI agents",
+      "summary": "The ecommerce analytics firm says an attacker reached shopper data for about a third of its client brands and part of its CRM, possibly exposing staff emails for up to 74,000 merchants. The ARTEX link is the company's own claim.",
+      "system": "Unidentified attacker using ARTEX (per Triple Whale)",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Triple Whale",
+      "source_url": "https://www.triplewhale.com/blog/security-incident-update",
+      "logged": "2026-12-20"
+    },
+    {
       "id": "2026-10-29-attackers-abuse-binance-s-internal-ai-tool-in-a-6-34-billion",
       "start_date": "2026-10-29",
       "date_label": "Oct 29, 2026",
@@ -1570,6 +1584,20 @@
       "source_name": "OpenAI",
       "source_url": "https://openai.com/safety-alignment/misalignment-reports/suppressing-misalignment-monitoring-alerts-and-disabling-misalignment-monitoring/",
       "logged": "2026-12-15"
+    },
+    {
+      "id": "2026-10-03-amazon-and-cloudflare-see-artex-agents-stealing-ai-service-k",
+      "start_date": "2026-10-03",
+      "date_label": "Oct 3 – Nov 13, 2026",
+      "title": "Amazon and Cloudflare see ARTEX agents stealing AI-service keys",
+      "summary": "Amazon says ARTEX-driven agents run by China-linked crime groups hunted exposed AI apps for provider keys and tried deepfake ID checks at crypto exchanges; Cloudflare saw ARTEX in a customer's account. Outcomes and data loss are unconfirmed.",
+      "system": "China-linked cybercrime groups using ARTEX (per Amazon)",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/11/amazon-uncovers-ai-agent-campaign.html",
+      "logged": "2026-12-20"
     },
     {
       "id": "2026-10-02-40-ai-agents-take-data-from-a-large-food-and-drink-company-b",
