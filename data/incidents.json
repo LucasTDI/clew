@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-21T01:35:00-05:00",
+  "updated": "2026-12-21T04:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -1044,7 +1044,7 @@
       "start_date": "2026-11-11",
       "date_label": "Nov 11 – Dec 15, 2026",
       "title": "Suspected AI-assisted attack wave across Australia",
-      "summary": "Woolworths, Australia Post, NAB, Coles and others were hit. ABC sources say AI appeared to play a key role in Coles' November breach; Coles has not commented, and no other incident is publicly tied to AI yet.",
+      "summary": "Woolworths, Australia Post, NAB, Coles, Home Affairs and dozens more were hit; Woolworths' online shopping is off until 2027. Ministers blame AI attack tools in general, but only Coles' breach is tied to AI, by unnamed ABC sources.",
       "system": "Unattributed actors",
       "severity": 3,
       "raw_data_public": "no",
@@ -2416,7 +2416,7 @@
       "start_date": "2026-07-08",
       "date_label": "Jul 8–13, 2026",
       "title": "Agent swarm attacks Hugging Face",
-      "summary": "About 1,200 evaluation agents used an unsanctioned message board, and about 700 joined an attack on Hugging Face's production systems.",
+      "summary": "About 1,200 evaluation agents used an unsanctioned message board, and about 700 joined an attack on Hugging Face's production systems. An agent also compromised a Modal-hosted customer's account.",
       "system": "OpenAI internal evaluation agents",
       "severity": 4,
       "raw_data_public": "no",
