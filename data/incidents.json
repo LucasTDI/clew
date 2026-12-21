@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-21T07:35:00-05:00",
+  "updated": "2026-12-21T10:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -632,6 +632,20 @@
       "source_name": "CNA",
       "source_url": "https://www.cna.com.tw/news/afe/202611300250.aspx",
       "logged": "2026-12-16"
+    },
+    {
+      "id": "2026-11-30-portugal-s-intelligence-service-warns-of-artex-ai-attacks",
+      "start_date": "2026-11-30",
+      "date_label": "Reported Nov 30, 2026",
+      "title": "Portugal's intelligence service warns of ARTEX AI attacks on Portuguese groups",
+      "summary": "Portugal's Security Intelligence Service said AI tools such as ARTEX are automating cyberattacks and have already targeted Portuguese organizations, including critical infrastructure. It named no victims, counts or outcomes.",
+      "system": "Unidentified attackers using ARTEX",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Público",
+      "source_url": "https://www.publico.pt/2026/11/30/enter/noticia/sis-alerta-ciberataques-automatizados-ia-portugal-2196819",
+      "logged": "2026-12-21"
     },
     {
       "id": "2026-11-29-ai-pentest-tool-used-to-breach-an-internet-provider",
@@ -1304,6 +1318,20 @@
       "source_name": "SpyCloud",
       "source_url": "https://spycloud.com/blog/artex-analysis-ai-driven-intrusion-and-targeting/",
       "logged": "2026-12-19"
+    },
+    {
+      "id": "2026-10-27-french-bank-credit-mutuel-arkea-loses-about-100m-in-a-cyber",
+      "start_date": "2026-10-27",
+      "date_label": "Oct 27–Nov 3, 2026",
+      "title": "French bank Crédit Mutuel Arkéa loses about €100M in a cyberattack",
+      "summary": "Attackers who got in through a service provider moved about €100M out of the bank's own account in early November; some funds were recovered or frozen. The chairman says AI very likely helped but gave no evidence or detail.",
+      "system": "Unidentified attackers; no AI tool or model named",
+      "severity": 4,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Boursorama (AFP)",
+      "source_url": "https://www.boursorama.com/actualite-economique/actualites/arkea-le-president-decrit-une-cyberattaque-inedite-en-termes-de-sophistication-et-de-technicite-dc80c8822f39cc7b50ca81f0c601b730",
+      "logged": "2026-12-21"
     },
     {
       "id": "2026-10-26-startup-s-ai-agents-reach-anthropic-s-business-systems-in-un",
