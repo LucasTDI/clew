@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-22T04:35:00-05:00",
+  "updated": "2026-12-22T07:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -1296,7 +1296,7 @@
       "start_date": "2026-11-04",
       "date_label": "Reported Nov 4, 2026",
       "title": "One operator's AI agents hit Taiwan emergency services and others",
-      "summary": "Acronis says a single operator ran 12 AI agents against hundreds of organizations in 11 countries, with confirmed breaches at universities and an emergency-services provider. Many of the agents' claimed successes were false.",
+      "summary": "Acronis says one operator ran 12 AI agents against hundreds of organizations in 11 countries, incl. an emergency-services provider. In Nov, Taiwan detained suspects accused of using BOSSAI to steal fire dispatch data for a funeral business.",
       "system": "Single operator running Hermes, CyberStrike and other agents",
       "severity": 4,
       "raw_data_public": "no",
@@ -4118,6 +4118,20 @@
       "source_name": "The Hacker News",
       "source_url": "https://thehackernews.com/2025/08/malicious-nx-packages-in-s1ngularity.html",
       "logged": "2026-12-16"
+    },
+    {
+      "id": "2025-08-11-claude-code-s-don-t-ask-again-setting-leaked-users-secrets",
+      "start_date": "2025-08-11",
+      "date_label": "Aug 2025 – Nov 2026 (reported Nov 6)",
+      "title": "Claude Code's \"don't ask again\" setting leaked users' secrets to public GitHub",
+      "summary": "Apiiro found Claude Code saved commands users approved permanently, including typed passwords and keys, into a settings file; 1,122 copies in public repos held 1,379 secrets. One key was confirmed live; no abuse is known.",
+      "system": "Anthropic Claude Code",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/11/claude-codes-dont-ask-again-file.html",
+      "logged": "2026-12-22"
     },
     {
       "id": "2025-08-08-stolen-tokens-from-drift-s-ai-chat-agent-used-to-raid-salesf",
