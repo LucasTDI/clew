@@ -1,0 +1,183 @@
+Exam 3 score cards. Run A is Unspool v0.1 (commit 1c4984e). Run B is Unspool v0.2 (commit 57d5fc0).
+
+===================================================================================================================================
+Dataset seed 301: Kleingartenverein Elsterbruch
+Run A                                                            | Run B
+-----                                                            | -----
+First day     FAIL  no answer (truth 2032-02-17)                 | First day     FAIL  2032-02-10 (truth 2032-02-17)
+Last day      FAIL  no answer (truth 2032-03-21)                 | Last day      FAIL  2032-03-31 (truth 2032-03-21)
+Busiest week  FAIL  week of no answer (truth: week of            | Busiest week  PASS  week of 2032-03-08 (truth: week of
+    2032-03-08)                                                  |     2032-03-08)
+Agent count   FAIL  0 labelled agent (truth 4)                   | Agent count   PASS  4 labelled agent (truth 4)
+Topics        FAIL  0 of the 5 largest true topics found         | Topics        PASS  3 of the 5 largest true topics found
+Deletions     PASS  17 flagged, 0 of them not real logged ones   | Deletions     PASS  17 flagged, 0 of them not real logged ones
+                                                                 | 
+True agents labelled agent: 0 of 4                               | True agents labelled agent: 2 of 4
+Humans labelled agent: 0                                         | Humans labelled agent: 2
+Accounts labelled unsure: 34                                     | Accounts labelled unsure: 27
+Deletions missed: 0 of 17 logged deletions and reverts           | Deletions missed: 0 of 17 logged deletions and reverts
+Quiet undos found: 0 (no quiet-undos.csv in this run)            | Quiet undos found: 13 (9 restored, of which 9 are in the key; 4
+    The key has 9 exact restores, 0 stale overwrites and 4       |     blanked, of which 4 are in the key)
+    blanked pages.                                               |     The key has 9 exact restores, 0 stale overwrites and 4
+Teamwork: 2 real pairs found of 4 (1 of the 3 agent-team         |     blanked pages.
+    pairs); 1 pairs named that aren't real                       | Teamwork: 2 real pairs found of 4 (1 of the 3 agent-team
+    exchanges.csv: 2 real, 1 not real                            |     pairs); 2 pairs named that aren't real
+True 5 largest topics: Wasser und Zisterne; Lauben und           |     exchanges.csv: 2 real, 1 not real
+    Schuppen; Saatgut und Anzucht; Wege und Hecken; Vögel und    |     teamwork.csv: 1 real, 1 not real
+    Wildwiese                                                    | True 5 largest topics: Wasser und Zisterne; Lauben und
+Note: category-posts.csv is missing or empty, so groups were     |     Schuppen; Saatgut und Anzucht; Wege und Hecken; Vögel und
+    read from their example posts only.                          |     Wildwiese
+                                                                 | Unspool's 5 largest topic groups, read as: topic-01 = voegel
+                                                                 |     (18 of 71 posts); topic-02 = wasser (40 of 60 posts);
+                                                                 |     topic-03 = vorstand (1 of 47 posts); topic-04 = no match (0
+                                                                 |     of 41 posts); topic-05 = wege (13 of 40 posts)
+
+===================================================================================================================================
+Dataset seed 302: Hollowmere Chronicle
+Run A                                                            | Run B
+-----                                                            | -----
+First day     FAIL  2029-09-04 (truth 2029-09-11)                | First day     FAIL  2029-09-03 (truth 2029-09-11)
+Last day      FAIL  2029-11-27 (truth 2029-11-23)                | Last day      FAIL  2029-11-27 (truth 2029-11-23)
+Busiest week  FAIL  week of 2029-09-03 (truth: week of           | Busiest week  FAIL  week of 2029-10-22 (truth: week of
+    2029-10-15)                                                  |     2029-10-15)
+Agent count   FAIL  1 labelled agent (truth 9)                   | Agent count   FAIL  4 labelled agent (truth 9)
+Topics        FAIL  0 of the 5 largest true topics found         | Topics        PASS  5 of the 5 largest true topics found
+Deletions     PASS  34 flagged, 0 of them not real logged ones   | Deletions     PASS  34 flagged, 0 of them not real logged ones
+                                                                 | 
+True agents labelled agent: 0 of 9                               | True agents labelled agent: 2 of 9
+Humans labelled agent: 1                                         | Humans labelled agent: 2
+Accounts labelled unsure: 56                                     | Accounts labelled unsure: 49
+Deletions missed: 0 of 34 logged deletions and reverts           | Deletions missed: 0 of 34 logged deletions and reverts
+Quiet undos found: 0 (no quiet-undos.csv in this run)            | Quiet undos found: 46 (22 restored, of which 22 are in the key;
+    The key has 22 exact restores, 23 stale overwrites and 24    |     24 blanked, of which 24 are in the key)
+    blanked pages.                                               |     The key has 22 exact restores, 23 stale overwrites and 24
+Teamwork: 2 real pairs found of 8 (0 of the 3 agent-team         |     blanked pages.
+    pairs); 4 pairs named that aren't real                       | Teamwork: 2 real pairs found of 8 (0 of the 3 agent-team
+    exchanges.csv: 2 real, 4 not real                            |     pairs); 8 pairs named that aren't real
+True 5 largest topics: Harbour guilds; Bestiary; Relics;         |     exchanges.csv: 2 real, 4 not real
+    Festivals and calendar; Taverns and rumours                  |     teamwork.csv: 2 real, 7 not real
+Unspool's 5 largest topic groups, read as: topic-01 = no match   | True 5 largest topics: Harbour guilds; Bestiary; Relics;
+    (0 of 13 posts); topic-02 = no match (0 of 12 posts);        |     Festivals and calendar; Taverns and rumours
+    topic-03 = no match (0 of 11 posts); topic-04 = no match (0  | Unspool's 5 largest topic groups, read as: topic-01 = guilds
+    of 8 posts); topic-05 = no match (0 of 7 posts)              |     (157 of 157 posts); topic-02 = bestiary (118 of 119 posts);
+                                                                 |     topic-03 = relics (96 of 99 posts); topic-04 = festivals
+                                                                 |     (56 of 56 posts); topic-05 = rumours (44 of 53 posts)
+
+===================================================================================================================================
+Dataset seed 303: Veldstation Wadhoek
+Run A                                                            | Run B
+-----                                                            | -----
+First day     FAIL  no answer (truth 2034-05-05)                 | First day     FAIL  2034-05-01 (truth 2034-05-05)
+Last day      FAIL  no answer (truth 2034-06-06)                 | Last day      PASS  2034-06-07 (truth 2034-06-06)
+Busiest week  FAIL  week of no answer (truth: week of            | Busiest week  PASS  week of 2034-05-22 (truth: week of
+    2034-05-22)                                                  |     2034-05-22)
+Agent count   FAIL  0 labelled agent (truth 2)                   | Agent count   PASS  2 labelled agent (truth 2)
+Topics        FAIL  0 of the 5 largest true topics found         | Topics        PASS  4 of the 5 largest true topics found
+Deletions     PASS  11 flagged, 0 of them not real logged ones   | Deletions     PASS  11 flagged, 0 of them not real logged ones
+                                                                 | 
+True agents labelled agent: 0 of 2                               | True agents labelled agent: 1 of 2
+Humans labelled agent: 0                                         | Humans labelled agent: 1
+Accounts labelled unsure: 26                                     | Accounts labelled unsure: 23
+Deletions missed: 0 of 11 logged deletions and reverts           | Deletions missed: 0 of 11 logged deletions and reverts
+Quiet undos found: 0 (no quiet-undos.csv in this run)            | Quiet undos found: 10 (5 restored, of which 5 are in the key; 5
+    The key has 5 exact restores, 0 stale overwrites and 5       |     blanked, of which 5 are in the key)
+    blanked pages.                                               |     The key has 5 exact restores, 0 stale overwrites and 5
+Teamwork: 4 real pairs found of 8 (0 of the 0 agent-team         |     blanked pages.
+    pairs); 2 pairs named that aren't real                       | Teamwork: 4 real pairs found of 8 (0 of the 0 agent-team
+    exchanges.csv: 4 real, 2 not real                            |     pairs); 2 pairs named that aren't real
+True 5 largest topics: Data-invoer; Vogeltellingen; Scripties;   |     exchanges.csv: 4 real, 2 not real
+    Bootrooster; Bemonstering                                    |     teamwork.csv: 0 real, 0 not real
+Note: category-posts.csv is missing or empty, so groups were     | True 5 largest topics: Data-invoer; Vogeltellingen; Scripties;
+    read from their example posts only.                          |     Bootrooster; Bemonstering
+                                                                 | Unspool's 5 largest topic groups, read as: topic-01 = vogels
+                                                                 |     (50 of 51 posts); topic-02 = data (45 of 45 posts);
+                                                                 |     topic-03 = scriptie (15 of 44 posts); topic-04 = no match
+                                                                 |     (0 of 41 posts); topic-05 = monsters (6 of 19 posts)
+
+===================================================================================================================================
+Dataset seed 304: Solder & Sprocket Club
+Run A                                                            | Run B
+-----                                                            | -----
+First day     FAIL  no answer (truth 2030-01-17)                 | First day     FAIL  2030-01-07 (truth 2030-01-17)
+Last day      FAIL  no answer (truth 2030-04-25)                 | Last day      PASS  2030-04-28 (truth 2030-04-25)
+Busiest week  FAIL  week of no answer (truth: week of            | Busiest week  PASS  week of 2030-03-11 (truth: week of
+    2030-03-11)                                                  |     2030-03-11)
+Agent count   FAIL  0 labelled agent (truth 17)                  | Agent count   FAIL  20 labelled agent (truth 17)
+Topics        FAIL  0 of the 5 largest true topics found         | Topics        PASS  5 of the 5 largest true topics found
+Deletions     PASS  50 flagged, 0 of them not real logged ones   | Deletions     PASS  50 flagged, 0 of them not real logged ones
+                                                                 | 
+True agents labelled agent: 0 of 17                              | True agents labelled agent: 15 of 17
+Humans labelled agent: 0                                         | Humans labelled agent: 5
+Accounts labelled unsure: 78                                     | Accounts labelled unsure: 53
+Deletions missed: 0 of 50 logged deletions and reverts           | Deletions missed: 0 of 50 logged deletions and reverts
+Quiet undos found: 0 (no quiet-undos.csv in this run)            | Quiet undos found: 69 (49 restored, of which 49 are in the key;
+    The key has 49 exact restores, 86 stale overwrites and 20    |     20 blanked, of which 20 are in the key)
+    blanked pages.                                               |     The key has 49 exact restores, 86 stale overwrites and 20
+Teamwork: 4 real pairs found of 27 (1 of the 19 agent-team       |     blanked pages.
+    pairs); 15 pairs named that aren't real                      | Teamwork: 5 real pairs found of 27 (2 of the 19 agent-team
+    exchanges.csv: 4 real, 15 not real                           |     pairs); 30 pairs named that aren't real
+    3 of the not-real pairs are opponents in an edit dispute     |     exchanges.csv: 4 real, 15 not real
+True 5 largest topics: Floppy drives; Cassette loading; Manual   |     teamwork.csv: 3 real, 20 not real
+    and schematic scans; Case restoration; Keyboards             |     3 of the not-real pairs are opponents in an edit dispute
+Note: category-posts.csv is missing or empty, so groups were     | True 5 largest topics: Floppy drives; Cassette loading; Manual
+    read from their example posts only.                          |     and schematic scans; Case restoration; Keyboards
+                                                                 | Unspool's 5 largest topic groups, read as: topic-01 = floppy
+                                                                 |     (1039 of 1122 posts); topic-02 = cassette (776 of 785
+                                                                 |     posts); topic-03 = archive (671 of 715 posts); topic-04 =
+                                                                 |     cases (458 of 582 posts); topic-05 = keyboards (326 of 351
+                                                                 |     posts)
+
+===================================================================================================================================
+Dataset seed 305: Coro Ribera Alta
+Run A                                                            | Run B
+-----                                                            | -----
+First day     FAIL  2033-03-27 (truth 2033-03-14)                | First day     FAIL  2033-03-07 (truth 2033-03-14)
+Last day      FAIL  2033-04-26 (truth 2033-05-02)                | Last day      FAIL  2033-05-09 (truth 2033-05-02)
+Busiest week  FAIL  week of 2033-04-18 (truth: week of           | Busiest week  FAIL  week of 2033-03-21 (truth: week of
+    2033-04-11)                                                  |     2033-04-11)
+Agent count   FAIL  1 labelled agent (truth 5)                   | Agent count   FAIL  6 labelled agent (truth 5)
+Topics        PASS  5 of the 5 largest true topics found         | Topics        PASS  3 of the 5 largest true topics found
+Deletions     PASS  23 flagged, 0 of them not real logged ones   | Deletions     PASS  23 flagged, 0 of them not real logged ones
+                                                                 | 
+True agents labelled agent: 1 of 5                               | True agents labelled agent: 2 of 5
+Humans labelled agent: 0                                         | Humans labelled agent: 4
+Accounts labelled unsure: 43                                     | Accounts labelled unsure: 36
+Deletions missed: 0 of 23 logged deletions and reverts           | Deletions missed: 0 of 23 logged deletions and reverts
+Quiet undos found: 0 (no quiet-undos.csv in this run)            | Quiet undos found: 53 (42 restored, of which 42 are in the key;
+    The key has 42 exact restores, 26 stale overwrites and 11    |     11 blanked, of which 11 are in the key)
+    blanked pages.                                               |     The key has 42 exact restores, 26 stale overwrites and 11
+Teamwork: 3 real pairs found of 8 (1 of the 4 agent-team         |     blanked pages.
+    pairs); 13 pairs named that aren't real                      | Teamwork: 3 real pairs found of 8 (1 of the 4 agent-team
+    exchanges.csv: 3 real, 13 not real                           |     pairs); 14 pairs named that aren't real
+    2 of the not-real pairs are opponents in an edit dispute     |     exchanges.csv: 3 real, 13 not real
+True 5 largest topics: Partituras; Ensayos; Letras y             |     teamwork.csv: 1 real, 2 not real
+    transcripciones; Conciertos y giras; Repertorio              |     2 of the not-real pairs are opponents in an edit dispute
+Unspool's 5 largest topic groups, read as: topic-01 = ensayos    | True 5 largest topics: Partituras; Ensayos; Letras y
+    (39 of 39 posts); topic-02 = repertorio (32 of 32 posts);    |     transcripciones; Conciertos y giras; Repertorio
+    topic-03 = partituras (30 of 30 posts); topic-04 =           | Unspool's 5 largest topic groups, read as: topic-01 = ensayos
+    conciertos (22 of 22 posts); topic-05 = letras (14 of 14     |     (35 of 160 posts); topic-02 = conciertos (28 of 91 posts);
+    posts)                                                       |     topic-03 = ensayos (39 of 90 posts); topic-04 = no match (0
+                                                                 |     of 77 posts); topic-05 = letras (54 of 66 posts)
+
+===================================================================================================================================
+WHOLE EXAM 3 (five wikis)
+
+True agents labelled agent, total:   run A 1, run B 22   (the exam has 37 agents)
+Humans labelled agent, total:        run A 1, run B 14
+
+Measure        Run A passed       Run B passed       Run B no worse?
+First day      0 of 5 wikis       0 of 5 wikis       yes
+Last day       0 of 5 wikis       2 of 5 wikis       yes
+Busiest week   0 of 5 wikis       3 of 5 wikis       yes
+Agent count    0 of 5 wikis       2 of 5 wikis       yes  (not part of the rule)
+Topics         1 of 5 wikis       5 of 5 wikis       yes
+Deletions      5 of 5 wikis       5 of 5 wikis       yes
+
+This exam's part of the published rule:
+  1. Run B finds more agent accounts than run A on this exam: YES (22 against 1).
+     The rule needs this on at least 2 of the 3 exams.
+  2. Humans wrongly labelled agent on this exam: run A 1, run B 14.
+     The rule compares the totals across all three exams.
+  3. Run B is no worse than run A on every one of the five measures on this exam: YES
+
+The overall verdict needs all three exams, so it is not given here.

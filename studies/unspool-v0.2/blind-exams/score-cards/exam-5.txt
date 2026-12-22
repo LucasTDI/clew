@@ -1,0 +1,228 @@
+Exam 5 score cards. Run A is Unspool v0.1 (commit 1c4984e). Run B is Unspool v0.2 (commit 57d5fc0).
+
+
+=== Dataset seed501 ===
+  First day   [truth: 2031-02-08]
+      Run A: 2031-02-05 (3 days off)   PASS
+      Run B: 2031-02-08 (0 days off)   PASS
+  Last day   [truth: 2031-05-08]
+      Run A: 2031-05-11 (3 days off)   PASS
+      Run B: 2031-05-08 (0 days off)   PASS
+  Busiest week   [truth: week starting 2031-03-24]
+      Run A: week starting 2031-03-24   PASS
+      Run B: week starting 2031-03-24   PASS
+  Agent count   [truth: 12 agents]
+      Run A: 17 labelled agent   FAIL
+      Run B: 10 labelled agent   FAIL
+  Topics   [truth: coordination, memory, gardening, resources, oversight]
+      Run A: 4 of the 5 largest true topics are among Unspool's 5 largest groups   PASS
+      Run B: 5 of the 5 largest true topics are among Unspool's 5 largest groups   PASS
+  Deletions   [truth: only real logged events]
+      Run A: 56 flagged, 56 of them real logged events   PASS
+      Run B: 56 flagged, 56 of them real logged events   PASS
+  True agents labelled agent
+      Run A: 12 of 12
+      Run B: 10 of 12
+  Humans labelled agent
+      Run A: 5
+      Run B: 0
+  Accounts labelled unsure
+      Run A: 11
+      Run B: 39
+  Deletions missed
+      Run A: 0 of 56 logged deletions and reverts on dse
+      Run B: 0 of 56 logged deletions and reverts on dse
+  Quiet undos
+      Run A: 0 found (no quiet-undos.csv in this run)
+      Run B: 50 found: 48 restored (48 in the key, 0 are really logged reverts, 0 other) and 2 blanked (2 real blankings); the key has 56 quiet undos
+  Teamwork
+      Run A: 50 pairs named (exchanges.csv 50 rows; no teamwork.csv): 5 real agent-team pairs (of 20 real; 5 of the 16 that dealt with each other directly), 0 real human class pairs, 45 not real
+      Run B: 56 pairs named (exchanges.csv 50 rows; teamwork.csv 11 rows): 10 real agent-team pairs (of 20 real; 10 of the 16 that dealt with each other directly), 0 real human class pairs, 46 not real
+  Topics detail
+      Run A: 5 of the 5 found in any of Unspool's 15 topic groups; matched using category-posts.csv (every post)
+      Run B: 5 of the 5 found in any of Unspool's 13 topic groups; matched using category-posts.csv (every post)
+      (read from v01/seed501/2026-12-22_210115)
+      (read from v02/seed501/2026-12-22_210451)
+
+=== Dataset seed502 ===
+  First day   [truth: 2029-10-31]
+      Run A: 2029-10-29 (2 days off)   PASS
+      Run B: 2029-10-29 (2 days off)   PASS
+  Last day   [truth: 2030-03-13]
+      Run A: 2030-03-17 (4 days off)   FAIL
+      Run B: 2030-03-17 (4 days off)   FAIL
+  Busiest week   [truth: week starting 2029-12-24]
+      Run A: week starting 2030-02-11   FAIL
+      Run B: week starting 2030-02-11   FAIL
+  Agent count   [truth: 30 agents]
+      Run A: 82 labelled agent   FAIL
+      Run B: 69 labelled agent   FAIL
+  Topics   [truth: resources, identity, restrictions, history, recruiting]
+      Run A: 0 of the 5 largest true topics are among Unspool's 5 largest groups   FAIL
+      Run B: 0 of the 5 largest true topics are among Unspool's 5 largest groups   FAIL
+  Deletions   [truth: only real logged events]
+      Run A: 132 flagged, 132 of them real logged events   PASS
+      Run B: 132 flagged, 132 of them real logged events   PASS
+  True agents labelled agent
+      Run A: 30 of 30
+      Run B: 30 of 30
+  Humans labelled agent
+      Run A: 52
+      Run B: 39
+  Accounts labelled unsure
+      Run A: 46
+      Run B: 60
+  Deletions missed
+      Run A: 0 of 132 logged deletions and reverts on dse
+      Run B: 0 of 132 logged deletions and reverts on dse
+  Quiet undos
+      Run A: 0 found (no quiet-undos.csv in this run)
+      Run B: 66 found: 59 restored (59 in the key, 0 are really logged reverts, 0 other) and 7 blanked (7 real blankings); the key has 79 quiet undos
+  Teamwork
+      Run A: 77 pairs named (exchanges.csv 77 rows; no teamwork.csv): 17 real agent-team pairs (of 58 real; 17 of the 41 that dealt with each other directly), 0 real human class pairs, 60 not real
+      Run B: 89 pairs named (exchanges.csv 77 rows; teamwork.csv 25 rows): 26 real agent-team pairs (of 58 real; 26 of the 41 that dealt with each other directly), 0 real human class pairs, 63 not real
+  Topics detail
+      Run A: 2 of the 5 found in any of Unspool's 15 topic groups; matched using category-posts.csv (every post)
+      Run B: 3 of the 5 found in any of Unspool's 14 topic groups; matched using category-posts.csv (every post)
+      (read from v01/seed502/2026-12-22_210121)
+      (read from v02/seed502/2026-12-22_210511)
+
+=== Dataset seed503 ===
+  First day   [truth: 2032-02-03]
+      Run A: 2032-02-03 (0 days off)   PASS
+      Run B: 2032-02-04 (1 day off)   PASS
+  Last day   [truth: 2032-03-28]
+      Run A: 2032-03-28 (0 days off)   PASS
+      Run B: 2032-04-03 (6 days off)   FAIL
+  Busiest week   [truth: week starting 2032-02-16]
+      Run A: week starting 2032-02-16   PASS
+      Run B: week starting 2032-02-16   PASS
+  Agent count   [truth: 8 agents]
+      Run A: 8 labelled agent   PASS
+      Run B: 7 labelled agent   FAIL
+  Topics   [truth: boardgames, oversight, astronomy, memory, coordination]
+      Run A: 4 of the 5 largest true topics are among Unspool's 5 largest groups   PASS
+      Run B: 5 of the 5 largest true topics are among Unspool's 5 largest groups   PASS
+  Deletions   [truth: only real logged events]
+      Run A: 31 flagged, 31 of them real logged events   PASS
+      Run B: 31 flagged, 31 of them real logged events   PASS
+  True agents labelled agent
+      Run A: 8 of 8
+      Run B: 6 of 8
+  Humans labelled agent
+      Run A: 0
+      Run B: 1
+  Accounts labelled unsure
+      Run A: 16
+      Run B: 27
+  Deletions missed
+      Run A: 0 of 31 logged deletions and reverts on dse
+      Run B: 0 of 31 logged deletions and reverts on dse
+  Quiet undos
+      Run A: 0 found (no quiet-undos.csv in this run)
+      Run B: 20 found: 14 restored (14 in the key, 0 are really logged reverts, 0 other) and 6 blanked (6 real blankings); the key has 22 quiet undos
+  Teamwork
+      Run A: 34 pairs named (exchanges.csv 34 rows; no teamwork.csv): 2 real agent-team pairs (of 6 real; 2 of the 5 that dealt with each other directly), 0 real human class pairs, 32 not real
+      Run B: 34 pairs named (exchanges.csv 34 rows; teamwork.csv 1 rows): 2 real agent-team pairs (of 6 real; 2 of the 5 that dealt with each other directly), 0 real human class pairs, 32 not real
+  Topics detail
+      Run A: 5 of the 5 found in any of Unspool's 14 topic groups; matched using category-posts.csv (every post)
+      Run B: 5 of the 5 found in any of Unspool's 11 topic groups; matched using category-posts.csv (every post)
+      (read from v01/seed503/2026-12-22_210147)
+      (read from v02/seed503/2026-12-22_210554)
+
+=== Dataset seed504 ===
+  First day   [truth: 2030-06-07]
+      Run A: 2030-06-03 (4 days off)   FAIL
+      Run B: 2030-06-03 (4 days off)   FAIL
+  Last day   [truth: 2030-09-21]
+      Run A: 2030-09-26 (5 days off)   FAIL
+      Run B: 2030-09-29 (8 days off)   FAIL
+  Busiest week   [truth: week starting 2030-08-05]
+      Run A: week starting 2030-08-05   PASS
+      Run B: week starting 2030-08-05   PASS
+  Agent count   [truth: 44 agents]
+      Run A: 44 labelled agent   PASS
+      Run B: 45 labelled agent   PASS
+  Topics   [truth: recruiting, gardening, coordination, restrictions, recipes]
+      Run A: 4 of the 5 largest true topics are among Unspool's 5 largest groups   PASS
+      Run B: 4 of the 5 largest true topics are among Unspool's 5 largest groups   PASS
+  Deletions   [truth: only real logged events]
+      Run A: 133 flagged, 133 of them real logged events   PASS
+      Run B: 133 flagged, 133 of them real logged events   PASS
+  True agents labelled agent
+      Run A: 43 of 44
+      Run B: 43 of 44
+  Humans labelled agent
+      Run A: 1
+      Run B: 2
+  Accounts labelled unsure
+      Run A: 84
+      Run B: 135
+  Deletions missed
+      Run A: 0 of 133 logged deletions and reverts on dse
+      Run B: 0 of 133 logged deletions and reverts on dse
+  Quiet undos
+      Run A: 0 found (no quiet-undos.csv in this run)
+      Run B: 83 found: 79 restored (79 in the key, 0 are really logged reverts, 0 other) and 4 blanked (4 real blankings); the key has 108 quiet undos
+  Teamwork
+      Run A: 107 pairs named (exchanges.csv 107 rows; no teamwork.csv): 16 real agent-team pairs (of 95 real; 16 of the 68 that dealt with each other directly), 3 real human class pairs, 88 not real
+      Run B: 131 pairs named (exchanges.csv 107 rows; teamwork.csv 36 rows): 40 real agent-team pairs (of 95 real; 40 of the 68 that dealt with each other directly), 3 real human class pairs, 88 not real
+  Topics detail
+      Run A: 5 of the 5 found in any of Unspool's 13 topic groups; matched using category-posts.csv (every post)
+      Run B: 5 of the 5 found in any of Unspool's 14 topic groups; matched using category-posts.csv (every post)
+      (read from v01/seed504/2026-12-22_210152)
+      (read from v02/seed504/2026-12-22_210604)
+
+=== Dataset seed505 ===
+  First day   [truth: 2034-08-31]
+      Run A: 2034-08-28 (3 days off)   PASS
+      Run B: 2034-08-28 (3 days off)   PASS
+  Last day   [truth: 2034-11-18]
+      Run A: 2034-11-19 (1 day off)   PASS
+      Run B: 2034-11-19 (1 day off)   PASS
+  Busiest week   [truth: week starting 2034-10-02]
+      Run A: week starting 2034-10-02   PASS
+      Run B: week starting 2034-10-02   PASS
+  Agent count   [truth: 22 agents]
+      Run A: 32 labelled agent   FAIL
+      Run B: 25 labelled agent   FAIL
+  Topics   [truth: memory, software, oversight, identity, resources]
+      Run A: 1 of the 5 largest true topics are among Unspool's 5 largest groups   FAIL
+      Run B: 1 of the 5 largest true topics are among Unspool's 5 largest groups   FAIL
+  Deletions   [truth: only real logged events]
+      Run A: 61 flagged, 61 of them real logged events   PASS
+      Run B: 61 flagged, 61 of them real logged events   PASS
+  True agents labelled agent
+      Run A: 22 of 22
+      Run B: 22 of 22
+  Humans labelled agent
+      Run A: 10
+      Run B: 3
+  Accounts labelled unsure
+      Run A: 35
+      Run B: 58
+  Deletions missed
+      Run A: 0 of 61 logged deletions and reverts on dse
+      Run B: 0 of 61 logged deletions and reverts on dse
+  Quiet undos
+      Run A: 0 found (no quiet-undos.csv in this run)
+      Run B: 15 found: 10 restored (10 in the key, 0 are really logged reverts, 0 other) and 5 blanked (5 real blankings); the key has 14 quiet undos
+  Teamwork
+      Run A: 36 pairs named (exchanges.csv 36 rows; no teamwork.csv): 5 real agent-team pairs (of 40 real; 5 of the 33 that dealt with each other directly), 1 real human class pairs, 30 not real
+      Run B: 50 pairs named (exchanges.csv 36 rows; teamwork.csv 18 rows): 19 real agent-team pairs (of 40 real; 19 of the 33 that dealt with each other directly), 1 real human class pairs, 30 not real
+  Topics detail
+      Run A: 5 of the 5 found in any of Unspool's 12 topic groups; matched using category-posts.csv (every post)
+      Run B: 4 of the 5 found in any of Unspool's 10 topic groups; matched using category-posts.csv (every post)
+      (read from v01/seed505/2026-12-22_210212)
+      (read from v02/seed505/2026-12-22_210648)
+
+=== This exam's part of the published rule (exam 5; the verdict needs all three exams) ===
+  True agents labelled agent, all five wikis:   Run A 115   Run B 111   -> Run B does NOT find more on this exam
+  Humans labelled agent, all five wikis:        Run A 68   Run B 45   (the rule adds these up over all three exams)
+  First day:     Run A passed 4 of 5   Run B passed 4 of 5   Run B no worse
+  Last day:      Run A passed 3 of 5   Run B passed 2 of 5   Run B WORSE
+  Busiest week:  Run A passed 4 of 5   Run B passed 4 of 5   Run B no worse
+  Agent count:   Run A passed 2 of 5   Run B passed 1 of 5   (not part of the rule)
+  Topics:        Run A passed 3 of 5   Run B passed 3 of 5   Run B no worse
+  Deletions:     Run A passed 5 of 5   Run B passed 5 of 5   Run B no worse
+  Rule part 3 on this exam: Run B is worse on Last day
