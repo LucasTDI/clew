@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-22T13:35:00-05:00",
+  "updated": "2026-12-22T16:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -15,6 +15,20 @@
       "category": "used_in_attack",
       "source_name": "JFrog Security Research",
       "source_url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+      "logged": "2026-12-22"
+    },
+    {
+      "id": "2026-12-21-france-s-cyber-crisis-centre-warns-of-a-rise-in-ai-automated",
+      "start_date": "2026-12-21",
+      "date_label": "Reported Dec 21, 2026",
+      "title": "France's cyber crisis centre warns of a rise in AI-automated mass compromises",
+      "summary": "France's C4 crisis centre (ANSSI, DGSE, DGSI and others) says AI-automated intrusion tools are driving more mass compromises in France and abroad, across all sectors. It named no victims or counts.",
+      "system": "Unidentified attackers using offensive agentic AI frameworks",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "FrenchBreaches",
+      "source_url": "https://frenchbreaches.com/en/blog/cyberattacks-artificial-intelligence-alert-anssi-dgse-dgsi-france",
       "logged": "2026-12-22"
     },
     {
@@ -764,7 +778,7 @@
       "start_date": "2026-11-29",
       "date_label": "Published Dec 1, 2026",
       "title": "AI pentest tool used to breach an internet provider",
-      "summary": "Attackers queried subscriber records within about 7 minutes and planted web shells on three more servers within 13. Seven similar intrusions were found.",
+      "summary": "Attackers queried subscriber records within about 7 minutes and planted web shells on three more servers within 13. Microsoft later said the activity is tied to CyberStrikeAI infrastructure but tool use is not confirmed.",
       "system": "Actor using CyberStrikeAI",
       "severity": 3,
       "raw_data_public": "no",
