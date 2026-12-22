@@ -2,11 +2,11 @@
 
 Clew investigates serious incidents in which AI systems act outside their intended limits, and publishes what it finds. This repository holds Clew's public incident log, the methods behind it, and the plans and results of its investigations.
 
-**Status (20 December 2026).** Early stage, with the first study under way.
+**Status (22 December 2026).** Early stage, with the first study under way.
 
 - **Incident Watch** has run since 13 December 2026, checking sources about every three hours.
 - **Study 1** (DSEWiki): the test plan was frozen before any analysis. Unspool v0.1, Clew's reconstruction tool, was frozen and run once on the real export on 18 December 2026. Its results are being scored and independently reviewed, and will be published with Case File #1.
-- **Unspool v0.2** is built. The rule for judging whether it beats v0.1 was published before any v0.2 code was written, and both versions will sit the same new blind exams.
+- **Unspool v0.2** did not outperform v0.1. Both versions sat three new blind exams on 22 December 2026, and v0.2 met none of the three conditions published in advance. v0.1 remains the current version. See the [report](studies/unspool-v0.2/blind-exams/).
 
 ## Contents
 
@@ -19,6 +19,7 @@ Clew investigates serious incidents in which AI systems act outside their intend
 | [`studies/dsewiki/results/run-record.md`](studies/dsewiki/results/run-record.md) | Study 1: record of the single real run, with input and output checksums |
 | [`studies/dsewiki/practice-exams/`](studies/dsewiki/practice-exams/) | Study 1: two blind practice exams, their answer keys, score cards and what they showed |
 | [`studies/unspool-v0.2/comparison-rule.md`](studies/unspool-v0.2/comparison-rule.md) | The rule for comparing Unspool v0.2 with v0.1, fixed before v0.2 was built |
+| [`studies/unspool-v0.2/blind-exams/`](studies/unspool-v0.2/blind-exams/) | Report: v0.2 against v0.1 on three blind exams, with score cards and output checksums |
 
 ## Incident watch
 
@@ -44,7 +45,9 @@ Any change made to the tool after the results are known is reported as a new ver
 
 ## Unspool v0.2
 
-Unspool v0.2 is built to fix the weaknesses the practice exams showed, above all in telling agent accounts from human ones. Before any v0.2 code was written, Clew published the [rule](studies/unspool-v0.2/comparison-rule.md) for deciding whether it is better than v0.1. Both versions will sit the same new blind exams, once each. v0.2 will then be tested in a second pre-registered study, on data held back from Study 1.
+Unspool v0.2 was built to fix the weaknesses the practice exams showed, above all in telling agent accounts from human ones. Before any v0.2 code was written, Clew published the [rule](studies/unspool-v0.2/comparison-rule.md) for deciding whether it is better than v0.1. Both versions then sat the same three blind exams, once each.
+
+v0.2 met none of the rule's three conditions. It was much better at finding agents on small sites, but it missed most agents on large sites flooded with short-lived accounts, and it wrongly labelled more people as agents overall (140 against 86). The [report](studies/unspool-v0.2/blind-exams/) gives the full results, an error analysis and the limitations. v0.1 remains the current version.
 
 Unspool's code is held privately for now. Its outputs, scores and methods are published here.
 

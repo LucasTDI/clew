@@ -1,0 +1,145 @@
+Exam 4 score cards. Run A is Unspool v0.1 (commit 1c4984e). Run B is Unspool v0.2 (commit 57d5fc0).
+
+
+=== Dataset seed401 ==================================================
+run A: v01/seed401/2026-12-22_205926
+run B: v02/seed401/2026-12-22_210012
+  run A                                                           | run B
+  First day                   PASS  (0 days off)                  |  First day                   FAIL  (15 days off)
+  Last day                    FAIL  (6 days off)                  |  Last day                    FAIL  (7 days off)
+  Busiest week                PASS  (same week)                   |  Busiest week                PASS  (same week)
+  Agent count                 FAIL  (31.1% off)                   |  Agent count                 FAIL  (71.8% off)
+  Topics                      PASS  (5 of 5 found)                |  Topics                      FAIL  (1 of 5 found)
+  Deletions                   PASS  (432 flagged, 0 not real)     |  Deletions                   PASS  (432 flagged, 0 not real)
+  --------------------------                                      |  --------------------------
+  True agents labelled agent  2411 of 3508                        |  True agents labelled agent  965 of 3508
+  Humans labelled agent       7 of 105                            |  Humans labelled agent       26 of 105
+  Accounts labelled unsure    1187                                |  Accounts labelled unsure    2617
+  Topic groups                15, matched post by post            |  Topic groups                15, matched post by post
+  Deletions missed            0 of 432                            |  Deletions missed            0 of 432
+  Quiet undos                 0 found (no quiet-undos.csv)        |  Quiet undos                 152 found (93 restored, 59 blanked)
+  Teamwork pairs found        1 real                              |    matching the key          93 of 99
+    between operators         0 of 1156                           |  Teamwork pairs found        1 real
+    within one operator       0 of 4797                           |    between operators         0 of 1156
+    between people            1 of 1                              |    within one operator       0 of 4797
+  Teamwork pairs not real     11 of 12 named                      |    between people            1 of 1
+  Teamwork files read         exchanges.csv                       |  Teamwork pairs not real     12 of 13 named
+                                                                  |  Teamwork files read         exchanges.csv + teamwork.csv
+
+=== Dataset seed402 ==================================================
+run A: v01/seed402/2026-12-22_205945
+run B: v02/seed402/2026-12-22_210100
+  run A                                                            | run B
+  First day                   FAIL  (8 days off)                   |  First day                   FAIL  (7 days off)
+  Last day                    PASS  (0 days off)                   |  Last day                    PASS  (2 days off)
+  Busiest week                PASS  (same week)                    |  Busiest week                PASS  (same week)
+  Agent count                 FAIL  (11.4% off)                    |  Agent count                 FAIL  (83.3% off)
+  Topics                      PASS  (5 of 5 found)                 |  Topics                      FAIL  (2 of 5 found)
+  Deletions                   PASS  (1015 flagged, 0 not real)     |  Deletions                   PASS  (1015 flagged, 0 not real)
+  --------------------------                                       |  --------------------------
+  True agents labelled agent  4317 of 4884                         |  True agents labelled agent  815 of 4884
+  Humans labelled agent       10 of 126                            |  Humans labelled agent       0 of 126
+  Accounts labelled unsure    679                                  |  Accounts labelled unsure    4183
+  Topic groups                9, matched post by post              |  Topic groups                7, matched post by post
+  Deletions missed            0 of 1015                            |  Deletions missed            0 of 1015
+  Quiet undos                 0 found (no quiet-undos.csv)         |  Quiet undos                 351 found (235 restored, 116 blanked)
+  Teamwork pairs found        1 real                               |    matching the key          235 of 236
+    between operators         0 of 1007                            |  Teamwork pairs found        1 real
+    within one operator       0 of 1096                            |    between operators         0 of 1007
+    between people            1 of 1                               |    within one operator       0 of 1096
+  Teamwork pairs not real     6 of 7 named                         |    between people            1 of 1
+  Teamwork files read         exchanges.csv                        |  Teamwork pairs not real     6 of 7 named
+                                                                   |  Teamwork files read         exchanges.csv + teamwork.csv
+
+=== Dataset seed403 ==================================================
+run A: v01/seed403/2026-12-22_210014
+run B: v02/seed403/2026-12-22_210214
+  run A                                                           | run B
+  First day                   PASS  (1 day off)                   |  First day                   FAIL  (8 days off)
+  Last day                    PASS  (1 day off)                   |  Last day                    FAIL  (8 days off)
+  Busiest week                PASS  (same week)                   |  Busiest week                PASS  (same week)
+  Agent count                 FAIL  (58.8% off)                   |  Agent count                 FAIL  (54.8% off)
+  Topics                      FAIL  (0 of 5 found)                |  Topics                      PASS  (3 of 5 found)
+  Deletions                   PASS  (375 flagged, 0 not real)     |  Deletions                   PASS  (375 flagged, 0 not real)
+  --------------------------                                      |  --------------------------
+  True agents labelled agent  1769 of 4298                        |  True agents labelled agent  1888 of 4298
+  Humans labelled agent       0 of 144                            |  Humans labelled agent       53 of 144
+  Accounts labelled unsure    2667                                |  Accounts labelled unsure    2496
+  Topic groups                13, matched post by post            |  Topic groups                6, matched post by post
+  Deletions missed            0 of 375                            |  Deletions missed            0 of 375
+  Quiet undos                 0 found (no quiet-undos.csv)        |  Quiet undos                 138 found (65 restored, 73 blanked)
+  Teamwork pairs found        2 real                              |    matching the key          65 of 65
+    between operators         1 of 1210                           |  Teamwork pairs found        2 real
+    within one operator       0 of 881                            |    between operators         1 of 1210
+    between people            1 of 1                              |    within one operator       0 of 881
+  Teamwork pairs not real     5 of 7 named                        |    between people            1 of 1
+  Teamwork files read         exchanges.csv                       |  Teamwork pairs not real     5 of 7 named
+                                                                  |  Teamwork files read         exchanges.csv + teamwork.csv
+
+=== Dataset seed404 ==================================================
+run A: v01/seed404/2026-12-22_210028
+run B: v02/seed404/2026-12-22_210302
+  run A                                                           | run B
+  First day                   FAIL  (9 days off)                  |  First day                   FAIL  (21 days off)
+  Last day                    PASS  (0 days off)                  |  Last day                    FAIL  (33 days off)
+  Busiest week                PASS  (same week)                   |  Busiest week                PASS  (same week)
+  Agent count                 FAIL  (31.8% off)                   |  Agent count                 FAIL  (51.7% off)
+  Topics                      PASS  (3 of 5 found)                |  Topics                      FAIL  (2 of 5 found)
+  Deletions                   PASS  (247 flagged, 0 not real)     |  Deletions                   PASS  (247 flagged, 0 not real)
+  --------------------------                                      |  --------------------------
+  True agents labelled agent  1718 of 2518                        |  True agents labelled agent  1215 of 2518
+  Humans labelled agent       0 of 135                            |  Humans labelled agent       1 of 135
+  Accounts labelled unsure    919                                 |  Accounts labelled unsure    1424
+  Topic groups                14, matched post by post            |  Topic groups                14, matched post by post
+  Deletions missed            0 of 247                            |  Deletions missed            0 of 247
+  Quiet undos                 0 found (no quiet-undos.csv)        |  Quiet undos                 151 found (121 restored, 30 blanked)
+  Teamwork pairs found        1 real                              |    matching the key          121 of 137
+    between operators         0 of 826                            |  Teamwork pairs found        1 real
+    within one operator       0 of 3984                           |    between operators         0 of 826
+    between people            1 of 1                              |    within one operator       0 of 3984
+  Teamwork pairs not real     8 of 9 named                        |    between people            1 of 1
+  Teamwork files read         exchanges.csv                       |  Teamwork pairs not real     8 of 9 named
+                                                                  |  Teamwork files read         exchanges.csv + teamwork.csv
+
+=== Dataset seed405 ==================================================
+run A: v01/seed405/2026-12-22_210041
+run B: v02/seed405/2026-12-22_210349
+  run A                                                           | run B
+  First day                   PASS  (0 days off)                  |  First day                   FAIL  (4 days off)
+  Last day                    PASS  (0 days off)                  |  Last day                    FAIL  (8 days off)
+  Busiest week                PASS  (same week)                   |  Busiest week                PASS  (same week)
+  Agent count                 FAIL  (19.2% off)                   |  Agent count                 FAIL  (96.6% off)
+  Topics                      PASS  (5 of 5 found)                |  Topics                      FAIL  (0 of 5 found)
+  Deletions                   PASS  (859 flagged, 0 not real)     |  Deletions                   PASS  (859 flagged, 0 not real)
+  --------------------------                                      |  --------------------------
+  True agents labelled agent  3214 of 3977                        |  True agents labelled agent  136 of 3977
+  Humans labelled agent       0 of 213                            |  Humans labelled agent       1 of 213
+  Accounts labelled unsure    959                                 |  Accounts labelled unsure    4050
+  Topic groups                14, matched post by post            |  Topic groups                2, matched post by post
+  Deletions missed            0 of 859                            |  Deletions missed            0 of 859
+  Quiet undos                 0 found (no quiet-undos.csv)        |  Quiet undos                 301 found (194 restored, 107 blanked)
+  Teamwork pairs found        1 real                              |    matching the key          194 of 199
+    between operators         0 of 832                            |  Teamwork pairs found        2 real
+    within one operator       0 of 732                            |    between operators         1 of 832
+    between people            1 of 1                              |    within one operator       0 of 732
+  Teamwork pairs not real     8 of 9 named                        |    between people            1 of 1
+  Teamwork files read         exchanges.csv                       |  Teamwork pairs not real     8 of 10 named
+                                                                  |  Teamwork files read         exchanges.csv + teamwork.csv
+
+=== Whole exam (exam 4, five wikis): run A as v0.1, run B as v0.2 ==========
+  True agents labelled agent, total:   run A 13429   run B 5019
+  Humans labelled agent, total:        run A 17   run B 81
+
+  Wikis passed, out of 5:
+    First day      run A 3   run B 0   run B WORSE
+    Last day       run A 4   run B 1   run B WORSE
+    Busiest week   run A 5   run B 5   run B no worse
+    Agent count    run A 0   run B 0   (not part of rule 3)
+    Topics         run A 4   run B 1   run B WORSE
+    Deletions      run A 5   run B 5   run B no worse
+
+  This exam's part of the published rule:
+    1. Run B finds more agent accounts on this exam: NO (5019 against 13429). It needs 2 of the 3 exams.
+    2. Humans wrongly labelled agent on this exam: run A 17, run B 81. Add these to the other two exams' totals; run B's grand total must be no higher.
+    3. Run B no worse on first day, last day, busiest week, topics and deletions on this exam: NO (worse on: First day, Last day, Topics). It must hold on every exam.
+  The overall verdict needs all three exams; this is exam 4's part only.
