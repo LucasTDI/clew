@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-21T16:35:00-05:00",
+  "updated": "2026-12-21T19:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -29,6 +29,20 @@
       "category": "used_in_attack",
       "source_name": "watson.ch",
       "source_url": "https://www.watson.ch/schweiz/digital/357588854-auch-transa-gehackt-moeglicherweise-sind-kundendaten-abgeflossen",
+      "logged": "2026-12-21"
+    },
+    {
+      "id": "2026-12-18-carnegie-mellon-university-hit-by-what-it-calls-an-ai-assist",
+      "start_date": "2026-12-18",
+      "date_label": "Dec 18, 2026",
+      "title": "Carnegie Mellon University hit by what it calls an AI-assisted cyberattack",
+      "summary": "CMU says it found an AI-assisted attack on its computing systems on Dec 18, contained it and restricted remote access while restoring services. It says it has no evidence data was taken; no tool, culprit or cause is named.",
+      "system": "Unidentified attackers; CMU says AI-assisted (no tool or model named)",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "CBS Pittsburgh",
+      "source_url": "https://www.cbsnews.com/pittsburgh/news/carnegie-mellon-ai-assisted-cyberattack/",
       "logged": "2026-12-21"
     },
     {
@@ -1262,6 +1276,20 @@
       "source_name": "Acronis",
       "source_url": "https://www.acronis.com/en/tru/posts/bossai-inside-the-ai-attack-mesh-that-targeted-taiwans-emergency-services",
       "logged": "2026-12-16"
+    },
+    {
+      "id": "2026-11-02-gitbook-documentation-platform-breached-in-an-attack-it-says",
+      "start_date": "2026-11-02",
+      "date_label": "Nov 2, 2026",
+      "title": "GitBook documentation platform breached in an attack it says used AI agents",
+      "summary": "GitBook says an attacker using AI agents reached some infrastructure credentials, so it took logged-in services offline and told customers to rotate tokens. It found no sign hosted content was changed; the AI tools used are not named.",
+      "system": "Unidentified attacker using AI agents (no tool or model named)",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Decrypt",
+      "source_url": "https://decrypt.co/382465/crypto-docs-host-gitbook-ai-agent-security-breach",
+      "logged": "2026-12-21"
     },
     {
       "id": "2026-11-01-old-cloud-key-opens-barracuda-to-an-artex-attack",
@@ -2774,6 +2802,20 @@
       "source_name": "Hunt.io",
       "source_url": "https://hunt.io/blog/thailand-ministry-finance-targeted-with-hermes-ai-agent",
       "logged": "2026-12-16"
+    },
+    {
+      "id": "2026-06-20-ransomware-affiliate-uses-claude-code-against-8-organization",
+      "start_date": "2026-06-20",
+      "date_label": "Late June 2026 (reported Aug 18, 2026)",
+      "title": "Ransomware affiliate uses Claude Code against 8+ organizations",
+      "summary": "Gambit Security says a suspected Gentlemen ransomware affiliate used Anthropic's Claude Code in intrusions at at least eight organizations; data was staged for theft and an energy utility's firewall was left offline. Victims are not named.",
+      "system": "Suspected Gentlemen ransomware affiliate; Claude Code (Claude Sonnet 4.6)",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Cyber Security News",
+      "source_url": "https://cybersecuritynews.com/claude-code-helps-ransomware-operator/",
+      "logged": "2026-12-21"
     },
     {
       "id": "2026-06-19-openai-models-break-request-rules-on-public-data-sites-then-",
