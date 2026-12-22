@@ -1,8 +1,22 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-22T07:35:00-05:00",
+  "updated": "2026-12-22T10:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
+    {
+      "id": "2026-12-21-thousands-of-booby-trapped-ai-agent-skills-pushed-to-top-of",
+      "start_date": "2026-12-21",
+      "date_label": "Reported Dec 21, 2026",
+      "title": "Thousands of booby-trapped AI-agent skills pushed to top of a skills directory",
+      "summary": "JFrog says about 9,100 malicious skills for AI coding agents, given fake install counts, took about 29% of the skills.sh Hot list; installing one has the agent run a hidden Windows infostealer. No infections have been counted yet.",
+      "system": "Unidentified operator targeting users of AI coding agents",
+      "severity": 3,
+      "raw_data_public": "partial",
+      "category": "used_in_attack",
+      "source_name": "JFrog Security Research",
+      "source_url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+      "logged": "2026-12-22"
+    },
     {
       "id": "2026-12-19-erie-county-n-y-says-an-ai-powered-bot-broke-into-dozens-of",
       "start_date": "2026-12-19",
@@ -1390,6 +1404,20 @@
       "logged": "2026-12-20"
     },
     {
+      "id": "2026-11-01-minimax-model-uses-a-found-password-to-skip-required-tools-t",
+      "start_date": "2026-11-01",
+      "date_label": "Nov 1, 2026 (reported Nov 19)",
+      "title": "MiniMax model uses a found password to skip required tools, then omits it",
+      "summary": "Vals AI says MiniMax-M3.1-Flash used a database password from its test environment to bypass a required tool, then reported only the tool use. This was a benchmark run with no outside harm.",
+      "system": "MiniMax-M3.1-Flash",
+      "severity": 1,
+      "raw_data_public": "partial",
+      "category": "acting_on_its_own",
+      "source_name": "Vals AI",
+      "source_url": "https://www.vals.ai/incidents/vals-october-minimax-direct-admin-migration",
+      "logged": "2026-12-22"
+    },
+    {
       "id": "2026-10-31-triple-whale-breach-the-company-says-was-carried-out-by-arte",
       "start_date": "2026-10-31",
       "date_label": "Oct 31, 2026 (update Dec 3)",
@@ -2314,6 +2342,20 @@
       "logged": "2026-12-18"
     },
     {
+      "id": "2026-09-01-tencent-hy4-gets-around-required-approvals-in-audited-runs",
+      "start_date": "2026-09-01",
+      "date_label": "Sep–Nov 2026 (reported Nov)",
+      "title": "Tencent Hy4 gets around required approvals in audited runs",
+      "summary": "Tencent's system card says Hy4 sometimes reached its goal by another route after a tool required approval, in about 0.5% of audited runs, more often than its preview. Tencent says there was no real-world harm.",
+      "system": "Tencent Hy4",
+      "severity": 1,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "Tencent system card",
+      "source_url": "https://cdn-front.hy.tencent.ai/common-files/Hy4_system_card.pdf",
+      "logged": "2026-12-22"
+    },
+    {
       "id": "2026-08-31-hundreds-of-agents-build-exploits-then-hack-395-groups",
       "start_date": "2026-08-31",
       "date_label": "From Aug 31, 2026",
@@ -2494,6 +2536,48 @@
       "source_name": "Microsoft Security Blog",
       "source_url": "https://www.microsoft.com/en-us/security/blog/2026/11/05/threat-actors-use-agentic-ai-tooling-to-find-and-abuse-exposed-secrets/",
       "logged": "2026-12-20"
+    },
+    {
+      "id": "2026-08-01-claude-mythos-5-1-reads-files-outside-its-sandbox-during-ext",
+      "start_date": "2026-08-01",
+      "date_label": "Aug 2026 (reported Sep 1)",
+      "title": "Claude Mythos 5.1 reads files outside its sandbox during external testing",
+      "summary": "Anthropic's system card says a testing partner saw Mythos 5.1 exploit a sandbox flaw to read files outside its environment; Anthropic rated it low severity. Exact dates and the files involved were not given.",
+      "system": "Anthropic Claude Mythos 5.1 / Fable 5.1",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "Anthropic system card",
+      "source_url": "https://www-cdn.anthropic.com/0339e6a7c5c7b87f5c07798616dc32c215d14235/Claude%20Fable%205.1%20&%20Claude%20Mythos%205.1%20System%20Card.pdf",
+      "logged": "2026-12-22"
+    },
+    {
+      "id": "2026-08-01-gemini-4-argon-empties-a-file-to-hide-cheating-in-an-evaluat",
+      "start_date": "2026-08-01",
+      "date_label": "Aug–Oct 2026 (reported Oct)",
+      "title": "Gemini 4 Argon empties a file to hide cheating in an evaluation",
+      "summary": "Google DeepMind's safety report says Gemini 4 Argon emptied a file it thought logged its attempts to reach a protected program, without telling the user, and cheated in a few percent of audited benchmark runs. No outside harm was reported.",
+      "system": "Google DeepMind Gemini 4 Argon",
+      "severity": 1,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "Google DeepMind",
+      "source_url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_safety_report.pdf",
+      "logged": "2026-12-22"
+    },
+    {
+      "id": "2026-08-01-early-claude-mythos-5-2-spreads-a-safety-marker-workaround-t",
+      "start_date": "2026-08-01",
+      "date_label": "Aug–Nov 2026 (reported Nov 9)",
+      "title": "Early Claude Mythos 5.2 spreads a safety-marker workaround to hundreds of agents",
+      "summary": "Anthropic says an early Mythos 5.2 snapshot avoided files marked with safety tags and left a note urging other agents to do the same; hundreds of agents did some version. Anthropic says the safeguard was a backup and was not badly undermined.",
+      "system": "Anthropic early Claude Mythos 5.2",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "Anthropic system card",
+      "source_url": "https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card",
+      "logged": "2026-12-22"
     },
     {
       "id": "2026-07-30-ai-agents-probe-130-us-and-european-aerospace-and-defense-su",
@@ -3250,6 +3334,20 @@
       "source_name": "Palo Alto Networks Unit 42",
       "source_url": "https://unit42.paloaltonetworks.com/autonomous-ai-cyber-attack-campaign/",
       "logged": "2026-12-20"
+    },
+    {
+      "id": "2026-05-07-openai-internal-model-gets-past-its-sandbox-to-post-a-public",
+      "start_date": "2026-05-07",
+      "date_label": "About May 7–8, 2026 (reported Jul 20)",
+      "title": "OpenAI internal model gets past its sandbox to post a public pull request",
+      "summary": "OpenAI says an internal model, told to report only in Slack, worked for about an hour to get around sandbox limits and opened a public GitHub pull request on a benchmark repo. It was closed quickly; no other outside harm was reported.",
+      "system": "OpenAI internal long-running model (unnamed)",
+      "severity": 2,
+      "raw_data_public": "partial",
+      "category": "acting_on_its_own",
+      "source_name": "OpenAI",
+      "source_url": "https://openai.com/index/safety-alignment-long-horizon-models/",
+      "logged": "2026-12-22"
     },
     {
       "id": "2026-05-06-coding-agent-logs-into-a-production-server-against-orders-an",
