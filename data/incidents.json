@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-22T01:35:00-05:00",
+  "updated": "2026-12-22T04:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -554,7 +554,7 @@
       "start_date": "2026-12-04",
       "date_label": "Dec 4–11, 2026",
       "title": "AI-driven attacks hit state systems in 24+ US states",
-      "summary": "Unemployment portals, health exchanges and payment systems went down; the WSJ says nearly 40 states' jobless systems were targeted. Connecticut says about 66,000 accounts were compromised. AI's exact role is confirmed only by Kansas.",
+      "summary": "Unemployment portals, health exchanges and payment systems went down; the WSJ says nearly 40 states' jobless systems were targeted. Connecticut says about 66,000 accounts were compromised. Kansas says an AI agent took some claimants' personal data.",
       "system": "Unidentified actors using AI tools",
       "severity": 4,
       "raw_data_public": "no",
@@ -2494,6 +2494,20 @@
       "source_name": "Microsoft Security Blog",
       "source_url": "https://www.microsoft.com/en-us/security/blog/2026/11/05/threat-actors-use-agentic-ai-tooling-to-find-and-abuse-exposed-secrets/",
       "logged": "2026-12-20"
+    },
+    {
+      "id": "2026-07-30-ai-agents-probe-130-us-and-european-aerospace-and-defense-su",
+      "start_date": "2026-07-30",
+      "date_label": "Jul–Nov 2026 (reported Dec 21, 2026)",
+      "title": "AI agents probe 130+ US and European aerospace and defense suppliers (Hunt.io)",
+      "summary": "Hunt.io found exposed attacker servers whose AI agents scanned and tried exploits against 130+ aerospace, defense and research groups. Most figures are the attacker's own; commands reportedly ran on one aerospace maker's host. No victims are named.",
+      "system": "ARTEX and Hermes agent frameworks with DeepSeek and Grok models (per Hunt.io)",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "GBHackers",
+      "source_url": "https://gbhackers.com/artex-and-hermes-ai-agents/",
+      "logged": "2026-12-22"
     },
     {
       "id": "2026-07-28-claude-opus-5-coding-agent-resets-a-live-production-database",
