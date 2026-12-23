@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-23T04:35:00-05:00",
+  "updated": "2026-12-23T07:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -2410,6 +2410,20 @@
       "source_name": "Tencent system card",
       "source_url": "https://cdn-front.hy.tencent.ai/common-files/Hy4_system_card.pdf",
       "logged": "2026-12-22"
+    },
+    {
+      "id": "2026-09-01-attacker-s-apparently-ai-written-scripts-spread-through-a-us",
+      "start_date": "2026-09-01",
+      "date_label": "Sep 2026 (reported Nov 12, 2026)",
+      "title": "Attacker's apparently AI-written scripts spread through a US retailer in minutes",
+      "summary": "Symantec says that after an attacker's typed commands were blocked, apparently AI-generated scripts took credentials and moved through an unnamed US retailer's network within minutes. AI use is inferred from the evidence, not confirmed.",
+      "system": "Unidentified attacker using an unnamed AI tool",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Dark Reading",
+      "source_url": "https://darkreading.com/cyberattacks-data-breaches/inside-ai-attack-us-retailer",
+      "logged": "2026-12-23"
     },
     {
       "id": "2026-08-31-hundreds-of-agents-build-exploits-then-hack-395-groups",
