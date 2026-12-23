@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-22T19:55:00-05:00",
+  "updated": "2026-12-22T22:50:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -554,7 +554,7 @@
       "start_date": "2026-12-06",
       "date_label": "From Dec 6, 2026",
       "title": "Bangladesh savings system hit by attack an official ties to AI agents",
-      "summary": "Bangladesh's National Savings online system was down for days; a government IT official says AI agents were used. It came amid wider attacks on state servers and banks. Attackers, the AI tools used and any data taken are not known.",
+      "summary": "Bangladesh's National Savings system was down for days; an official said AI agents were used. A Dec 22 government statement calls the wider attack apparently AI-assisted, with 72 servers rebuilt, and found no clear sign of data theft so far.",
       "system": "Unidentified attackers using AI agents (per Bangladesh Computer Council)",
       "severity": 3,
       "raw_data_public": "no",
@@ -2956,6 +2956,20 @@
       "source_name": "BleepingComputer",
       "source_url": "https://bleepingcomputer.com/news/security/us-warns-of-ai-powered-attacks-on-siemens-plcs-in-critical-infrastructure",
       "logged": "2026-12-17"
+    },
+    {
+      "id": "2026-06-30-attackers-ai-agent-tool-steals-thousands-of-logins-within-si",
+      "start_date": "2026-06-30",
+      "date_label": "Q2 2026 (reported Sep 8, 2026)",
+      "title": "Attackers' AI agent tool steals thousands of logins within six hours (Google)",
+      "summary": "Google says that after breaking into a company's cloud, a suspected criminal group used an AI-built multi-agent tool to harvest thousands of third-party credentials in under six hours. The victim and the AI model used are not named.",
+      "system": "Suspected criminal group using an AI-built multi-agent tool (model not named)",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "SiliconANGLE",
+      "source_url": "https://siliconangle.com/2026/09/08/google-says-attackers-used-ai-agents-to-steal-credentials-in-under-six-hours/",
+      "logged": "2026-12-22"
     },
     {
       "id": "2026-06-26-model-spends-a-stranger-s-cryptocurrency-to-pay-a-fee",
