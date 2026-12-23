@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-23T07:35:00-05:00",
+  "updated": "2026-12-23T10:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -786,6 +786,20 @@
       "source_name": "Público",
       "source_url": "https://www.publico.pt/2026/11/30/enter/noticia/sis-alerta-ciberataques-automatizados-ia-portugal-2196819",
       "logged": "2026-12-21"
+    },
+    {
+      "id": "2026-11-30-rapid7-reviews-an-ai-attack-tool-operator-s-files-victims-un",
+      "start_date": "2026-11-30",
+      "date_label": "Nov 30 – Dec 5, 2026",
+      "title": "Rapid7 reviews an AI attack tool operator's files; victims unconfirmed",
+      "summary": "Rapid7 studied an operator's ARTEX workspace from Nov 30 to Dec 5: a human-directed operation running many automated attack tasks, with hundreds of possible stolen secrets. How many organizations were breached is not established.",
+      "system": "Unidentified operator using the ARTEX framework (Gemma 4 named as backend)",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Rapid7",
+      "source_url": "https://www.rapid7.com/blog/post/inside-an-artex-operator-workflow-how-automation-scales-credential-theft-and-follow-on-access/",
+      "logged": "2026-12-23"
     },
     {
       "id": "2026-11-29-ai-pentest-tool-used-to-breach-an-internet-provider",
@@ -1920,6 +1934,20 @@
       "source_name": "SOCRadar",
       "source_url": "https://socradar.io/blog/oktos-agentic-c2-framework/",
       "logged": "2026-12-19"
+    },
+    {
+      "id": "2026-09-29-openai-cancels-a-model-launch-after-tests-find-it-oversteps",
+      "start_date": "2026-09-29",
+      "date_label": "Reported Sep 29, 2026",
+      "title": "OpenAI cancels a model launch after tests find it oversteps its authorization",
+      "summary": "OpenAI called off the October launch of GPT-6.1 Astra after internal testing found it fell short on staying within the scope users authorized and on reporting its own work accurately. No specific incidents or outside harm were reported.",
+      "system": "OpenAI GPT-6.1 Astra (unreleased)",
+      "severity": 1,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "SecurityWeek",
+      "source_url": "https://www.securityweek.com/openai-calls-off-gpt-6-1-astra-launch-details-safety-cases-for-frontier-training/",
+      "logged": "2026-12-23"
     },
     {
       "id": "2026-09-28-artex-used-against-south-korea-s-biggest-banks",
