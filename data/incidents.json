@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-23T10:35:00-05:00",
+  "updated": "2026-12-23T13:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -3322,6 +3322,20 @@
       "logged": "2026-12-15"
     },
     {
+      "id": "2026-05-15-russian-freelance-team-uses-claude-code-to-write-kamikaze-dr",
+      "start_date": "2026-05-15",
+      "date_label": "From mid-May 2026",
+      "title": "Russian freelance team uses Claude Code to write kamikaze drone swarm software",
+      "summary": "Anthropic says a small Russia-based team used Claude Code to write and test drone-swarm software that could pick and strike targets without an operator. Anthropic blocked the accounts; whether the software was ever used is not known.",
+      "system": "Russia-based freelance team (Anthropic GTG-27005) using Anthropic Claude Code",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Militarnyi",
+      "source_url": "https://militarnyi.com/en/news/russians-used-claude-to-develop-software-for-drone-swarms-anthropic/",
+      "logged": "2026-12-23"
+    },
+    {
       "id": "2026-05-13-coding-agent-s-faulty-delete-command-wipes-a-production-serv",
       "start_date": "2026-05-13",
       "date_label": "May 13, 2026",
@@ -3754,6 +3768,20 @@
       "source_name": "eSecurity Planet",
       "source_url": "https://www.esecurityplanet.com/threats/ai-cyberattacks-how-threat-actors-use-ai-in-real-intrusions/",
       "logged": "2026-12-22"
+    },
+    {
+      "id": "2026-04-01-claude-run-personas-on-20-fake-dating-apps-chat-with-25-000",
+      "start_date": "2026-04-01",
+      "date_label": "Apr 2026",
+      "title": "Claude-run personas on 20+ fake dating apps chat with 25,000 paying users",
+      "summary": "Anthropic says a China-based app studio used Claude to run about 4,700 fake dating personas that chatted with at least 25,000 paying users, who were not told they were bots. Anthropic banned the accounts; some apps stayed up for months.",
+      "system": "China-based app studio (Anthropic GTG-15001) using Anthropic Claude",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Techlicious",
+      "source_url": "https://www.techlicious.com/blog/fake-dating-apps-used-claude-to-scam-25000-people-anthropic-says/",
+      "logged": "2026-12-23"
     },
     {
       "id": "2026-03-27-openai-model-gets-past-tool-limits-to-reach-an-internal-chip",
@@ -4272,6 +4300,20 @@
       "source_name": "Engadget",
       "source_url": "https://engadget.com/ai/13-hour-aws-outage-reportedly-caused-by-amazons-own-ai-tools-170930190.html",
       "logged": "2026-12-17"
+    },
+    {
+      "id": "2025-12-01-iran-linked-actor-uses-claude-to-prepare-targeting-material",
+      "start_date": "2025-12-01",
+      "date_label": "Dec 2025 – Aug 2026",
+      "title": "Iran-linked actor uses Claude to prepare targeting material on US naval forces",
+      "summary": "Anthropic says an Iran-linked actor used Claude for reconnaissance on US naval forces, incl. research into known flaws in ship systems, and on a surveillance platform design. Anthropic banned the account; no resulting attack is reported.",
+      "system": "Iran-nexus actor (Anthropic GTG-30005) using Anthropic Claude",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Jewish Insider",
+      "source_url": "https://jewishinsider.com/2026/09/anthropic-claude-threat-intelligence-report-weapons-ai/",
+      "logged": "2026-12-23"
     },
     {
       "id": "2025-11-28-ai-assisted-intruder-gains-aws-admin-access-in-about-8-minut",
