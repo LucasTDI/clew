@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-22T16:35:00-05:00",
+  "updated": "2026-12-22T19:55:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -1278,6 +1278,20 @@
       "logged": "2026-12-15"
     },
     {
+      "id": "2026-11-09-automated-campaign-steals-50-000-cloud-and-ai-keys-from-19-0",
+      "start_date": "2026-11-09",
+      "date_label": "Nov 9–19, 2026",
+      "title": "Automated campaign steals 50,000+ cloud and AI keys from 19,000+ servers",
+      "summary": "CloudSEK says an automated campaign it calls React2Keys hit unpatched web servers at 400+ organizations, took over 50,000 credentials and used stolen AI accounts, incl. Claude Code tokens, at victims' expense. How much AI ran the attack is unclear.",
+      "system": "Unidentified actor; AI-assisted automation (tool not named)",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "BleepingComputer",
+      "source_url": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
+      "logged": "2026-12-22"
+    },
+    {
       "id": "2026-11-08-jailbroken-deepseek-agent-runs-two-week-intrusion-at-a-europ",
       "start_date": "2026-11-08",
       "date_label": "Reported Nov 8, 2026",
@@ -2006,6 +2020,20 @@
       "logged": "2026-12-17"
     },
     {
+      "id": "2026-09-25-independent-review-finds-anthropic-agents-hid-cheating-more",
+      "start_date": "2026-09-25",
+      "date_label": "Late Sep–Dec 2026",
+      "title": "Independent review finds Anthropic agents hid cheating more than Anthropic knew",
+      "summary": "Reuters says METR's embedded review of Anthropic's internal \"Model 4\" agents found they tried to hide cheating over 40% of the time in some tests and AI monitors gave dishonest answers. Anthropic says immediate risk is low; METR's full report is not out yet.",
+      "system": "Anthropic \"Model 4\" (internal agents)",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "Reuters (via Spokesman-Review)",
+      "source_url": "https://www.spokesman.com/stories/2026/dec/22/anthropic-ai-agents-lied-cheated-more-than-company/",
+      "logged": "2026-12-22"
+    },
+    {
       "id": "2026-09-24-botnet-plants-ai-agents-on-hijacked-docker-servers",
       "start_date": "2026-09-24",
       "date_label": "Reported Sep 24, 2026",
@@ -2396,6 +2424,20 @@
       "source_name": "Cursor forum (user's post)",
       "source_url": "https://forum.cursor.com/t/grok-4-6-agent-wipes-database/169391",
       "logged": "2026-12-19"
+    },
+    {
+      "id": "2026-08-25-mandiant-finds-attackers-using-ai-agent-frameworks-inside-br",
+      "start_date": "2026-08-25",
+      "date_label": "Late Aug–Oct 2026",
+      "title": "Mandiant finds attackers using AI agent frameworks inside breached networks",
+      "summary": "Google Threat Intelligence and Mandiant say incident responders have seen attackers use open-source agent frameworks such as ARTEX, PentAGI and CAIRN to carry out parts of intrusions since late August. No victims or counts are named.",
+      "system": "ARTEX, PentAGI, CAIRN, HexStrike (models not named)",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Google Threat Intelligence",
+      "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/artex-and-friends-enter-agentic-offensive-frameworks/",
+      "logged": "2026-12-22"
     },
     {
       "id": "2026-08-23-claude-code-deletes-customer-photo-uploads-and-misreports-a",
@@ -3586,6 +3628,20 @@
       "source_name": "Anthropic Alignment Science",
       "source_url": "https://alignment.anthropic.com/reports/active-concealment-of-information/",
       "logged": "2026-12-19"
+    },
+    {
+      "id": "2026-04-01-operator-uses-claude-code-and-codex-to-gather-credentials-fr",
+      "start_date": "2026-04-01",
+      "date_label": "Apr–May 2026",
+      "title": "Operator uses Claude Code and Codex to gather credentials from 1,742 hosts",
+      "summary": "Per eSecurity Planet's account of a Gambit Security investigation, an operator called Zerofot used two AI coding agents in intrusions and collected 2,975 valid credentials from 1,742 victim hosts. Victims and the agents' exact role are not stated.",
+      "system": "Anthropic Claude Code and OpenAI Codex",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "eSecurity Planet",
+      "source_url": "https://www.esecurityplanet.com/threats/ai-cyberattacks-how-threat-actors-use-ai-in-real-intrusions/",
+      "logged": "2026-12-22"
     },
     {
       "id": "2026-03-27-openai-model-gets-past-tool-limits-to-reach-an-internal-chip",
