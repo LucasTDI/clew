@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-23T01:47:00-05:00",
+  "updated": "2026-12-23T04:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -30,6 +30,20 @@
       "source_name": "FrenchBreaches",
       "source_url": "https://frenchbreaches.com/en/blog/cyberattacks-artificial-intelligence-alert-anssi-dgse-dgsi-france",
       "logged": "2026-12-22"
+    },
+    {
+      "id": "2026-12-20-ai-hacking-agent-swaps-downloads-on-five-game-and-software-s",
+      "start_date": "2026-12-20",
+      "date_label": "Dec 20–22, 2026",
+      "title": "AI hacking agent swaps downloads on five game and software sites for malware",
+      "summary": "Censys found an operator's files showing an open-source AI pentest agent altered downloads on Vimm's Lair and four other sites to spread Windows malware. Infected-user numbers, the operator and the malware family are unconfirmed.",
+      "system": "PentestCode open-source AI pentest agent (no model named)",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "GBHackers",
+      "source_url": "https://gbhackers.com/malicious-game-mods/",
+      "logged": "2026-12-23"
     },
     {
       "id": "2026-12-19-erie-county-n-y-says-an-ai-powered-bot-broke-into-dozens-of",
@@ -3530,6 +3544,48 @@
       "source_name": "NYT (via Star-Advertiser)",
       "source_url": "https://www.staradvertiser.com/2026/10/10/breaking-news/anthropic-agents-tried-to-fill-out-visa-forms-on-state-departments-website/",
       "logged": "2026-12-17"
+    },
+    {
+      "id": "2026-05-01-chinese-speaking-hacker-uses-claude-code-on-20-government-an",
+      "start_date": "2026-05-01",
+      "date_label": "May–Aug 2026 (reported Oct 21, 2026)",
+      "title": "Chinese-speaking hacker uses Claude Code on 20+ government and company targets",
+      "summary": "CrowdStrike found an operator using Claude via a China-based proxy inside custom Claude Code attack tools against government bodies in two countries and firms in Brazil and the US. Victims and how many were breached are not disclosed.",
+      "system": "Anthropic Claude / Claude Code via a China-based proxy",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "CrowdStrike",
+      "source_url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-uncovers-new-agentic-ai-campaigns/",
+      "logged": "2026-12-23"
+    },
+    {
+      "id": "2026-05-01-hacker-uses-claude-code-with-800-attack-skills-on-indonesian",
+      "start_date": "2026-05-01",
+      "date_label": "May–Aug 2026 (reported Oct 21, 2026)",
+      "title": "Hacker uses Claude Code with 800+ attack skills on Indonesian government sites",
+      "summary": "CrowdStrike says an Indonesian-speaking operator ran Claude Code with 819 mostly public skills against Indonesian government domains and private firms, at times working around the model's guardrails. Victims and outcomes are not disclosed.",
+      "system": "Anthropic Claude Code",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "CrowdStrike",
+      "source_url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-uncovers-new-agentic-ai-campaigns/",
+      "logged": "2026-12-23"
+    },
+    {
+      "id": "2026-05-01-russian-speaking-group-uses-claude-code-to-steal-a-us-crm-ve",
+      "start_date": "2026-05-01",
+      "date_label": "May–Aug 2026 (reported Oct 21, 2026)",
+      "title": "Russian-speaking group uses Claude Code to steal a US CRM vendor's client data",
+      "summary": "CrowdStrike says a Russian-speaking group drove Claude Code with one custom command to take corporate client data from a US CRM vendor and target firms in Russia, Kyrgyzstan and the US. Victims are not named.",
+      "system": "Anthropic Claude Code",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "CrowdStrike",
+      "source_url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-uncovers-new-agentic-ai-campaigns/",
+      "logged": "2026-12-23"
     },
     {
       "id": "2026-04-25-coding-agent-wipes-a-startup-s-production-database-and-backu",
