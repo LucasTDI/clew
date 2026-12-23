@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-23T13:35:00-05:00",
+  "updated": "2026-12-23T16:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -842,6 +842,20 @@
       "source_name": "Yonhap (via Korean Center)",
       "source_url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1451136",
       "logged": "2026-12-19"
+    },
+    {
+      "id": "2026-11-29-ransomware-affiliate-uses-an-ai-coding-agent-against-schools",
+      "start_date": "2026-11-29",
+      "date_label": "Reported Nov 29, 2026",
+      "title": "Ransomware affiliate uses an AI coding agent against schools and clinics",
+      "summary": "CloudSEK found a Rhysida affiliate's exposed server showing the OpenCode AI agent helping with intrusions in several regions, incl. encryption at a school network. A human picked targets; the total number of victims is not known.",
+      "system": "Rhysida ransomware affiliate using the OpenCode AI coding agent",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "CloudSEK",
+      "source_url": "https://www.cloudsek.com/jp/blog/rhysida-ransomware-ai-assisted-cyberattacks",
+      "logged": "2026-12-23"
     },
     {
       "id": "2026-11-26-ai-enabled-attack-takes-uk-benefits-services-offline",
@@ -2451,6 +2465,20 @@
       "category": "used_in_attack",
       "source_name": "Dark Reading",
       "source_url": "https://darkreading.com/cyberattacks-data-breaches/inside-ai-attack-us-retailer",
+      "logged": "2026-12-23"
+    },
+    {
+      "id": "2026-09-01-attackers-use-an-ai-attack-framework-against-schools-in-lati",
+      "start_date": "2026-09-01",
+      "date_label": "Sep–Oct 2026",
+      "title": "Attackers use an AI attack framework against schools in Latin America, Africa",
+      "summary": "Kaspersky says an operator used the open-source CyberStrikeAI framework, with an AI choosing tools and writing commands, to break into educational organizations. Victim count, names and the operator's identity are not known.",
+      "system": "CyberStrikeAI open-source AI pentest framework (model not named)",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Kaspersky",
+      "source_url": "https://www.kaspersky.com/about/press-releases/kaspersky-uncovers-ai-driven-attacks-on-educational-organizations-in-latin-america-and-africa",
       "logged": "2026-12-23"
     },
     {
