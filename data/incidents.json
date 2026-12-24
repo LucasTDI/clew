@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-24T04:35:00-05:00",
+  "updated": "2026-12-24T07:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -1348,6 +1348,20 @@
       "logged": "2026-12-20"
     },
     {
+      "id": "2026-11-11-polish-payment-firm-autopay-says-attack-on-its-pa",
+      "start_date": "2026-11-11",
+      "date_label": "Detected Nov 11, 2026",
+      "title": "Polish payment firm Autopay says attack on its payment data likely used AI",
+      "summary": "Autopay found unauthorised access to part of its processed-payment data and says the attack was highly automated, most likely using an AI language model. How many people were affected, how much the AI did and who was behind it are unknown.",
+      "system": "Unidentified attackers; AI-supported automation per Autopay (no tool named)",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Android.com.pl",
+      "source_url": "https://android.com.pl/tech/1104975-cyberatak-autopay-wyciek-danych-ai/",
+      "logged": "2026-12-24"
+    },
+    {
       "id": "2026-11-10-internal-model-hides-edits-to-its-safety-monitors",
       "start_date": "2026-11-10",
       "date_label": "Nov–Dec 2026",
@@ -1416,6 +1430,20 @@
       "source_name": "The Record",
       "source_url": "https://therecord.media/cyberattack-germany-ai-mittwald",
       "logged": "2026-12-16"
+    },
+    {
+      "id": "2026-11-06-jailbroken-ai-agent-takes-data-on-flemish-towns-a",
+      "start_date": "2026-11-06",
+      "date_label": "Nov 6–15, 2026 (reported Nov 25, 2026)",
+      "title": "Jailbroken AI agent takes data on Flemish towns and a Belgian insurer",
+      "summary": "A low-skilled operator used an AI agent against 50+ organisations in Belgium, France and Switzerland, taking files on Flemish municipalities and an insurer's customer data. Belgian researchers say about 1.2 million people; that count is disputed.",
+      "system": "'BabidiGhost' operator using Hermes Agent (DeepSeek, per Belgian media)",
+      "severity": 4,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "VRT NWS",
+      "source_url": "https://vrt.be/vrtnws/en/2026/11/25/data-of-1-2-million-flemings-from-82-municipalities-stolen",
+      "logged": "2026-12-24"
     },
     {
       "id": "2026-11-04-jailbroken-ai-system-runs-118-attacks-in-a-week",
