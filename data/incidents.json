@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-24T07:35:00-05:00",
+  "updated": "2026-12-24T10:59:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
