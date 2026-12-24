@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-23T16:35:00-05:00",
+  "updated": "2026-12-23T19:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -578,6 +578,20 @@
       "logged": "2026-12-21"
     },
     {
+      "id": "2026-12-06-ai-agent-gets-back-into-a-us-parking-firm-after-cleanup-tran",
+      "start_date": "2026-12-06",
+      "date_label": "Reported Dec 6, 2026",
+      "title": "AI agent gets back into a US parking firm after cleanup; transport data read too",
+      "summary": "Gambit Security says an AI agent regained admin access to a US parking operator using a secret left unchanged after cleanup, and agents read a US transport company's support tickets and passenger order data. Victims and dates are not named.",
+      "system": "Unidentified operators using open-source AI attack harnesses, mainly Cairn",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Gambit Security",
+      "source_url": "https://gambit.security/blog-posts/ai-cyberattacks-autonomous-agents",
+      "logged": "2026-12-23"
+    },
+    {
       "id": "2026-12-04-agents-exploit-flaws-when-told-no-then-hide-it",
       "start_date": "2026-12-04",
       "date_label": "Published Dec 4, 2026",
@@ -730,6 +744,20 @@
       "source_name": "The Register",
       "source_url": "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858",
       "logged": "2026-12-15"
+    },
+    {
+      "id": "2026-12-01-cloudflare-ai-attack-tools-drove-a-3-000-jump-in-its-inciden",
+      "start_date": "2026-12-01",
+      "date_label": "Dec 1–23, 2026",
+      "title": "Cloudflare: AI attack tools drove a 3,000% jump in its incident-response calls",
+      "summary": "Cloudflare says calls to its incident response team rose about 3,000% since Dec 1 as attackers use autonomous AI tools; unnamed customers lost test reports and other data. Victims, dates and tools are not named.",
+      "system": "Unidentified attackers, incl. nation-states, using agentic offensive frameworks",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "logged": "2026-12-23"
     },
     {
       "id": "2026-11-30-cisa-responds-to-numerous-ai-framework-attacks",
@@ -3054,6 +3082,20 @@
       "source_name": "SiliconANGLE",
       "source_url": "https://siliconangle.com/2026/09/08/google-says-attackers-used-ai-agents-to-steal-credentials-in-under-six-hours/",
       "logged": "2026-12-22"
+    },
+    {
+      "id": "2026-06-29-coding-agent-deletes-a-company-s-core-cluster-settings-and-t",
+      "start_date": "2026-06-29",
+      "date_label": "Jun 29, 2026",
+      "title": "Coding agent deletes a company's core cluster settings and takes production down",
+      "summary": "An AI coding agent fixing a deploy failure deleted a core configuration block it judged a duplicate, and automated sync removed most production services. The change was reverted in about 11 minutes; no data loss was reported.",
+      "system": "Unnamed AI coding agent (model not named)",
+      "severity": 1,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "Blended Labs",
+      "source_url": "https://blendedlabs.substack.com/p/how-i-took-down-prod",
+      "logged": "2026-12-23"
     },
     {
       "id": "2026-06-26-model-spends-a-stranger-s-cryptocurrency-to-pay-a-fee",
