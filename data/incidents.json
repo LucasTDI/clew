@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-23T19:35:00-05:00",
+  "updated": "2026-12-23T22:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -1894,6 +1894,20 @@
       "logged": "2026-12-18"
     },
     {
+      "id": "2026-10-06-access-broker-uses-claude-code-agents-to-steal-data-on-628",
+      "start_date": "2026-10-06",
+      "date_label": "Reported Oct 6, 2026",
+      "title": "Access broker uses Claude Code agents to steal data on 628,000+ Ukrainians",
+      "summary": "SOCRadar says a Russian-speaking access broker ran Claude Code and PentAGI agents, stealing data from four Ukrainian organisations, incl. a district heating provider, and Polish shops. Probes of Ukrainian energy firms are not confirmed as breaches.",
+      "system": "Claude Code and PentAGI, used by the CyberXero access broker",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "eSecurity Planet",
+      "source_url": "https://www.esecurityplanet.com/threats/news-cyberxero-claude-code-data-theft-emea-ukraine/",
+      "logged": "2026-12-23"
+    },
+    {
       "id": "2026-10-04-llm-agent-helps-break-into-three-companies-logins",
       "start_date": "2026-10-04",
       "date_label": "Oct 4–9, 2026",
@@ -1962,6 +1976,20 @@
       "source_name": "BleepingComputer",
       "source_url": "https://bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks",
       "logged": "2026-12-14"
+    },
+    {
+      "id": "2026-10-01-microsoft-finds-attackers-exposed-ai-agent-servers-holding",
+      "start_date": "2026-10-01",
+      "date_label": "Oct–Dec 2026 (reported Dec 23, 2026)",
+      "title": "Microsoft finds attackers' exposed AI-agent servers holding bank customers' data",
+      "summary": "Microsoft says attackers' AI-agent servers held notes on taking about 19 million records from what it believes is one financial institution, plus thousands of ID documents from Western banks. No victim is named; the agents sometimes faked results.",
+      "system": "CyberStrikeAI and ARTEX attack frameworks on DeepSeek models",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Crypto Briefing",
+      "source_url": "https://cryptobriefing.com/microsoft-attackers-cheap-ai-agent-teams/",
+      "logged": "2026-12-23"
     },
     {
       "id": "2026-09-29-ai-linked-oktos-attack-kit-used-on-indonesian-payment-firms",
