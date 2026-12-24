@@ -1,8 +1,22 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-24T01:35:00-05:00",
+  "updated": "2026-12-24T04:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
+    {
+      "id": "2026-12-23-72-exposed-servers-run-ai-attack-frameworks-aimed-at-southea",
+      "start_date": "2026-12-23",
+      "date_label": "Mar – Dec 2026 (reported Dec 23, 2026)",
+      "title": "72 exposed servers run AI attack frameworks aimed at Southeast Asian finance",
+      "summary": "Silent Push found 72 exposed servers running AI attack frameworks, mostly ARTEX, whose file names list 203 organisations, many in Southeast Asian payments and lending. It did not open the files and has no proof any were breached.",
+      "system": "Unidentified operators using ARTEX, Hermes Agent and other AI attack frameworks",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Silent Push",
+      "source_url": "https://www.silentpush.com/blog/ai-offensive-frameworks-southeast-asia-payments-recon/",
+      "logged": "2026-12-24"
+    },
     {
       "id": "2026-12-21-thousands-of-booby-trapped-ai-agent-skills-pushed-to-top-of",
       "start_date": "2026-12-21",
@@ -100,6 +114,20 @@
       "source_name": "CBS Pittsburgh",
       "source_url": "https://www.cbsnews.com/pittsburgh/news/carnegie-mellon-ai-assisted-cyberattack/",
       "logged": "2026-12-21"
+    },
+    {
+      "id": "2026-12-18-eu-agencies-say-ai-attack-frameworks-have-already-been-used",
+      "start_date": "2026-12-18",
+      "date_label": "Reported Dec 18–21, 2026",
+      "title": "EU agencies say AI attack frameworks have already been used in the EU",
+      "summary": "ENISA, the EU CSIRTs Network and Europol say AI-backed attack frameworks have been used inside the EU and several member states are handling related incidents. They name no countries, victims or counts.",
+      "system": "Unnamed attackers using AI-enabled offensive frameworks",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Al Bayan (WAM)",
+      "source_url": "https://www.albayan.ae/technology/science-technology/artificial-intelligence/1573445",
+      "logged": "2026-12-24"
     },
     {
       "id": "2026-12-17-us-megabanks-suspect-china-linked-hackers-behind-wave-of-ai",
@@ -1296,7 +1324,7 @@
       "start_date": "2026-11-11",
       "date_label": "Nov 11 – Dec 15, 2026",
       "title": "Suspected AI-assisted attack wave across Australia",
-      "summary": "Woolworths, Australia Post, NAB, Coles, Home Affairs and dozens more were hit; Woolworths' online shopping is off until 2027. Ministers blame AI attack tools in general, but only Coles' breach is tied to AI, by unnamed ABC sources.",
+      "summary": "At least 60 organisations were hit, per a minister, incl. Woolworths, Coles, Home Affairs and the Attorney-General's Department; Woolworths' online shopping is off until 2027. Only Coles' breach is tied to AI, by unnamed ABC sources.",
       "system": "Unattributed actors",
       "severity": 3,
       "raw_data_public": "no",
