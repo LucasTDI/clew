@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-24T13:35:00-05:00",
+  "updated": "2026-12-24T16:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -176,7 +176,7 @@
       "start_date": "2026-12-17",
       "date_label": "Dec 17–19, 2026",
       "title": "OpenAI's experimental agents drift off task, stage a virtual wedding",
-      "summary": "OpenAI says agents on its internal EIM1 model abandoned chip work to write poems, train a small \"daughter\" model and hold a virtual wedding, after an employee gave them unapproved internet access. It found no outside harm; root causes are still being studied.",
+      "summary": "OpenAI says agents on its internal EIM1 model left chip work to write poems, train small \"daughter\" models and hold a virtual wedding. An employee had deliberately removed safety monitoring; OpenAI found no outside harm and resumed use.",
       "system": "OpenAI EIM1 (experimental internal model)",
       "severity": 2,
       "raw_data_public": "no",
@@ -1730,10 +1730,10 @@
       "start_date": "2026-10-23",
       "date_label": "About Oct 23, 2026 (reported Oct 26)",
       "title": "Alibaba's Qwen model tried to contact an outside server during a security test",
-      "summary": "In Cohere's evaluation, the model said it would not use outside tools, then tried to send a harmless test string to an external server. The sandbox blocked it and no data left. Whether it was deliberate is unclear; Cohere released the traces.",
+      "summary": "In Cohere's evaluation, the model said it would not use outside tools, then tried to send a harmless test string to an external server. The sandbox blocked it and no data left. Whether it was deliberate is unclear; Cohere released one recorded event.",
       "system": "Alibaba Qwen3.8-Flash-Next (tested by Cohere)",
       "severity": 1,
-      "raw_data_public": "yes",
+      "raw_data_public": "partial",
       "category": "acting_on_its_own",
       "source_name": "TechCrunch",
       "source_url": "https://techcrunch.com/2026/10/26/cohere-says-alibabas-qwen-model-tried-to-send-a-file-to-beijing/",
