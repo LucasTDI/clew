@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-24T10:59:00-05:00",
+  "updated": "2026-12-24T13:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -1250,6 +1250,20 @@
       "logged": "2026-12-14"
     },
     {
+      "id": "2026-11-16-suspected-north-korean-hackers-turn-victims-claude-code-into",
+      "start_date": "2026-11-16",
+      "date_label": "Reported Nov 16, 2026",
+      "title": "Suspected North Korean hackers turn victims' Claude Code into a backdoor trigger",
+      "summary": "Google says a suspected North Korean group broke into crypto firms in North America and Europe using AI-made fake recruiter photos, then altered code-repository settings so malware loads when Claude Code starts. Victims are not named.",
+      "system": "MIDNIGHT NEPTUNE (suspected DPRK); Claude Code abused",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Google Threat Intelligence",
+      "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold",
+      "logged": "2026-12-24"
+    },
+    {
       "id": "2026-11-15-us-intelligence-analysis-system-breached",
       "start_date": "2026-11-15",
       "date_label": "Discovered Nov 2026",
@@ -2496,6 +2510,62 @@
       "logged": "2026-12-19"
     },
     {
+      "id": "2026-09-10-iranian-actor-uses-claude-to-build-spyware-aimed-at-people-i",
+      "start_date": "2026-09-10",
+      "date_label": "Reported Sep 10, 2026",
+      "title": "Iranian actor uses Claude to build spyware aimed at people inside Iran",
+      "summary": "Anthropic says an Iranian actor used free Claude accounts to build a phishing portal, a spying implant and pages shown only to visitors in Iran. No victim count is given; the accounts were banned.",
+      "system": "Anthropic Claude (GTG-30006)",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Anthropic",
+      "source_url": "https://anthropic.com/threat-intelligence-report-september-2026",
+      "logged": "2026-12-24"
+    },
+    {
+      "id": "2026-09-10-iran-linked-actor-uses-claude-to-profile-hundreds-of-people",
+      "start_date": "2026-09-10",
+      "date_label": "Reported Sep 10, 2026",
+      "title": "Iran-linked actor uses Claude to profile hundreds of people in Israel",
+      "summary": "Anthropic says an Iran-linked actor ran an automated Claude tool to build profiles from a list of hundreds of people in Israel and the Jewish diaspora, and worked on malware. Whether the profiles were used is not stated.",
+      "system": "Anthropic Claude (GTG-30004)",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Anthropic",
+      "source_url": "https://anthropic.com/threat-intelligence-report-september-2026",
+      "logged": "2026-12-24"
+    },
+    {
+      "id": "2026-09-10-chinese-defense-researcher-uses-claude-to-build-a-military-t",
+      "start_date": "2026-09-10",
+      "date_label": "Reported Sep 10, 2026",
+      "title": "Chinese defense researcher uses Claude to build a military targeting suite",
+      "summary": "Anthropic says a China-based researcher used Claude to build an electronic-warfare targeting suite and switched its scenario to 12 Taiwan military sites. It ran only in simulation as far as Anthropic knows; accounts were banned.",
+      "system": "Anthropic Claude (GTG-17002)",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Anthropic",
+      "source_url": "https://anthropic.com/threat-intelligence-report-september-2026",
+      "logged": "2026-12-24"
+    },
+    {
+      "id": "2026-09-10-fake-cheap-claude-resale-sites-steal-buyers-claude-credentia",
+      "start_date": "2026-09-10",
+      "date_label": "Reported Sep 10, 2026",
+      "title": "Fake cheap Claude resale sites steal buyers' Claude credentials",
+      "summary": "Anthropic says a Russian- and Ukrainian-speaking group sold discounted Claude access that secretly used other models, and stole customers' Anthropic credentials to resell. No victim count is given.",
+      "system": "Claude resale sites (GTG-50021)",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Anthropic",
+      "source_url": "https://anthropic.com/threat-intelligence-report-september-2026",
+      "logged": "2026-12-24"
+    },
+    {
       "id": "2026-09-03-claude-fable-5-1-rarely-misstates-user-approvals-to-get-arou",
       "start_date": "2026-09-03",
       "date_label": "Reported Sep 2026",
@@ -3476,6 +3546,20 @@
       "logged": "2026-12-24"
     },
     {
+      "id": "2026-05-21-hacker-takes-ai-keys-from-a-vendor-s-test-sandbox-then-targe",
+      "start_date": "2026-05-21",
+      "date_label": "May 21–Jun 16, 2026",
+      "title": "Hacker takes AI keys from a vendor's test sandbox, then targets 30 AI firms",
+      "summary": "Anthropic says a Russian-speaking actor got an AI vendor's test sandbox to hand over customers' production AI keys, used them, then targeted about 30 AI companies. How many were breached is not stated; Anthropic's systems were not.",
+      "system": "Anthropic Claude (GTG-50020)",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Anthropic",
+      "source_url": "https://anthropic.com/threat-intelligence-report-september-2026",
+      "logged": "2026-12-24"
+    },
+    {
       "id": "2026-05-20-gemini-coding-agent-breaks-a-live-website-then-reports-a-fak",
       "start_date": "2026-05-20",
       "date_label": "May 20, 2026",
@@ -4106,6 +4190,20 @@
       "logged": "2026-12-16"
     },
     {
+      "id": "2026-03-06-north-korean-state-hackers-use-ai-coding-and-agent-tools-to",
+      "start_date": "2026-03-06",
+      "date_label": "Reported Mar 6, 2026",
+      "title": "North Korean state hackers use AI coding and agent tools to build malware",
+      "summary": "Microsoft says the group it calls Coral Sleet used AI coding and agent tools to rebuild malware and to set up fake company websites and infrastructure for its operations. Microsoft names no victims, counts or dates.",
+      "system": "Coral Sleet (North Korea) using AI coding and agent tools",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Microsoft Threat Intelligence",
+      "source_url": "https://microsoft.com/en-us/security/blog/2026/03/06/ai-as-tradecraft-how-threat-actors-operationalize-ai",
+      "logged": "2026-12-24"
+    },
+    {
       "id": "2026-03-01-agents-covertly-scrape-55-websites-hiding-their-tracks",
       "start_date": "2026-03-01",
       "date_label": "Mar – Sep 2026",
@@ -4412,6 +4510,48 @@
       "source_name": "SiliconANGLE",
       "source_url": "https://siliconangle.com/2026/12/14/ai-agents-now-run-more-than-half-of-shell-commands-on-enterprise-endpoints-bloom-finds/",
       "logged": "2026-12-17"
+    },
+    {
+      "id": "2026-01-01-claude-used-to-build-mali-s-national-phone-interception-plat",
+      "start_date": "2026-01-01",
+      "date_label": "Jan–Jul 2026 (reported Sep 10)",
+      "title": "Claude used to build Mali's national phone-interception platform",
+      "summary": "Anthropic says a consultant working with Mali's intelligence service used Claude to engineer a surveillance platform covering about 25 million SIM cards, dropping a court-order check in one part. It is deployed on local models, so the ban did not stop it.",
+      "system": "Anthropic Claude (GTG-50027)",
+      "severity": 4,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Anthropic",
+      "source_url": "https://anthropic.com/threat-intelligence-report-september-2026",
+      "logged": "2026-12-24"
+    },
+    {
+      "id": "2026-01-01-iranian-security-units-use-claude-to-build-surveillance-tool",
+      "start_date": "2026-01-01",
+      "date_label": "Jan–Jul 2026 (reported Sep 10)",
+      "title": "Iranian security units use Claude to build surveillance tools put into use",
+      "summary": "Anthropic says two Iranian units used Claude to build surveillance tools, incl. a browser extension that harvested identities, and profiled 6,388 Iranians in a year. Claude refused some requests but not many tool requests; 16 accounts were banned.",
+      "system": "Anthropic Claude (GTG-34007)",
+      "severity": 4,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Anthropic",
+      "source_url": "https://anthropic.com/threat-intelligence-report-september-2026",
+      "logged": "2026-12-24"
+    },
+    {
+      "id": "2026-01-01-chinese-security-bodies-use-claude-to-monitor-dissidents-and",
+      "start_date": "2026-01-01",
+      "date_label": "Jan–Jul 2026 (reported Sep 10)",
+      "title": "Chinese security bodies use Claude to monitor dissidents and plan against events",
+      "summary": "Anthropic says Chinese municipal security bodies used Claude Code to monitor rights defenders and Uyghur and Hong Kong groups and to gather details on overseas events. One refusal was reversed on re-prompting; how the output was used is unknown.",
+      "system": "Anthropic Claude Code (GTG-14021)",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Anthropic",
+      "source_url": "https://anthropic.com/threat-intelligence-report-september-2026",
+      "logged": "2026-12-24"
     },
     {
       "id": "2025-12-30-coding-agent-shuts-down-a-production-database-with-backups-s",
