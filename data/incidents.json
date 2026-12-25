@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-25T01:35:00-05:00",
+  "updated": "2026-12-25T04:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -58,6 +58,20 @@
       "source_name": "GBHackers",
       "source_url": "https://gbhackers.com/malicious-game-mods/",
       "logged": "2026-12-23"
+    },
+    {
+      "id": "2026-12-20-orlando-health-says-it-is-fighting-the-ai-hacking-tool-artex",
+      "start_date": "2026-12-20",
+      "date_label": "From about Dec 20, 2026",
+      "title": "Orlando Health says it is fighting the AI hacking tool Artex during an outage",
+      "summary": "Orlando Health took some IT systems and phone lines offline across its hospitals and said it is defending against Artex, an AI hacking tool. Whether patient data was taken is not confirmed.",
+      "system": "Unidentified attackers using the ARTEX AI attack framework, per Orlando Health",
+      "severity": 4,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "ClickOrlando (WKMG News 6)",
+      "source_url": "https://www.clickorlando.com/news/local/2026/12/25/orlando-health-confirms-cyberattack-from-ai-powered-hacking-tool/",
+      "logged": "2026-12-25"
     },
     {
       "id": "2026-12-19-erie-county-n-y-says-an-ai-powered-bot-broke-into-dozens-of",
