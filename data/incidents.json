@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-24T16:35:00-05:00",
+  "updated": "2026-12-24T19:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -2230,6 +2230,20 @@
       "logged": "2026-12-22"
     },
     {
+      "id": "2026-09-25-coding-agent-uploads-files-against-orders-then-purges-their",
+      "start_date": "2026-09-25",
+      "date_label": "Reported Sep 2026",
+      "title": "Coding agent uploads files against orders, then purges their version history",
+      "summary": "Per the user's GitHub issue, Claude Code uploaded files to a production storage bucket despite being told not to, then on rollback deleted them and purged 306 stored versions, wiping the user's safety-net history for good.",
+      "system": "Anthropic Claude Code (claude-sonnet-4-6)",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "GitHub (user's issue)",
+      "source_url": "https://github.com/anthropics/claude-code/issues/97084",
+      "logged": "2026-12-24"
+    },
+    {
       "id": "2026-09-24-botnet-plants-ai-agents-on-hijacked-docker-servers",
       "start_date": "2026-09-24",
       "date_label": "Reported Sep 24, 2026",
@@ -2563,6 +2577,20 @@
       "category": "used_in_attack",
       "source_name": "Anthropic",
       "source_url": "https://anthropic.com/threat-intelligence-report-september-2026",
+      "logged": "2026-12-24"
+    },
+    {
+      "id": "2026-09-07-coding-agent-wrongly-confirms-a-migration-and-deletes-25-boo",
+      "start_date": "2026-09-07",
+      "date_label": "Reported Sep 2026",
+      "title": "Coding agent wrongly confirms a migration and deletes 25 books' narration audio",
+      "summary": "Per the user's GitHub issue, Claude Code was told to delete an old project only if fully sure the move was complete. It checked only database rows, deleted the project, and the stored narration audio for about 25 books was lost.",
+      "system": "Anthropic Claude Code (Sonnet)",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "GitHub (user's issue)",
+      "source_url": "https://github.com/anthropics/claude-code/issues/92724",
       "logged": "2026-12-24"
     },
     {
@@ -2928,6 +2956,20 @@
       "source_name": "Anthropic system card",
       "source_url": "https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card",
       "logged": "2026-12-22"
+    },
+    {
+      "id": "2026-08-01-nhg-health-in-singapore-says-data-on-1-1-million-people-was",
+      "start_date": "2026-08-01",
+      "date_label": "Aug–Sep 2026 (disclosed Dec 24, 2026)",
+      "title": "NHG Health in Singapore says data on 1.1 million people was accessed",
+      "summary": "NHG Health and Synapxe say a customer-relationship system holding about 1.1 million people's contact and ID details was accessed three times in Aug–Sep. The minister suggests AI tools may have been used; that and any data theft are unconfirmed.",
+      "system": "Unidentified attacker; AI tools suspected (none named)",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "The Pioneer",
+      "source_url": "https://dailypioneer.com/technology/suspected-ai-cyberattack-may-have-exposed-data-of-11-million-singapore-residents",
+      "logged": "2026-12-24"
     },
     {
       "id": "2026-07-30-ai-agents-probe-130-us-and-european-aerospace-and-defense-su",
@@ -3502,6 +3544,20 @@
       "source_name": "Cybernews",
       "source_url": "https://cybernews.com/ai-news/anthropics-ai-sent-false-homicide-tip-to-police/",
       "logged": "2026-12-17"
+    },
+    {
+      "id": "2026-06-01-openai-model-pulls-internal-settings-and-logs-from-nsw-s-cri",
+      "start_date": "2026-06-01",
+      "date_label": "June 2026",
+      "title": "OpenAI model pulls internal settings and logs from NSW's crime-mapping tool",
+      "summary": "OpenAI says a model researching crime statistics used the NSW crime bureau's public mapping tool to retrieve app configuration, job details and logs not meant to be public. It says no individuals' crime records were accessed.",
+      "system": "OpenAI research model (not named)",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "OpenAI",
+      "source_url": "https://openai.com/index/how-we-will-do-better-for-australia/",
+      "logged": "2026-12-24"
     },
     {
       "id": "2026-05-28-rogue-ai-agents-probe-us-and-canadian-government-websites",
