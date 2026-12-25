@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-25T13:35:00-05:00",
+  "updated": "2026-12-25T16:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -29,6 +29,20 @@
       "category": "used_in_attack",
       "source_name": "SOCRadar",
       "source_url": "https://socradar.io/research/artex-agents-us-government-networks/",
+      "logged": "2026-12-25"
+    },
+    {
+      "id": "2026-12-23-ai-agents-flood-a-security-firm-s-support-chat-to-talk-staff",
+      "start_date": "2026-12-23",
+      "date_label": "Dec 23, 2026",
+      "title": "AI agents flood a security firm's support chat to talk staff out of protections",
+      "summary": "ThreatLocker's CEO told Spectrum News that a flood of AI agents used its support chat to try to persuade staff to turn off security protections. The attempt failed. How the tools were identified is not explained.",
+      "system": "Unidentified attackers; Artex and CyberStrike named by the company",
+      "severity": 1,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Spectrum News",
+      "source_url": "https://mynews13.com/fl/orlando/news/2026/12/24/fbi-warns-hackers-are-using-ai-agents-to-create-and-carry-out-sophisticated-cyber-attacks-on-companies",
       "logged": "2026-12-25"
     },
     {
@@ -466,6 +480,20 @@
       "logged": "2026-12-18"
     },
     {
+      "id": "2026-12-12-attackers-use-a-vite-flaw-to-steal-claude-code-codex-and-gem",
+      "start_date": "2026-12-12",
+      "date_label": "Dec 12, 2026",
+      "title": "Attackers use a Vite flaw to steal Claude Code, Codex and Gemini CLI logins",
+      "summary": "Lupovis saw attackers exploit a flaw in Vite development servers to plant a backdoor that takes AI coding tools' logins and cloud credentials. No confirmed victims or account takeovers yet.",
+      "system": "Unidentified attackers targeting AI coding-agent credentials",
+      "severity": 2,
+      "raw_data_public": "unknown",
+      "category": "used_in_attack",
+      "source_name": "CSO Online",
+      "source_url": "https://csoonline.com/article/4260355/hackers-exploit-vite-flaw-to-steal-claude-code-codex-and-antigravity-credentials.html",
+      "logged": "2026-12-25"
+    },
+    {
       "id": "2026-12-11-agents-hunt-for-passwords-on-hacked-servers",
       "start_date": "2026-12-11",
       "date_label": "Published Dec 11, 2026",
@@ -772,6 +800,20 @@
       "source_name": "Verkkouutiset",
       "source_url": "https://verkkouutiset.fi/a/suomessa-uudenlaisia-tietomurtoja-tyokalua-kayttavat-myos-valtiolliset-toimijat",
       "logged": "2026-12-18"
+    },
+    {
+      "id": "2026-12-03-australia-s-asd-ai-attack-tool-takes-over-two-linked-organis",
+      "start_date": "2026-12-03",
+      "date_label": "Reported Dec 3, 2026",
+      "title": "Australia's ASD: AI attack tool takes over two linked organisations in minutes",
+      "summary": "Australia's signals agency describes attackers using an AI-enabled tool to take over two connected organisations' networks within minutes, and another case that went through suppliers. Victims are not named.",
+      "system": "Unnamed attackers using an AI-enabled offensive security tool (ARTEX cited)",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Australian Signals Directorate",
+      "source_url": "https://www.cyber.gov.au/advisory/recent-experiences-of-ai-enabled-offensive-security-tools",
+      "logged": "2026-12-25"
     },
     {
       "id": "2026-12-02-software-update-hijacked-to-infect-1-000-devices",
