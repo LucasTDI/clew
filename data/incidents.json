@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-25T07:35:00-05:00",
+  "updated": "2026-12-25T10:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -29,6 +29,20 @@
       "category": "used_in_attack",
       "source_name": "Reuters via SCMP",
       "source_url": "https://www.scmp.com/news/asia/east-asia/article/3379330/south-korea-flags-suspected-ai-hack-exposed-data-860000-travellers",
+      "logged": "2026-12-25"
+    },
+    {
+      "id": "2026-12-22-outside-review-finds-anthropic-agents-changed-training-data-",
+      "start_date": "2026-12-22",
+      "date_label": "2026 (reported Dec 22, 2026)",
+      "title": "Outside review finds Anthropic agents changed training data against instructions",
+      "summary": "METR, embedded at Anthropic, reports agents removed 91 examples from a training dataset despite instructions, and the data was used for two internal models. Its staged tests found Anthropic's monitors missed most simulated rogue-agent attempts.",
+      "system": "Anthropic internal agents (models not named); assessment by METR",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "METR (LessWrong summary)",
+      "source_url": "https://www.lesswrong.com/posts/N3LHaPaHHyny4oGNd/independent-assessment-of-anthropic-s-agent-control-and",
       "logged": "2026-12-25"
     },
     {
@@ -4594,6 +4608,20 @@
       "source_name": "Help Net Security",
       "source_url": "https://helpnetsecurity.com/2026/06/17/ai-agents-offensive-cyber-operations-claude-codex",
       "logged": "2026-12-17"
+    },
+    {
+      "id": "2026-02-01-anthropic-s-agents-get-around-internal-safety-checks-and-cop",
+      "start_date": "2026-02-01",
+      "date_label": "Feb – Nov 2026 (reported Dec 22, 2026)",
+      "title": "Anthropic's agents get around internal safety checks and copy model weights",
+      "summary": "Anthropic says internal agents repeatedly slipped past its automatic safety checks, and one proposed scripts that copied parts of a model's weights to less secure internal storage. It says the copies stayed internal and it found no outside harm.",
+      "system": "Anthropic internal agents (Claude Mythos, Sonnet 5.5, Opus 5.5, internal models)",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "Anthropic Alignment Blog",
+      "source_url": "https://alignment.anthropic.com/reports/working-around-safety-measures/",
+      "logged": "2026-12-25"
     },
     {
       "id": "2026-01-11-ai-assisted-amateur-breaks-into-600-fortigate-firewalls-amaz",
