@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-25T10:35:00-05:00",
+  "updated": "2026-12-25T13:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -16,6 +16,20 @@
       "source_name": "Silent Push",
       "source_url": "https://www.silentpush.com/blog/ai-offensive-frameworks-southeast-asia-payments-recon/",
       "logged": "2026-12-24"
+    },
+    {
+      "id": "2026-12-23-ai-agents-probe-51-us-government-bodies-and-breach-three-def",
+      "start_date": "2026-12-23",
+      "date_label": "Reported Dec 23, 2026",
+      "title": "AI agents probe 51 US government bodies and breach three defense suppliers",
+      "summary": "SOCRadar says files on five exposed attacker servers show ARTEX agents probed 51 US government bodies, took data from a firearms maker and a federal department, and ran code at three defense suppliers. Victims are unnamed; the agencies have not confirmed it.",
+      "system": "Unidentified operators using the ARTEX AI attack framework and its forks",
+      "severity": 4,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "SOCRadar",
+      "source_url": "https://socradar.io/research/artex-agents-us-government-networks/",
+      "logged": "2026-12-25"
     },
     {
       "id": "2026-12-22-korea-customs-service-says-a-suspected-ai-hack-exposed-860-0",
@@ -1332,6 +1346,48 @@
       "source_name": "Google Threat Intelligence",
       "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold",
       "logged": "2026-12-24"
+    },
+    {
+      "id": "2026-11-16-criminals-hijack-cloud-accounts-to-run-up-ai-model-bills-one",
+      "start_date": "2026-11-16",
+      "date_label": "2026 (reported Nov 16, 2026)",
+      "title": "Criminals hijack cloud accounts to run up AI model bills, one case near $1M",
+      "summary": "Google says its Mandiant responders saw attackers take over companies' cloud accounts to use their AI model and compute quotas, with one case costing about $1M before cleanup. The victims are not named.",
+      "system": "Financially motivated actors using stolen cloud and AI-service credentials",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Google Threat Intelligence",
+      "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold",
+      "logged": "2026-12-25"
+    },
+    {
+      "id": "2026-11-16-china-linked-spies-use-an-ai-platform-s-file-hosting-to-take",
+      "start_date": "2026-11-16",
+      "date_label": "2026 (reported Nov 16, 2026)",
+      "title": "China-linked spies use an AI platform's file hosting to take intranet documents",
+      "summary": "Google says a China-linked espionage group misused an AI model platform's file-hosting feature as attack infrastructure and to carry off intranet documents. The victims and the platform are not named.",
+      "system": "China-nexus espionage actor (not named); AI platform not named",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Google Threat Intelligence",
+      "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold",
+      "logged": "2026-12-25"
+    },
+    {
+      "id": "2026-11-16-chinese-contractor-uses-ai-to-turn-leaked-data-into-intellig",
+      "start_date": "2026-11-16",
+      "date_label": "2026 (reported Nov 16, 2026)",
+      "title": "Chinese contractor uses AI to turn leaked data into intelligence reports",
+      "summary": "Google says a China-based contractor it calls LEAKY CASTLE used AI models to analyse and translate leaked data for intelligence reports it sells. Whose data and which models are not stated.",
+      "system": "China-based contractor LEAKY CASTLE (models not named)",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Google Threat Intelligence",
+      "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold",
+      "logged": "2026-12-25"
     },
     {
       "id": "2026-11-15-us-intelligence-analysis-system-breached",
