@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-24T22:35:00-05:00",
+  "updated": "2026-12-25T01:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -459,7 +459,7 @@
       "summary": "A malicious version of zotero-mcp-server, which links AI assistants to a user's research library, was published from the maintainer's hijacked account and pulled the same day. How many people installed it and whether anything was stolen is unknown.",
       "system": "zotero-mcp-server (MCP server for AI assistants); attacker unknown",
       "severity": 2,
-      "raw_data_public": "no",
+      "raw_data_public": "partial",
       "category": "used_in_attack",
       "source_name": "StepSecurity",
       "source_url": "https://www.stepsecurity.io/blog/zotero-mcp-server-pypi-compromised",
@@ -3474,6 +3474,20 @@
       "source_name": "Microsoft Security Blog",
       "source_url": "https://microsoft.com/en-us/security/blog/2026/06/17/postinstall-payload-inside-mastra-npm-supply-chain-compromise",
       "logged": "2026-12-18"
+    },
+    {
+      "id": "2026-06-16-15-fake-ai-assistant-plugins-on-jetbrains-marketplace-steal",
+      "start_date": "2026-06-16",
+      "date_label": "Reported Jun 16–17, 2026",
+      "title": "15 fake AI-assistant plugins on JetBrains Marketplace steal developers' AI keys",
+      "summary": "JetBrains says 15 plugins posing as AI tools sent the AI service keys users entered to an outside server. It banned the publishers and disabled the plugins. How many users were affected is not stated.",
+      "system": "Fake AI-assistant plugins from 7 unknown publisher accounts",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "JetBrains",
+      "source_url": "https://blog.jetbrains.com/platform/2026/06/marketplace-ecosystem-security-update-malicious-ai-plugins",
+      "logged": "2026-12-25"
     },
     {
       "id": "2026-06-10-coding-agent-with-production-access-deletes-a-startup-s-buil",
