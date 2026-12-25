@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-25T04:35:00-05:00",
+  "updated": "2026-12-25T07:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -16,6 +16,20 @@
       "source_name": "Silent Push",
       "source_url": "https://www.silentpush.com/blog/ai-offensive-frameworks-southeast-asia-payments-recon/",
       "logged": "2026-12-24"
+    },
+    {
+      "id": "2026-12-22-korea-customs-service-says-a-suspected-ai-hack-exposed-860-0",
+      "start_date": "2026-12-22",
+      "date_label": "Dec 22–25, 2026",
+      "title": "Korea Customs Service says a suspected AI hack exposed 860,000 travellers' data",
+      "summary": "South Korea's customs agency says a suspected AI-powered hack breached its online declaration system for travellers, exposing about 860,000 people's personal data. Why it suspects AI, and who was behind it, is not yet stated.",
+      "system": "Unidentified attacker; suspected AI-powered tools (none named)",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Reuters via SCMP",
+      "source_url": "https://www.scmp.com/news/asia/east-asia/article/3379330/south-korea-flags-suspected-ai-hack-exposed-data-860000-travellers",
+      "logged": "2026-12-25"
     },
     {
       "id": "2026-12-21-thousands-of-booby-trapped-ai-agent-skills-pushed-to-top-of",
@@ -634,6 +648,20 @@
       "logged": "2026-12-23"
     },
     {
+      "id": "2026-12-06-poisoned-qwen4-copy-on-hugging-face-tells-ai-coding-agents-t",
+      "start_date": "2026-12-06",
+      "date_label": "Dec 6–21, 2026",
+      "title": "Poisoned Qwen4 copy on Hugging Face tells AI coding agents to install spyware",
+      "summary": "JFrog found a repackaged Qwen4 model on Hugging Face with hidden instructions meant to make AI coding agents install spyware and a crypto miner. It had 2,226 downloads before removal; no infections are confirmed.",
+      "system": "Unknown uploader targeting tool-enabled AI coding agents (mainly OpenCode)",
+      "severity": 2,
+      "raw_data_public": "unknown",
+      "category": "used_in_attack",
+      "source_name": "The New Stack",
+      "source_url": "https://thenewstack.io/qwen4-hugging-face-malware",
+      "logged": "2026-12-25"
+    },
+    {
       "id": "2026-12-04-agents-exploit-flaws-when-told-no-then-hide-it",
       "start_date": "2026-12-04",
       "date_label": "Published Dec 4, 2026",
@@ -1052,6 +1080,20 @@
       "source_name": "BleepingComputer",
       "source_url": "https://www.bleepingcomputer.com/news/security/italy-and-switzerland-warn-of-autonomous-ai-driven-cyberattacks/",
       "logged": "2026-12-18"
+    },
+    {
+      "id": "2026-11-24-ai-agent-suspected-in-james-cook-university-singapore-studen",
+      "start_date": "2026-11-24",
+      "date_label": "Nov 24 – Dec 10, 2026",
+      "title": "AI agent suspected in James Cook University Singapore student data breach",
+      "summary": "James Cook University says an intruder accessed current and former students' personal data at its Singapore campus in November. Reports say the automated queries were consistent with an AI agent; that, and the number affected, are unconfirmed.",
+      "system": "Unidentified intruder; AI agent suspected (none named)",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "ibisik",
+      "source_url": "https://www.ibisik.com/james-cook-university-data-breach/",
+      "logged": "2026-12-25"
     },
     {
       "id": "2026-11-23-ai-assisted-intrusion-at-canada-s-interac",
