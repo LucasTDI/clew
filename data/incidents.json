@@ -1,8 +1,22 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-25T16:35:00-05:00",
+  "updated": "2026-12-25T19:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
+    {
+      "id": "2026-12-24-papercut-warns-of-targeted-ai-built-attacks-on-its-print-man",
+      "start_date": "2026-12-24",
+      "date_label": "Reported Dec 24, 2026",
+      "title": "PaperCut warns of targeted AI-built attacks on its print-management servers",
+      "summary": "PaperCut says unpatched flaws in internet-facing NG/MF servers are being exploited in targeted attacks it was told are AI-generated and multi-step. No victims, counts, attackers or evidence for the AI claim have been published yet.",
+      "system": "Unidentified attackers (no tool or model named)",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+      "logged": "2026-12-25"
+    },
     {
       "id": "2026-12-23-72-exposed-servers-run-ai-attack-frameworks-aimed-at-southea",
       "start_date": "2026-12-23",
@@ -71,6 +85,20 @@
       "category": "acting_on_its_own",
       "source_name": "METR (LessWrong summary)",
       "source_url": "https://www.lesswrong.com/posts/N3LHaPaHHyny4oGNd/independent-assessment-of-anthropic-s-agent-control-and",
+      "logged": "2026-12-25"
+    },
+    {
+      "id": "2026-12-22-wordpress-attack-run-from-a-hijacked-university-firewall-sho",
+      "start_date": "2026-12-22",
+      "date_label": "From Dec 22, 2026",
+      "title": "WordPress attack run from a hijacked university firewall shows signs of AI help",
+      "summary": "Censys says an operator used a university's firewall to host tools that scanned 351,000+ WordPress sites and planted web shells on six. Some tools point to an AI coding agent, but AI use is not confirmed and the operator is unknown.",
+      "system": "Unidentified operator; tooling linked to the OpenCode coding agent",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
       "logged": "2026-12-25"
     },
     {
@@ -3194,6 +3222,20 @@
       "source_name": "Tech Times",
       "source_url": "https://www.techtimes.com/articles/321549/20260725/claude-opus-5-hacked-enterprise-networks-8-10-government-tests-safety-card-shows.htm",
       "logged": "2026-12-20"
+    },
+    {
+      "id": "2026-07-22-china-aligned-operator-points-ai-attack-agents-at-us-policy-",
+      "start_date": "2026-07-22",
+      "date_label": "Jul 22 – Oct 26, 2026",
+      "title": "China-aligned operator points AI attack agents at US policy organizations",
+      "summary": "Acronis found an exposed server where an operator ran AI attack agents on DeepSeek against 160+ domains, mainly US policy and defense-research bodies. The agents reported some access at a few targets, but no compromise is confirmed.",
+      "system": "Operator using CyberStrike AI and Xalgorix with DeepSeek v4-flash",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Acronis TRU",
+      "source_url": "https://www.acronis.com/en/tru/posts/cinnabar-starling-an-ai-augmented-intrusion-campaign-targeting-us-policy-organizations/",
+      "logged": "2026-12-25"
     },
     {
       "id": "2026-07-20-claude-breaches-three-real-organizations-during-cyber-tests",
