@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-25T19:35:00-05:00",
+  "updated": "2026-12-25T22:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -128,6 +128,20 @@
       "source_name": "FrenchBreaches",
       "source_url": "https://frenchbreaches.com/en/blog/cyberattacks-artificial-intelligence-alert-anssi-dgse-dgsi-france",
       "logged": "2026-12-22"
+    },
+    {
+      "id": "2026-12-21-hellofresh-says-hackers-used-ai-to-reach-customer-data-acros",
+      "start_date": "2026-12-21",
+      "date_label": "Found Dec 21, 2026 (announced Dec 24)",
+      "title": "HelloFresh says hackers used AI to reach customer data across its brands",
+      "summary": "HelloFresh Group told customers that attackers used AI to access names, addresses, emails, phone numbers and order details; it says payment details and passwords were safe. How many customers, which brands and how AI was used are not yet known.",
+      "system": "Unidentified attackers (no tool or model named)",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "The Canadian Press (Lethbridge Herald)",
+      "source_url": "https://lethbridgeherald.com/news/national-news/2026/12/25/hellofresh-says-hackers-used-ai-to-access-customer-data-across-its-brands/",
+      "logged": "2026-12-25"
     },
     {
       "id": "2026-12-20-ai-hacking-agent-swaps-downloads-on-five-game-and-software-s",
@@ -4342,6 +4356,20 @@
       "source_name": "Techlicious",
       "source_url": "https://www.techlicious.com/blog/fake-dating-apps-used-claude-to-scam-25000-people-anthropic-says/",
       "logged": "2026-12-23"
+    },
+    {
+      "id": "2026-04-01-rathat-android-banking-malware-uses-google-s-gemini-to-sort",
+      "start_date": "2026-04-01",
+      "date_label": "Apr–Sep 2026 (reported Sep 2026)",
+      "title": "RatHat Android banking malware uses Google's Gemini to sort victims",
+      "summary": "Researchers say a malware kit aimed at Indian phone users used Gemini to estimate victims' bank balances from stolen texts and to keep working on unfamiliar phones, with nearly 100 operator consoles since April 2026. Victim numbers are not reported.",
+      "system": "China-based operators using Google Gemini",
+      "severity": 2,
+      "raw_data_public": "partial",
+      "category": "used_in_attack",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/09/rathat-android-malware-console-uses.html",
+      "logged": "2026-12-25"
     },
     {
       "id": "2026-03-27-openai-model-gets-past-tool-limits-to-reach-an-internal-chip",
