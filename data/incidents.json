@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-26T01:35:00-05:00",
+  "updated": "2026-12-26T04:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -16,6 +16,20 @@
       "source_name": "The Hacker News",
       "source_url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
       "logged": "2026-12-25"
+    },
+    {
+      "id": "2026-12-24-hijacked-adalflow-ai-app-framework-releases-on-pypi-ship-a-c",
+      "start_date": "2026-12-24",
+      "date_label": "Dec 24, 2026",
+      "title": "Hijacked AdalFlow AI-app framework releases on PyPI ship a credential stealer",
+      "summary": "An attacker uploaded nine malicious versions of the AdalFlow LLM framework to PyPI carrying a credential stealer; PyPI removed them within hours. How the attacker got access and how many installs were affected are not yet known.",
+      "system": "Unknown attacker; AdalFlow LLM application framework",
+      "severity": 2,
+      "raw_data_public": "partial",
+      "category": "used_in_attack",
+      "source_name": "StepSecurity",
+      "source_url": "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
+      "logged": "2026-12-26"
     },
     {
       "id": "2026-12-23-72-exposed-servers-run-ai-attack-frameworks-aimed-at-southea",
@@ -100,6 +114,20 @@
       "source_name": "The Hacker News",
       "source_url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
       "logged": "2026-12-25"
+    },
+    {
+      "id": "2026-12-22-finnish-lab-firm-fimlab-says-an-ai-assisted-break-in-took-ab",
+      "start_date": "2026-12-22",
+      "date_label": "Reported Dec 22, 2026",
+      "title": "Finnish lab firm Fimlab says an AI-assisted break-in took about 500 order forms",
+      "summary": "Fimlab, Finland's largest healthcare lab company, says an attacker it calls AI-assisted downloaded about 500 online sample-order forms with identity and contact details, but no lab results. How AI was used has not been described.",
+      "system": "Unidentified attacker; Fimlab says AI-assisted (no tool or model named)",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Yle",
+      "source_url": "https://yle.fi/a/74-20263660",
+      "logged": "2026-12-26"
     },
     {
       "id": "2026-12-21-thousands-of-booby-trapped-ai-agent-skills-pushed-to-top-of",
@@ -590,6 +618,20 @@
       "source_name": "StepSecurity",
       "source_url": "https://www.stepsecurity.io/blog/zotero-mcp-server-pypi-compromised",
       "logged": "2026-12-19"
+    },
+    {
+      "id": "2026-12-10-swiss-insurer-vaudoise-loses-customer-contact-data-in-report",
+      "start_date": "2026-12-10",
+      "date_label": "Found Dec 10, 2026 (reported Dec 22)",
+      "title": "Swiss insurer Vaudoise loses customer contact data in reported AI-agent attack",
+      "summary": "Vaudoise says criminals took mostly customer and claimant contact details plus some claims data, not passwords. A Swiss wire report says AI agents were used via a connected app; Vaudoise has not described this and the number affected is unknown.",
+      "system": "Unidentified criminals; AI agents per wire report (no tool or model named)",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "blue News (Keystone-SDA)",
+      "source_url": "https://www.bluewin.ch/en/news/cyberattack-on-vaudoise-insurer-warns-of-identity-theft-li.3725510",
+      "logged": "2026-12-26"
     },
     {
       "id": "2026-12-09-retirement-insurer-athene-breached",
@@ -4300,6 +4342,20 @@
       "source_name": "The Hacker News",
       "source_url": "https://thehackernews.com/2026/08/aurora-ransomware-operators-use-cursor.html",
       "logged": "2026-12-16"
+    },
+    {
+      "id": "2026-04-07-attackers-start-exploiting-a-top-severity-flaw-in-the-flowis",
+      "start_date": "2026-04-07",
+      "date_label": "Apr 7, 2026",
+      "title": "Attackers start exploiting a top-severity flaw in the Flowise AI agent builder",
+      "summary": "VulnCheck saw in-the-wild attempts to exploit a critical, already-patched flaw in Flowise, an open-source AI agent builder with 12,000+ instances exposed online. No victims or successful break-ins have been named.",
+      "system": "Unidentified attacker; Flowise AI agent builder",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/04/flowise-ai-agent-builder-under-active.html?m=1",
+      "logged": "2026-12-26"
     },
     {
       "id": "2026-04-06-coding-agent-deletes-three-live-website-projects-despite-a-s",
