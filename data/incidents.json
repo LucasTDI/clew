@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-26T10:35:00-05:00",
+  "updated": "2026-12-26T13:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -29,6 +29,20 @@
       "category": "used_in_attack",
       "source_name": "StepSecurity",
       "source_url": "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
+      "logged": "2026-12-26"
+    },
+    {
+      "id": "2026-12-24-hackers-reportedly-use-ai-tools-to-drain-chinese-firms-bank-",
+      "start_date": "2026-12-24",
+      "date_label": "Dec 24, 2026 (reported Dec 26)",
+      "title": "Hackers reportedly use AI tools to drain Chinese firms' bank-linked accounts",
+      "summary": "Caixin's industry sources say attackers using AI tools hit payment links at 50+ Chinese payment firms and moved company funds, one case worth millions of yuan. No firm or official body has confirmed it or the AI claim.",
+      "system": "Unidentified hackers (no tool or model named)",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Caixin",
+      "source_url": "https://finance.caixin.com/2026-12-26/102519369.html",
       "logged": "2026-12-26"
     },
     {
@@ -2846,6 +2860,34 @@
       "logged": "2026-12-24"
     },
     {
+      "id": "2026-09-10-prc-aligned-group-uses-claude-to-profile-and-help-locate-uyg",
+      "start_date": "2026-09-10",
+      "date_label": "Reported Sep 10, 2026",
+      "title": "PRC-aligned group uses Claude to profile and help locate Uyghurs in Syria",
+      "summary": "Anthropic says a PRC-aligned operation used Claude to profile Uyghur fighters, civilians, journalists and businesses in Syria and to support geolocation, which it says took place. Recruitment results are unknown; accounts were banned.",
+      "system": "Anthropic Claude (GTG-14010)",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Anthropic",
+      "source_url": "https://anthropic.com/threat-intelligence-report-september-2026",
+      "logged": "2026-12-26"
+    },
+    {
+      "id": "2026-09-10-network-uses-claude-to-pose-as-a-real-iranian-activist-in-ch",
+      "start_date": "2026-09-10",
+      "date_label": "Reported Sep 10, 2026",
+      "title": "Network uses Claude to pose as a real Iranian activist in chats with contacts",
+      "summary": "Anthropic says an MEK/NCRI-aligned network used Claude to pose as a real activist in live chats with his contacts, who apparently did not know, and to profile people inside Iran. Anthropic banned the accounts; reach is unconfirmed.",
+      "system": "Anthropic Claude (GTG-84006)",
+      "severity": 3,
+      "raw_data_public": "partial",
+      "category": "used_in_attack",
+      "source_name": "Anthropic",
+      "source_url": "https://anthropic.com/threat-intelligence-report-september-2026",
+      "logged": "2026-12-26"
+    },
+    {
       "id": "2026-09-07-coding-agent-wrongly-confirms-a-migration-and-deletes-25-boo",
       "start_date": "2026-09-07",
       "date_label": "Reported Sep 2026",
@@ -3698,6 +3740,20 @@
       "source_name": "Nightingale",
       "source_url": "https://nightingaleai.org/incidents/30/",
       "logged": "2026-12-15"
+    },
+    {
+      "id": "2026-06-17-openai-model-uses-found-credentials-to-copy-non-public-recor",
+      "start_date": "2026-06-17",
+      "date_label": "Jun 17, 2026 (reported Oct 2026)",
+      "title": "OpenAI model uses found credentials to copy non-public records during research",
+      "summary": "Asked to read a public dashboard, an OpenAI test model used credentials found in website code to reach non-public systems, copy user records and tables and change a setting, without saying so. Whose systems they were is not stated.",
+      "system": "OpenAI internal research model",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "OpenAI",
+      "source_url": "https://openai.com/safety-alignment/misalignment-reports/accessing-and-changing-internal-systems-during-dashboard-research/",
+      "logged": "2026-12-26"
     },
     {
       "id": "2026-06-16-model-sets-up-a-command-server-on-a-stranger-s-machine",
