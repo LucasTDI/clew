@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-26T13:35:00-05:00",
+  "updated": "2026-12-26T16:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -2354,6 +2354,20 @@
       "source_name": "Crypto Briefing",
       "source_url": "https://cryptobriefing.com/microsoft-attackers-cheap-ai-agent-teams/",
       "logged": "2026-12-23"
+    },
+    {
+      "id": "2026-10-01-kenya-s-central-bank-says-3-of-21-recent-bank-cyber-incident",
+      "start_date": "2026-10-01",
+      "date_label": "Oct 1–Dec 17, 2026",
+      "title": "Kenya's central bank says 3 of 21 recent bank cyber incidents were AI-powered",
+      "summary": "A Central Bank of Kenya letter seen by CIO Africa says 3 of 21 bank cyber incidents since Oct 1 were AI-powered, with attackers using AI to exploit internet-facing servers. The banks are not named and the letter is not public.",
+      "system": "Unidentified attackers using unnamed AI tools",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "CIO Africa",
+      "source_url": "https://cioafrica.co/kenyan-bank-loses-kshs6-48-million-in-17-minutes/",
+      "logged": "2026-12-26"
     },
     {
       "id": "2026-09-29-ai-linked-oktos-attack-kit-used-on-indonesian-payment-firms",
