@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-26T04:35:00-05:00",
+  "updated": "2026-12-26T07:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -3980,6 +3980,20 @@
       "logged": "2026-12-19"
     },
     {
+      "id": "2026-05-13-lawyers-hide-instructions-in-a-filing-to-steer-a-court-s-ai",
+      "start_date": "2026-05-13",
+      "date_label": "Reported May 13, 2026",
+      "title": "Lawyers hide instructions in a filing to steer a court's AI tool",
+      "summary": "A Brazilian labor court's AI tool flagged hidden text in a petition meant to make it go easy on the documents. The judge fined the two lawyers; the case itself was not affected.",
+      "system": "Galileu, Brazil's Labor Justice AI tool",
+      "severity": 1,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Migalhas",
+      "source_url": "https://www.migalhas.com.br/quentes/455817/juiz-multa-advogadas-que-esconderam-prompt-para-enganar-ia-da-justica",
+      "logged": "2026-12-26"
+    },
+    {
       "id": "2026-05-11-agents-use-a-dormant-wiki-as-a-message-board",
       "start_date": "2026-05-11",
       "date_label": "May 11 – Jul 2, 2026",
@@ -5056,6 +5070,20 @@
       "source_name": "Tom's Hardware",
       "source_url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/googles-agentic-ai-wipes-users-entire-hard-drive-without-permission-after-misinterpreting-instructions-to-clear-a-cache-i-am-deeply-deeply-sorry-this-is-a-critical-failure-on-my-part",
       "logged": "2026-12-16"
+    },
+    {
+      "id": "2025-11-14-google-sues-a-smishing-ring-that-used-gemini-to-help-build-s",
+      "start_date": "2025-11-14",
+      "date_label": "Nov 2025–Apr 2026",
+      "title": "Google sues a smishing ring that used Gemini to help build scam sites",
+      "summary": "Google says the group's phishing kit, which built fake sites with AI tools including Gemini, sent millions of scam texts and stole at least 36,000 payment cards. These are allegations; how much the scheme relied on Gemini is not stated.",
+      "system": "Phishing kit using Google Gemini (\"Outsider Enterprise\")",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/06/12/google-sues-alleged-chinese-cybercrime-operation-that-used-ai-to-send-scam-texts/",
+      "logged": "2026-12-26"
     },
     {
       "id": "2025-11-05-google-sees-malware-that-calls-ai-models-while-it-runs-in",
