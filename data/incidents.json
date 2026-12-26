@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-26T07:35:00-05:00",
+  "updated": "2026-12-26T10:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -1584,6 +1584,20 @@
       "source_name": "The Hacker News",
       "source_url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
       "logged": "2026-12-20"
+    },
+    {
+      "id": "2026-11-12-north-korea-s-facestealer-crypto-theft-ring-used-gemini-chat",
+      "start_date": "2026-11-12",
+      "date_label": "Reported Nov 12, 2026",
+      "title": "North Korea's FaceStealer crypto-theft ring used Gemini, ChatGPT, Claude, Grok",
+      "summary": "The FBI says North Korean hackers stole over $400M in crypto, partly with AI deepfakes. A WSJ review of their server says they also used four US chatbots; this is not independently verified, and Anthropic and OpenAI say they closed linked accounts.",
+      "system": "North Korean state hackers; Gemini, ChatGPT, Claude and Grok (per WSJ)",
+      "severity": 4,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "FBI IC3",
+      "source_url": "https://www.ic3.gov/CSA/2026/261112.pdf",
+      "logged": "2026-12-26"
     },
     {
       "id": "2026-11-11-suspected-ai-assisted-attack-wave-across-australia",
