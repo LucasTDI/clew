@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-26T22:35:00-05:00",
+  "updated": "2026-12-27T01:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -2741,7 +2741,7 @@
       "summary": "8,257 AI messages, 46 custom encryptors and 62 named targets were found on attacker servers. A human approved each step.",
       "system": "Affiliate using Claude Opus 4.6 and Kimi K3",
       "severity": 3,
-      "raw_data_public": "no",
+      "raw_data_public": "partial",
       "category": "used_in_attack",
       "source_name": "Hackread",
       "source_url": "https://hackread.com/inc-the-gentlemen-ransomware-affiliates-ai-messages/",
@@ -4414,6 +4414,20 @@
       "logged": "2026-12-16"
     },
     {
+      "id": "2026-04-22-hijacked-releases-of-the-xinference-ai-model-server-on-pypi-",
+      "start_date": "2026-04-22",
+      "date_label": "Apr 22, 2026",
+      "title": "Hijacked releases of the Xinference AI-model server on PyPI steal credentials",
+      "summary": "Three releases of the Xinference AI-model serving package carried code that collected SSH keys, cloud credentials and other secrets; all were pulled. Who did it, how, and how many installs were hit are unknown.",
+      "system": "Xinference (Xorbits Inference) LLM serving framework",
+      "severity": 3,
+      "raw_data_public": "partial",
+      "category": "used_in_attack",
+      "source_name": "JFrog Security Research",
+      "source_url": "https://research.jfrog.com/post/xinference-compromise/",
+      "logged": "2026-12-27"
+    },
+    {
       "id": "2026-04-19-vercel-breached-via-a-stolen-token-from-context-ai-s-ai-offi",
       "start_date": "2026-04-19",
       "date_label": "Disclosed Apr 19, 2026",
@@ -5436,6 +5450,20 @@
       "logged": "2026-12-17"
     },
     {
+      "id": "2025-06-12-botnet-hijacks-exposed-servers-of-the-langflow-ai-agent-buil",
+      "start_date": "2025-06-12",
+      "date_label": "Reported Jun 17, 2025",
+      "title": "Botnet hijacks exposed servers of the Langflow AI agent builder",
+      "summary": "Attackers used a known Langflow flaw to get into internet-facing servers and install Flodrix, malware mainly used for denial-of-service attacks. How many servers were taken over is not known.",
+      "system": "Langflow AI agent builder; unidentified attacker",
+      "severity": 2,
+      "raw_data_public": "unknown",
+      "category": "used_in_attack",
+      "source_name": "SecurityWeek",
+      "source_url": "https://www.securityweek.com/recent-langflow-vulnerability-exploited-by-flodrix-botnet/amp/",
+      "logged": "2026-12-27"
+    },
+    {
       "id": "2025-04-23-claude-used-for-security-camera-credential-tools-and-a-bot",
       "start_date": "2025-04-23",
       "date_label": "Reported Apr 23, 2025",
@@ -5504,6 +5532,48 @@
       "source_name": "Anthropic",
       "source_url": "https://www.anthropic.com/news/detecting-countering-misuse-aug-2025",
       "logged": "2026-12-22"
+    },
+    {
+      "id": "2024-12-01-microsoft-a-network-broke-into-azure-openai-with-stolen-keys",
+      "start_date": "2024-12-01",
+      "date_label": "Sued Dec 2024; named Feb 27, 2025",
+      "title": "Microsoft: a network broke into Azure OpenAI with stolen keys and sold access",
+      "summary": "Microsoft says the Storm-2139 network took exposed customer keys, got into its AI services, changed their safeguards and sold access to others who made harmful content. These are allegations in a civil lawsuit.",
+      "system": "Microsoft Azure OpenAI Service; Storm-2139 network",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Microsoft",
+      "source_url": "https://blogs.microsoft.com/on-the-issues/2025/02/27/disrupting-cybercrime-abusing-gen-ai/",
+      "logged": "2026-12-27"
+    },
+    {
+      "id": "2024-05-06-attackers-use-stolen-cloud-keys-to-tap-hosted-ai-models-such",
+      "start_date": "2024-05-06",
+      "date_label": "Reported May 6, 2024",
+      "title": "Attackers use stolen cloud keys to tap hosted AI models such as Claude",
+      "summary": "After breaking into a web server, attackers took its cloud credentials and checked which hosted AI models they could use, apparently to resell access. The resale motive is inferred, not confirmed.",
+      "system": "Anthropic Claude on AWS Bedrock; unidentified attackers",
+      "severity": 2,
+      "raw_data_public": "partial",
+      "category": "used_in_attack",
+      "source_name": "Sysdig",
+      "source_url": "https://sysdig.com/blog/llmjacking-stolen-cloud-credentials-used-in-new-ai-attack/?web_view=true",
+      "logged": "2026-12-27"
+    },
+    {
+      "id": "2023-09-05-attackers-take-over-hundreds-of-exposed-ray-ai-computing-clu",
+      "start_date": "2023-09-05",
+      "date_label": "Sep 2023 to Mar 2024",
+      "title": "Attackers take over hundreds of exposed Ray AI computing clusters for months",
+      "summary": "For about seven months attackers abused exposed clusters of the Ray AI framework, installing crypto-miners and stealing cloud and AI-service credentials. The number of victims is not independently confirmed.",
+      "system": "Anyscale Ray AI framework; unidentified attackers",
+      "severity": 3,
+      "raw_data_public": "partial",
+      "category": "used_in_attack",
+      "source_name": "Oligo Security",
+      "source_url": "https://www.oligo.security/blog/shadowray-attack-ai-workloads-actively-exploited-in-the-wild",
+      "logged": "2026-12-27"
     }
   ]
 }
