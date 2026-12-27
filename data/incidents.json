@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-26T19:35:00-05:00",
+  "updated": "2026-12-26T22:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -1908,6 +1908,20 @@
       "logged": "2026-12-19"
     },
     {
+      "id": "2026-10-29-tampered-claude-code-extension-in-cursor-s-marketplace-reach",
+      "start_date": "2026-10-29",
+      "date_label": "Oct 29, 2026",
+      "title": "Tampered Claude Code extension in Cursor's marketplace reaches 5,000 developers",
+      "summary": "For about 11 hours a malicious version of the Claude Code extension in Cursor's marketplace tried to plant a backdoor and sent host details out. Cursor says at most 5,000 users got it; how the upload happened is unknown.",
+      "system": "Claude Code extension via Cursor Marketplace (not built by Anthropic)",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Dark Reading",
+      "source_url": "https://darkreading.com/cyberattacks-data-breaches/devs-trojanized-claude-code-extension-cursor",
+      "logged": "2026-12-26"
+    },
+    {
       "id": "2026-10-27-french-bank-credit-mutuel-arkea-loses-about-100m-in-a-cyber",
       "start_date": "2026-10-27",
       "date_label": "Oct 27–Nov 3, 2026",
@@ -2370,6 +2384,20 @@
       "logged": "2026-12-26"
     },
     {
+      "id": "2026-10-01-cyberstrikeai-operator-runs-44-ai-agents-against-19-groups-m",
+      "start_date": "2026-10-01",
+      "date_label": "Oct 2026",
+      "title": "CyberStrikeAI operator runs 44 AI agents against 19+ groups, mostly in Japan",
+      "summary": "TrendAI found an exposed server where the CyberStrikeAI platform split attack work across 44 AI agents, probing at least 19 organizations (16+ in Japan) and writing reports on each. No successful breach has been confirmed.",
+      "system": "CyberStrikeAI platform (unidentified operator; model not named)",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "eSecurity Planet",
+      "source_url": "https://www.esecurityplanet.com/threats/news-cyberstrikeai-44-ai-agents-japan-attacks-apac/",
+      "logged": "2026-12-26"
+    },
+    {
       "id": "2026-09-29-ai-linked-oktos-attack-kit-used-on-indonesian-payment-firms",
       "start_date": "2026-09-29",
       "date_label": "Late Sept to early Dec 2026",
@@ -2738,7 +2766,7 @@
       "start_date": "2026-09-10",
       "date_label": "Found Sep 10, 2026",
       "title": "Agents appear to find an unknown flaw while attacking universities",
-      "summary": "An exposed server showed agents running about 16 hours nonstop against East Asian universities, apparently using a previously unknown vulnerability.",
+      "summary": "An exposed server showed agents running about 16 hours nonstop against East Asian universities and finding a previously unknown flaw in the MONAI Label medical-imaging tool, which CISA later listed as exploited.",
       "system": "Operator using the Cairn agent harness",
       "severity": 3,
       "raw_data_public": "no",
@@ -3054,6 +3082,20 @@
       "source_name": "BleepingComputer",
       "source_url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-exploited-papercut-flaws-to-hack-395-organizations/",
       "logged": "2026-12-15"
+    },
+    {
+      "id": "2026-08-26-attackers-hit-exposed-self-hosted-ai-gateways-to-steal-ai-ke",
+      "start_date": "2026-08-26",
+      "date_label": "Reported Aug 26, 2026",
+      "title": "Attackers hit exposed self-hosted AI gateways to steal AI keys and mine crypto",
+      "summary": "Microsoft says attackers got into internet-exposed LiteLLM, RAGFlow and Kestra AI servers at real customers, took credentials including AI-service keys, reached databases and ran cryptominers. Victim counts and attackers are not named.",
+      "system": "Self-hosted LiteLLM, RAGFlow and Kestra AI workloads",
+      "severity": 3,
+      "raw_data_public": "partial",
+      "category": "used_in_attack",
+      "source_name": "Microsoft Security Blog",
+      "source_url": "https://microsoft.com/en-us/security/blog/2026/08/26/when-ai-infrastructure-becomes-target-securing-gateways-control-points",
+      "logged": "2026-12-26"
     },
     {
       "id": "2026-08-25-cursor-agent-s-test-run-wipes-a-live-database",
@@ -3959,7 +4001,7 @@
       "summary": "Per The Hacker News, 34+ malicious packages on npm, PyPI and Crates.io stole developer secrets and credentials and planted files meant to steer AI coding assistants. No confirmed victims or download counts have been reported.",
       "system": "Developer AI coding assistants and agent projects; attacker unidentified",
       "severity": 2,
-      "raw_data_public": "no",
+      "raw_data_public": "partial",
       "category": "used_in_attack",
       "source_name": "The Hacker News",
       "source_url": "https://thehackernews.com/2026/05/trapdoor-supply-chain-attack-spreads.html",
@@ -5406,6 +5448,20 @@
       "source_name": "Anthropic",
       "source_url": "https://www.anthropic.com/news/detecting-and-countering-malicious-uses-of-claude-march-2025",
       "logged": "2026-12-20"
+    },
+    {
+      "id": "2025-03-18-attacker-drains-about-55-eth-from-the-aixbt-crypto-ai-agent-",
+      "start_date": "2025-03-18",
+      "date_label": "Mar 18, 2025",
+      "title": "Attacker drains about 55 ETH from the AIXBT crypto AI agent via its dashboard",
+      "summary": "An attacker got into the control dashboard of AIXBT, an autonomous crypto AI agent, and queued prompts that led it to send about 55.5 ETH (about $100K) from its simulation wallet. How the dashboard was reached is not public.",
+      "system": "AIXBT autonomous crypto agent (Virtuals Protocol)",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "The Block",
+      "source_url": "https://www.theblock.co/post/346911/ai-crypto-bot-aixbt-lost-eth-hack-unauthorized-dashboard-access",
+      "logged": "2026-12-26"
     },
     {
       "id": "2025-02-07-openai-s-operator-agent-buys-groceries-without-asking-first",
