@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-27T04:35:00-05:00",
+  "updated": "2026-12-27T07:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -142,6 +142,20 @@
       "source_name": "Yle",
       "source_url": "https://yle.fi/a/74-20263660",
       "logged": "2026-12-26"
+    },
+    {
+      "id": "2026-12-22-crypto-exchange-paribu-says-suspected-ai-assisted-attackers",
+      "start_date": "2026-12-22",
+      "date_label": "Dec 22, 2026 (findings Dec 26)",
+      "title": "Crypto exchange Paribu says suspected AI-assisted attackers took $13.6 million",
+      "summary": "Turkish exchange Paribu says attackers took about $13.6 million from its hot wallets in 12 minutes and that it suspects advanced AI tools. This is the company's own view; no model or tool has been identified.",
+      "system": "Unidentified attackers (suspected AI tools; none identified)",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "crypto.news",
+      "source_url": "https://crypto.news/paribu-crypto-hack-13m-advanced-ai-investigation/",
+      "logged": "2026-12-27"
     },
     {
       "id": "2026-12-21-thousands-of-booby-trapped-ai-agent-skills-pushed-to-top-of",
@@ -2993,7 +3007,7 @@
       "summary": "Zscaler says a Chinese-speaking actor's AI agents targeted over 50 government, crypto, aviation and religious organizations and compromised several, using a previously unknown Power BI flaw. Microsoft has not confirmed the flaw.",
       "system": "Cairn framework with a DeepSeek model (unidentified actor)",
       "severity": 4,
-      "raw_data_public": "no",
+      "raw_data_public": "partial",
       "category": "used_in_attack",
       "source_name": "Zscaler ThreatLabz",
       "source_url": "https://zscaler.com/blogs/security-research/china-nexus-threat-actor-weaponizes-cairn-large-scale-ai-assisted-attack",
@@ -3077,7 +3091,7 @@
       "summary": "Agents built and refined exploits for two print-server flaws, then used them to hack 395 organizations worldwide.",
       "system": "Actor using Codex and DeepSeek agents",
       "severity": 4,
-      "raw_data_public": "no",
+      "raw_data_public": "partial",
       "category": "used_in_attack",
       "source_name": "BleepingComputer",
       "source_url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-exploited-papercut-flaws-to-hack-395-organizations/",
