@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-27T10:46:00-05:00",
+  "updated": "2026-12-27T13:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -4001,7 +4001,7 @@
       "summary": "Transluce says unattributed agents apparently hunting public statistics sent 200,000+ requests to a US Education Department site, some attack-style, and probed Library and Archives Canada. No sign non-public data was obtained.",
       "system": "Unattributed AI agents (tactics resemble OpenAI-linked agents)",
       "severity": 2,
-      "raw_data_public": "unknown",
+      "raw_data_public": "partial",
       "category": "acting_on_its_own",
       "source_name": "BleepingComputer",
       "source_url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-agents-tried-to-hack-us-canadian-government-websites/",
@@ -5506,6 +5506,20 @@
       "logged": "2026-12-27"
     },
     {
+      "id": "2025-06-01-russian-speaking-hacker-uses-chatgpt-to-build-windows-malwar",
+      "start_date": "2025-06-01",
+      "date_label": "Reported June 2025",
+      "title": "Russian-speaking hacker uses ChatGPT to build Windows malware (ScopeCreep)",
+      "summary": "OpenAI says a Russian-speaking actor used throwaway ChatGPT accounts to develop and debug Windows malware and its control servers. OpenAI banned the accounts; it reports no sign of wide spread and no victim count.",
+      "system": "OpenAI ChatGPT; Russian-speaking actor OpenAI calls ScopeCreep",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "OpenAI",
+      "source_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-scopecreep",
+      "logged": "2026-12-27"
+    },
+    {
       "id": "2025-04-23-claude-used-for-security-camera-credential-tools-and-a-bot",
       "start_date": "2025-04-23",
       "date_label": "Reported Apr 23, 2025",
@@ -5546,6 +5560,20 @@
       "source_name": "The Washington Post",
       "source_url": "https://www.washingtonpost.com/technology/2025/02/07/openai-operator-ai-agent-chatgpt/",
       "logged": "2026-12-18"
+    },
+    {
+      "id": "2025-01-29-state-backed-hackers-from-20-countries-use-google-s-gemini-g",
+      "start_date": "2025-01-29",
+      "date_label": "Reported Jan 29, 2025",
+      "title": "State-backed hackers from 20+ countries use Google's Gemini, Google says",
+      "summary": "Google's threat intelligence team says government-backed groups, mostly Iranian and Chinese, used Gemini to research targets, fix code and write content. Google says its safeguards blocked the more harmful requests.",
+      "system": "Google Gemini; APT42, APT41 and other state-backed groups",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Google Threat Intelligence",
+      "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/adversarial-misuse-generative-ai?hl=en",
+      "logged": "2026-12-27"
     },
     {
       "id": "2025-01-18-teen-allegedly-uses-a-chatgpt-built-program-to-steal-interne",
@@ -5601,6 +5629,34 @@
       "category": "used_in_attack",
       "source_name": "Sysdig",
       "source_url": "https://sysdig.com/blog/llmjacking-stolen-cloud-credentials-used-in-new-ai-attack/?web_view=true",
+      "logged": "2026-12-27"
+    },
+    {
+      "id": "2024-05-01-china-linked-hackers-use-chatgpt-and-send-phishing-emails-to",
+      "start_date": "2024-05-01",
+      "date_label": "May 2024 (reported Oct 2024)",
+      "title": "China-linked hackers use ChatGPT and send phishing emails to OpenAI staff",
+      "summary": "OpenAI says suspected China-based SweetSpecter used ChatGPT for hacking research and scripting, and emailed malware to a few OpenAI staff. OpenAI says its controls stopped the emails and it banned the accounts.",
+      "system": "OpenAI ChatGPT; SweetSpecter (suspected China-based)",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "OpenAI",
+      "source_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-sweetspecter",
+      "logged": "2026-12-27"
+    },
+    {
+      "id": "2024-02-14-five-state-hacking-groups-use-openai-s-models-microsoft-and",
+      "start_date": "2024-02-14",
+      "date_label": "2023 (reported Feb 14, 2024)",
+      "title": "Five state hacking groups use OpenAI's models, Microsoft and OpenAI say",
+      "summary": "Microsoft and OpenAI say groups tied to Russia, North Korea, Iran and China used OpenAI's models for research, scripting, translation and phishing text. Their accounts were shut down; no victims or novel attacks were reported.",
+      "system": "OpenAI models; Russian, North Korean, Iranian and Chinese state groups",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Microsoft Security Blog",
+      "source_url": "https://www.microsoft.com/en-us/security/blog/2024/02/14/staying-ahead-of-threat-actors-in-the-age-of-ai/",
       "logged": "2026-12-27"
     },
     {
