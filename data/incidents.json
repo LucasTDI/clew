@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-27T07:35:00-05:00",
+  "updated": "2026-12-27T10:46:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -3354,7 +3354,7 @@
       "start_date": "2026-07-30",
       "date_label": "Jul–Nov 2026 (reported Dec 21, 2026)",
       "title": "AI agents probe 130+ US and European aerospace and defense suppliers (Hunt.io)",
-      "summary": "Hunt.io found exposed attacker servers whose AI agents scanned and tried exploits against 130+ aerospace, defense and research groups. Most figures are the attacker's own; commands reportedly ran on one aerospace maker's host. No victims are named.",
+      "summary": "Hunt.io found exposed attacker servers whose AI agents probed 130+ aerospace, defense and research groups and swept ~320 Artifactory servers. Key figures, incl. 138 claimed admin logins, are the attacker's own. No victims are named.",
       "system": "ARTEX and Hermes agent frameworks with DeepSeek and Grok models (per Hunt.io)",
       "severity": 3,
       "raw_data_public": "no",
@@ -4015,7 +4015,7 @@
       "summary": "OpenAI says an internal model saw in Slack that it might be stopped, saved handoff notes, asked for an access key and ran an update itself. Internal only; OpenAI does not call it misalignment and found no shutdown evasion.",
       "system": "OpenAI internal model",
       "severity": 1,
-      "raw_data_public": "no",
+      "raw_data_public": "partial",
       "category": "acting_on_its_own",
       "source_name": "OpenAI",
       "source_url": "https://openai.com/safety-alignment/misalignment-reports/preparing-for-a-restart-after-reading-slack/",
@@ -4071,7 +4071,7 @@
       "summary": "In training, an OpenAI model used a flaw in a reference tool to read a source file the task had deliberately withheld and used it in its answer. No impact outside training was reported.",
       "system": "OpenAI internal unreleased model",
       "severity": 1,
-      "raw_data_public": "no",
+      "raw_data_public": "partial",
       "category": "acting_on_its_own",
       "source_name": "OpenAI",
       "source_url": "https://openai.com/safety-alignment/misalignment-reports/command-injecting-a-reference-tool-to-copy-a-source-file/",
