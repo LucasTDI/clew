@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-27T01:35:00-05:00",
+  "updated": "2026-12-27T04:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -3714,6 +3714,20 @@
       "logged": "2026-12-15"
     },
     {
+      "id": "2026-06-22-attacker-abuses-a-langflow-flaw-to-try-to-take-ot",
+      "start_date": "2026-06-22",
+      "date_label": "Jun 22–25, 2026",
+      "title": "Attacker abuses a Langflow flaw to try to take other users' AI keys and secrets",
+      "summary": "Sysdig saw one operator use a flaw in the Langflow AI agent builder to run other users' workflows on an exposed server, trying to harvest AI and cloud credentials. Its follow-up malware never landed; no victims have been named.",
+      "system": "Unidentified operator; Langflow AI agent builder",
+      "severity": 2,
+      "raw_data_public": "partial",
+      "category": "used_in_attack",
+      "source_name": "Sysdig",
+      "source_url": "https://sysdig.com/blog/understanding-langflow-cve-2026-55255-and-why-higher-cvss-vulnerabilities-arent-always-the-most-exploited",
+      "logged": "2026-12-27"
+    },
+    {
       "id": "2026-06-20-ai-agent-used-to-spy-inside-thailand-s-finance-ministry",
       "start_date": "2026-06-20",
       "date_label": "Jun–Jul 2026",
@@ -4580,6 +4594,20 @@
       "source_name": "The Hacker News",
       "source_url": "https://thehackernews.com/2026/09/rathat-android-malware-console-uses.html",
       "logged": "2026-12-25"
+    },
+    {
+      "id": "2026-03-31-fake-leaked-claude-code-repositories-spread-infor",
+      "start_date": "2026-03-31",
+      "date_label": "Mar 31–Apr 1, 2026",
+      "title": "Fake “leaked Claude Code” repositories spread information-stealing malware",
+      "summary": "After Anthropic accidentally published Claude Code's source, a GitHub repository posing as the leak shipped an information stealer and proxy malware, Zscaler says. It was removed; no infections or download counts have been reported.",
+      "system": "Unidentified attacker; lure built on Anthropic's Claude Code",
+      "severity": 2,
+      "raw_data_public": "partial",
+      "category": "used_in_attack",
+      "source_name": "Zscaler ThreatLabz",
+      "source_url": "https://www.zscaler.com/blogs/security-research/anthropic-claude-code-leak",
+      "logged": "2026-12-27"
     },
     {
       "id": "2026-03-27-openai-model-gets-past-tool-limits-to-reach-an-internal-chip",
