@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-27T19:35:00-05:00",
+  "updated": "2026-12-27T22:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -64,7 +64,7 @@
       "start_date": "2026-12-24",
       "date_label": "Dec 24, 2026 (reported Dec 26)",
       "title": "Hackers reportedly use AI tools to drain Chinese firms' bank-linked accounts",
-      "summary": "Caixin's industry sources say attackers using AI tools hit payment links at 50+ Chinese payment firms via business software and moved company funds. Software maker Kingdee reportedly told customers to pause direct payments; the AI claim is unconfirmed.",
+      "summary": "Caixin's industry sources say attackers using AI tools hit payment links at 50+ Chinese payment firms via business software and moved company funds. Several payment firms confirmed attacks; the AI claim is still unconfirmed.",
       "system": "Unidentified hackers (no tool or model named)",
       "severity": 3,
       "raw_data_public": "no",
@@ -1593,7 +1593,7 @@
       "summary": "Huntress ties at least four intrusions at unnamed organizations to ARTEX; in one, a card-skimming script was added to checkout pages. The link to ARTEX rests on behavior and is not firm.",
       "system": "ARTEX (suspected; operators unknown)",
       "severity": 3,
-      "raw_data_public": "no",
+      "raw_data_public": "partial",
       "category": "used_in_attack",
       "source_name": "Huntress",
       "source_url": "https://www.huntress.com/blog/detecting-artex-intrusions",
