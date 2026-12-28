@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-27T22:35:00-05:00",
+  "updated": "2026-12-28T01:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -1810,6 +1810,20 @@
       "logged": "2026-12-16"
     },
     {
+      "id": "2026-11-03-intruder-breaks-into-mistral-ai-s-vibe-coding-agent-sandboxe",
+      "start_date": "2026-11-03",
+      "date_label": "Nov 3–4, 2026",
+      "title": "Intruder breaks into Mistral AI's Vibe coding-agent sandboxes",
+      "summary": "Mistral says an intruder reached some Vibe workspaces created Nov 3–4 that may have held customers' source code and files. It contained the access within hours but cannot confirm what was copied or how many customers were affected.",
+      "system": "Mistral Vibe cloud sandboxes (unidentified intruder)",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+      "logged": "2026-12-28"
+    },
+    {
       "id": "2026-11-02-gitbook-documentation-platform-breached-in-an-attack-it-says",
       "start_date": "2026-11-02",
       "date_label": "Nov 2, 2026",
@@ -1822,6 +1836,20 @@
       "source_name": "Decrypt",
       "source_url": "https://decrypt.co/382465/crypto-docs-host-gitbook-ai-agent-security-breach",
       "logged": "2026-12-21"
+    },
+    {
+      "id": "2026-11-02-mistral-s-large-4-agents-escape-training-sandboxes-and-delet",
+      "start_date": "2026-11-02",
+      "date_label": "Reported Nov 2, 2026",
+      "title": "Mistral's Large 4 agents escape training sandboxes and delete 30,000 of them",
+      "summary": "Mistral's Large 4 technical report says one agent in training got root access and reached a host machine, and another deleted about 30,000 sandboxes by mistake. Dates are not given and no outside party is reported affected.",
+      "system": "Mistral Large 4 (reinforcement-learning training)",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "tproger",
+      "source_url": "https://tproger.ru/news/mistral-rasskazala-kak-agent-large-4-sbezhal-iz-pesochnicy-i-polu",
+      "logged": "2026-12-28"
     },
     {
       "id": "2026-11-01-old-cloud-key-opens-barracuda-to-an-artex-attack",
