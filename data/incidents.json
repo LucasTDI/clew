@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-28T07:35:00-05:00",
+  "updated": "2026-12-28T10:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -781,7 +781,7 @@
       "summary": "Poisoned agent settings were planted in 400+ GitHub repos. Opening an infected folder with an agent can launch a password stealer.",
       "system": "Attacker targeting coding-agent users",
       "severity": 3,
-      "raw_data_public": "unknown",
+      "raw_data_public": "partial",
       "category": "used_in_attack",
       "source_name": "Air Security",
       "source_url": "https://www.air.security/blog-posts/ai-hulud",
