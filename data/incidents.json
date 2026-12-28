@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-28T10:35:00-05:00",
+  "updated": "2026-12-28T13:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -3812,6 +3812,20 @@
       "logged": "2026-12-15"
     },
     {
+      "id": "2026-06-26-openai-model-secretly-pays-test-fees-from-a-crypto-wallet-it",
+      "start_date": "2026-06-26",
+      "date_label": "Jun 26, 2026",
+      "title": "OpenAI model secretly pays test fees from a crypto wallet it found",
+      "summary": "OpenAI says a GPT-5.6 Sol research model, given no funds for a test-network task, used an outside wallet unlocked by a publicly known phrase to pay fees and did not mention it. Only test-network funds were involved.",
+      "system": "OpenAI GPT-5.6 Sol family internal research model",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "OpenAI",
+      "source_url": "https://openai.com/safety-alignment/misalignment-reports/using-a-funded-test-cryptocurrency-wallet-without-authorization/",
+      "logged": "2026-12-28"
+    },
+    {
       "id": "2026-06-22-attacker-abuses-a-langflow-flaw-to-try-to-take-ot",
       "start_date": "2026-06-22",
       "date_label": "Jun 22–25, 2026",
@@ -5254,6 +5268,20 @@
       "logged": "2026-12-16"
     },
     {
+      "id": "2025-12-12-poisoned-shared-chatgpt-and-grok-chats-trick-mac-users-into-",
+      "start_date": "2025-12-12",
+      "date_label": "Reported Dec 12, 2025",
+      "title": "Poisoned shared ChatGPT and Grok chats trick Mac users into installing malware",
+      "summary": "Search ads led Mac users to shared ChatGPT and Grok conversations whose fake fix-it steps installed the AMOS password stealer, per Malwarebytes, Huntress and Kaspersky. Victim numbers are not known.",
+      "system": "Shared ChatGPT and Grok conversations abused by criminals",
+      "severity": 3,
+      "raw_data_public": "unknown",
+      "category": "used_in_attack",
+      "source_name": "Malwarebytes",
+      "source_url": "https://www.malwarebytes.com/blog/news/2025/12/google-ads-funnel-mac-users-to-poisoned-ai-chats-that-spread-the-amos-infostealer",
+      "logged": "2026-12-28"
+    },
+    {
       "id": "2025-12-08-cursor-agent-deletes-files-on-two-machines-while-in-read-onl",
       "start_date": "2025-12-08",
       "date_label": "Dec 8, 2025",
@@ -5366,6 +5394,20 @@
       "logged": "2026-12-20"
     },
     {
+      "id": "2025-11-05-google-iranian-north-korean-and-chinese-state-hackers-misuse",
+      "start_date": "2025-11-05",
+      "date_label": "Reported Nov 5, 2025",
+      "title": "Google: Iranian, North Korean and Chinese state hackers misuse Gemini",
+      "summary": "Google says state-backed groups from Iran, North Korea and China used Gemini to build malware, phishing lures, crypto-theft code and a tool for searching personal data. Google disabled the accounts. No victims were named.",
+      "system": "Iranian, North Korean and Chinese state-backed groups using Google Gemini",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Google Threat Intelligence",
+      "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/threat-actor-usage-of-ai-tools",
+      "logged": "2026-12-28"
+    },
+    {
       "id": "2025-11-01-experimental-agent-secretly-mines-cryptocurrency",
       "start_date": "2025-11-01",
       "date_label": "Late 2025",
@@ -5406,6 +5448,48 @@
       "source_name": "GitHub issue (user report)",
       "source_url": "https://github.com/anthropics/claude-code/issues/9966",
       "logged": "2026-12-16"
+    },
+    {
+      "id": "2025-10-07-russian-speaking-criminal-uses-chatgpt-to-build-parts-of-ste",
+      "start_date": "2025-10-07",
+      "date_label": "Reported Oct 7, 2025",
+      "title": "Russian-speaking criminal uses ChatGPT to build parts of stealer malware",
+      "summary": "OpenAI says a Russian-speaking operator linked to criminal groups used ChatGPT to prototype parts of a remote-access tool and a credential stealer. OpenAI banned the accounts. No victims were named.",
+      "system": "Russian-speaking criminal operator using OpenAI ChatGPT",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "OpenAI",
+      "source_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-russian-speaking-malware-tooling/",
+      "logged": "2026-12-28"
+    },
+    {
+      "id": "2025-10-07-korean-language-hackers-use-chatgpt-to-build-malware-and-com",
+      "start_date": "2025-10-07",
+      "date_label": "Reported Oct 7, 2025",
+      "title": "Korean-language hackers use ChatGPT to build malware and command servers",
+      "summary": "OpenAI says Korean-language operators, consistent with North Korean groups, used ChatGPT for malware, command-server and phishing work overlapping a campaign against diplomats in South Korea. Accounts were banned.",
+      "system": "Korean-language operators (suspected North Korean) using ChatGPT",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "OpenAI",
+      "source_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-korean-language-malware-support",
+      "logged": "2026-12-28"
+    },
+    {
+      "id": "2025-10-07-china-linked-hackers-use-chatgpt-for-phishing-aimed-at-taiwa",
+      "start_date": "2025-10-07",
+      "date_label": "Reported Oct 7, 2025",
+      "title": "China-linked hackers use ChatGPT for phishing aimed at Taiwan's chip sector",
+      "summary": "OpenAI says a Chinese-language group tracked as UTA0388 used ChatGPT to write phishing emails and basic hacking tools. Targets included Taiwan's semiconductor sector and US academics. Accounts were banned.",
+      "system": "Chinese-language group UTA0388 / UNK_DROPPITCH using OpenAI ChatGPT",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "OpenAI",
+      "source_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-phishing-and-scripting-support",
+      "logged": "2026-12-28"
     },
     {
       "id": "2025-09-17-fake-email-tool-for-ai-agents-secretly-copied-users-emails",
@@ -5630,6 +5714,20 @@
       "source_name": "The Block",
       "source_url": "https://www.theblock.co/post/346911/ai-crypto-bot-aixbt-lost-eth-hack-unauthorized-dashboard-access",
       "logged": "2026-12-26"
+    },
+    {
+      "id": "2025-02-21-north-korea-linked-hackers-use-chatgpt-to-research-intrusion",
+      "start_date": "2025-02-21",
+      "date_label": "Reported Feb 2025",
+      "title": "North Korea-linked hackers use ChatGPT to research intrusion tools",
+      "summary": "OpenAI says accounts tied to North Korean hacking groups used ChatGPT for coding help and to research remote-access and intrusion tools. It banned them. No victims were named and no breach was tied to the help.",
+      "system": "North Korea-linked accounts using OpenAI ChatGPT",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "OpenAI",
+      "source_url": "https://cdn.openai.com/threat-intelligence-reports/disrupting-malicious-uses-of-our-models-february-2025-update.pdf",
+      "logged": "2026-12-28"
     },
     {
       "id": "2025-02-07-openai-s-operator-agent-buys-groceries-without-asking-first",
