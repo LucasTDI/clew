@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-28T04:35:00-05:00",
+  "updated": "2026-12-28T07:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -64,7 +64,7 @@
       "start_date": "2026-12-24",
       "date_label": "Dec 24, 2026 (reported Dec 26)",
       "title": "Hackers reportedly use AI tools to drain Chinese firms' bank-linked accounts",
-      "summary": "Caixin's industry sources say attackers using AI tools hit payment links at 50+ Chinese payment firms via business software and moved company funds. Several payment firms confirmed attacks; the AI claim is still unconfirmed.",
+      "summary": "Caixin's industry sources say attackers using AI tools hit payment links at 50+ Chinese payment firms via business software. Firms confirmed attacks and Urumqi police report losses of tens of millions of yuan; the AI claim is unconfirmed.",
       "system": "Unidentified hackers (no tool or model named)",
       "severity": 3,
       "raw_data_public": "no",
@@ -1164,6 +1164,20 @@
       "source_name": "CloudSEK",
       "source_url": "https://www.cloudsek.com/jp/blog/rhysida-ransomware-ai-assisted-cyberattacks",
       "logged": "2026-12-23"
+    },
+    {
+      "id": "2026-11-27-screening-firm-kinatico-takes-a-system-offline-after-ai-agen",
+      "start_date": "2026-11-27",
+      "date_label": "Reported Nov 27, 2026",
+      "title": "Screening firm Kinatico takes a system offline after AI-agent-driven intrusion",
+      "summary": "Australian firm Kinatico told the ASX that limited outside AI-agent-driven activity reached its legacy Cited system, exposing details of 320 people. It gave no detail on the AI role; the system came back online on Dec 2.",
+      "system": "Unidentified attacker using an AI agent (no tool or model named)",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Kinatico (ASX)",
+      "source_url": "https://announcements.asx.com.au/asxpdf/20261127/pdf/0774zl1023pfpc.pdf",
+      "logged": "2026-12-28"
     },
     {
       "id": "2026-11-26-ai-enabled-attack-takes-uk-benefits-services-offline",
@@ -2284,6 +2298,20 @@
       "source_name": "The Record",
       "source_url": "https://therecord.media/radnet-radiology-company-reports-cyberattacks",
       "logged": "2026-12-15"
+    },
+    {
+      "id": "2026-10-12-ai-agents-scan-uzbekistan-s-internet-and-reach-37-government",
+      "start_date": "2026-10-12",
+      "date_label": "Oct 12–13, 2026 (reported Dec 28)",
+      "title": "AI agents scan Uzbekistan's internet and reach 37 government and bank systems",
+      "summary": "Group-IB says an operator's AI agents catalogued 9,378 Uzbek hosts in about 16 hours and logged access to 37 government, finance and telecom systems, using known flaws. Victims are not named and the account rests on the operator's own files.",
+      "system": "Unidentified operator, likely using PentestCode (no model named)",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Neowin",
+      "source_url": "https://www.neowin.net/news/ai-agents-breaking-into-dozens-of-systems-exposed-by-hackers-big-blunder/",
+      "logged": "2026-12-28"
     },
     {
       "id": "2026-10-10-litellm-ai-gateway-release-hijacked-to-ship-a-credential-ste",
