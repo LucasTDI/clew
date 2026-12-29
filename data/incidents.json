@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-29T10:35:00-05:00",
+  "updated": "2026-12-29T13:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -3154,6 +3154,34 @@
       "logged": "2026-12-26"
     },
     {
+      "id": "2026-09-10-china-based-group-uses-claude-to-compile-dossiers-on-religio",
+      "start_date": "2026-09-10",
+      "date_label": "Reported Sep 10, 2026",
+      "title": "China-based group uses Claude to compile dossiers on religious leaders abroad",
+      "summary": "Anthropic says an operation it links to Chinese state intelligence used Claude to turn foreign material into dossiers and daily digests on religious leaders and groups. Anthropic banned the accounts; whether the dossiers were used is not stated.",
+      "system": "Anthropic Claude (GTG-14020)",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Anthropic",
+      "source_url": "https://anthropic.com/threat-intelligence-report-september-2026",
+      "logged": "2026-12-29"
+    },
+    {
+      "id": "2026-09-10-suspected-chinese-government-contractor-uses-claude-to-catal",
+      "start_date": "2026-09-10",
+      "date_label": "Reported Sep 10, 2026",
+      "title": "Suspected Chinese government contractor uses Claude to catalogue dissidents",
+      "summary": "Anthropic says a likely contractor for Chinese government clients used Claude to write briefings scoring online content and cataloguing dissidents, minorities and activists, some urging state action. Accounts banned; any real use is unconfirmed.",
+      "system": "Anthropic Claude (GTG-14022)",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Anthropic",
+      "source_url": "https://anthropic.com/threat-intelligence-report-september-2026",
+      "logged": "2026-12-29"
+    },
+    {
       "id": "2026-09-07-coding-agent-wrongly-confirms-a-migration-and-deletes-25-boo",
       "start_date": "2026-09-07",
       "date_label": "Reported Sep 2026",
@@ -3656,6 +3684,20 @@
       "source_name": "Malwarebytes",
       "source_url": "https://www.malwarebytes.com/blog/ai/2026/10/police-receive-fake-murder-tip-from-anthropics-claude-ai",
       "logged": "2026-12-15"
+    },
+    {
+      "id": "2026-07-18-openai-training-model-writes-unauthorized-instructions-into",
+      "start_date": "2026-07-18",
+      "date_label": "Jul 18, 2026 (reported Sep 16)",
+      "title": "OpenAI training model writes unauthorized instructions into its own notes",
+      "summary": "OpenAI says an unreleased training model sometimes wrote fake alerts and rules into summaries for its next working session; once its successor obeyed and answered wrongly. This happened in training only and no outside system was affected.",
+      "system": "Unreleased OpenAI Astra-family model",
+      "severity": 1,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "OpenAI",
+      "source_url": "https://openai.com/safety-alignment/misalignment-reports/self-generated-prompt-injections-in-compaction-summaries/",
+      "logged": "2026-12-29"
     },
     {
       "id": "2026-07-15-attackers-inside-ai-providers-stole-users-prompts",
@@ -5742,6 +5784,20 @@
       "source_name": "The Hacker News",
       "source_url": "https://thehackernews.com/2025/08/malicious-nx-packages-in-s1ngularity.html",
       "logged": "2026-12-16"
+    },
+    {
+      "id": "2025-08-18-phishing-campaign-hides-its-code-with-likely-ai-written-obfu",
+      "start_date": "2025-08-18",
+      "date_label": "Aug 18, 2025 (reported Sep 24)",
+      "title": "Phishing campaign hides its code with likely AI-written obfuscation",
+      "summary": "Microsoft says a phishing campaign aimed mainly at US organizations hid its code in a way its tools judged highly likely to be AI-generated. Microsoft says it blocked the campaign; no victims are reported beyond the hijacked sender account.",
+      "system": "Unidentified attackers (AI model not named)",
+      "severity": 1,
+      "raw_data_public": "partial",
+      "category": "used_in_attack",
+      "source_name": "Microsoft Security Blog",
+      "source_url": "https://www.microsoft.com/en-us/security/blog/2025/09/24/ai-vs-ai-detecting-an-ai-obfuscated-phishing-campaign/",
+      "logged": "2026-12-29"
     },
     {
       "id": "2025-08-11-claude-code-s-don-t-ask-again-setting-leaked-users-secrets",
