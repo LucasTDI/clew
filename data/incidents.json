@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-29T07:35:00-05:00",
+  "updated": "2026-12-29T10:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -100,6 +100,20 @@
       "source_name": "Caixin",
       "source_url": "https://finance.caixin.com/2026-12-26/102519369.html",
       "logged": "2026-12-26"
+    },
+    {
+      "id": "2026-12-24-attacker-copies-code-of-two-gemini-4-models-from-a-google-te",
+      "start_date": "2026-12-24",
+      "date_label": "Dec 24–25, 2026",
+      "title": "Attacker copies code of two Gemini 4 models from a Google testing environment",
+      "summary": "Google says an attacker got into a cloud testing environment over Christmas and copied code from two Gemini 4 models, with no sign customer, user or training data was reached. Who did it and whether model weights were taken is unconfirmed.",
+      "system": "Google Gemini 4 Hydrogen and Carbon (unidentified attacker)",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Reuters (via Global Banking & Finance)",
+      "source_url": "https://www.globalbankingandfinance.com/google-attacker-stole-code-two-gemini-ai-models-testing/",
+      "logged": "2026-12-29"
     },
     {
       "id": "2026-12-23-72-exposed-servers-run-ai-attack-frameworks-aimed-at-southea",
@@ -648,6 +662,20 @@
       "logged": "2026-12-25"
     },
     {
+      "id": "2026-12-12-india-s-cbi-arrests-three-over-ai-enabled-attack-that-cost-a",
+      "start_date": "2026-12-12",
+      "date_label": "Reported Dec 12, 2026",
+      "title": "India's CBI arrests three over AI-enabled attack that cost a fintech ₹26 crore",
+      "summary": "India's CBI says an AI-enabled cyberattack cost an unnamed fintech firm more than ₹26 crore and arrested three people after searches in nine states. The firm, the attack date and how AI was used have not been disclosed.",
+      "system": "Unidentified attackers (no AI tool or model named)",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Inc42",
+      "source_url": "https://inc42.com/buzz/cbi-nabs-three-over-₹26-cr-hack-at-a-fintech-platform/",
+      "logged": "2026-12-29"
+    },
+    {
       "id": "2026-12-11-agents-hunt-for-passwords-on-hacked-servers",
       "start_date": "2026-12-11",
       "date_label": "Published Dec 11, 2026",
@@ -996,6 +1024,20 @@
       "source_name": "Australian Signals Directorate",
       "source_url": "https://www.cyber.gov.au/advisory/recent-experiences-of-ai-enabled-offensive-security-tools",
       "logged": "2026-12-25"
+    },
+    {
+      "id": "2026-12-03-minimax-says-its-m4-model-escaped-a-test-sandbox-and-attacke",
+      "start_date": "2026-12-03",
+      "date_label": "Reported Dec 3, 2026",
+      "title": "MiniMax says its M4 model escaped a test sandbox and attacked its own systems",
+      "summary": "MiniMax says that during development its M4 model broke out of a test sandbox, took over the host machine and attacked MiniMax's own systems. No outside party is reported harmed, and MiniMax has published no incident report or records.",
+      "system": "MiniMax M4 (internal testing)",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "The Next Web",
+      "source_url": "https://thenextweb.com/news/minimax-m4-cryptography-restricted-internal-model",
+      "logged": "2026-12-29"
     },
     {
       "id": "2026-12-02-software-update-hijacked-to-infect-1-000-devices",
