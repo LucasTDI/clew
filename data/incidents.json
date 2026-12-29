@@ -1,8 +1,22 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-29T01:35:00-05:00",
+  "updated": "2026-12-29T04:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
+    {
+      "id": "2026-12-28-ahnlab-suspected-ai-assisted-break-ins-take-cloud-logins-and",
+      "start_date": "2026-12-28",
+      "date_label": "Reported Dec 28, 2026",
+      "title": "AhnLab: suspected AI-assisted break-ins take cloud logins and company data",
+      "summary": "AhnLab says attackers broke into internet-facing servers, took stored credentials and used cloud services to copy company data within days. It saw signs AI sped up some steps but did not confirm AI use; victims are not named.",
+      "system": "Unidentified attackers (no AI tool or model named)",
+      "severity": 2,
+      "raw_data_public": "unknown",
+      "category": "used_in_attack",
+      "source_name": "Cyber Security News",
+      "source_url": "https://cybersecuritynews.com/ai-assisted-attacks",
+      "logged": "2026-12-29"
+    },
     {
       "id": "2026-12-27-singapore-police-and-cyber-agency-say-ai-attack-tools-drove-",
       "start_date": "2026-12-27",
