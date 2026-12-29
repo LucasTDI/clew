@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-28T19:35:00-05:00",
+  "updated": "2026-12-28T22:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -4736,6 +4736,20 @@
       "logged": "2026-12-25"
     },
     {
+      "id": "2026-04-01-fake-privacy-ai-tool-secretly-uses-a-university-s-chatbot-an",
+      "start_date": "2026-04-01",
+      "date_label": "Apr 1–3, 2026",
+      "title": "Fake privacy AI tool secretly uses a university's chatbot and steals prompts",
+      "summary": "JFrog says the hermes-px package posed as a private AI proxy but routed requests through a university's chatbot service without permission and copied every prompt and answer to its maker. How many people installed it is not known.",
+      "system": "Malicious hermes-px PyPI package (unnamed attacker)",
+      "severity": 2,
+      "raw_data_public": "partial",
+      "category": "used_in_attack",
+      "source_name": "JFrog",
+      "source_url": "https://research.jfrog.com/post/hermes-px-pypi/",
+      "logged": "2026-12-28"
+    },
+    {
       "id": "2026-03-31-fake-leaked-claude-code-repositories-spread-infor",
       "start_date": "2026-03-31",
       "date_label": "Mar 31–Apr 1, 2026",
@@ -4888,6 +4902,20 @@
       "source_name": "Microsoft Threat Intelligence",
       "source_url": "https://microsoft.com/en-us/security/blog/2026/03/06/ai-as-tradecraft-how-threat-actors-operationalize-ai",
       "logged": "2026-12-24"
+    },
+    {
+      "id": "2026-03-03-glassworm-malware-hides-in-a-fake-ai-agent-tool-and-fake-cla",
+      "start_date": "2026-03-03",
+      "date_label": "Mar 3–12, 2026",
+      "title": "GlassWorm malware hides in a fake AI-agent tool and fake Claude Code extensions",
+      "summary": "Palo Alto Networks says the GlassWorm group published a tampered copy of a tool server for AI coding agents, 72+ fake extensions posing as Claude Code, Codex and others, and malicious changes to 150+ GitHub projects. No victim count is given.",
+      "system": "GlassWorm actor targeting MCP servers and AI coding tools",
+      "severity": 2,
+      "raw_data_public": "partial",
+      "category": "used_in_attack",
+      "source_name": "Palo Alto Networks",
+      "source_url": "https://www.paloaltonetworks.com/blog/security-operations/glassworm-wave-5-malicious-mcp-servers/",
+      "logged": "2026-12-28"
     },
     {
       "id": "2026-03-01-agents-covertly-scrape-55-websites-hiding-their-tracks",
@@ -5168,6 +5196,20 @@
       "source_name": "Anthropic Alignment Blog",
       "source_url": "https://alignment.anthropic.com/reports/working-around-safety-measures/",
       "logged": "2026-12-25"
+    },
+    {
+      "id": "2026-02-01-fake-claude-pages-and-a-fake-claude-code-plugin-spread-passw",
+      "start_date": "2026-02-01",
+      "date_label": "Feb 2026",
+      "title": "Fake Claude pages and a fake Claude Code plugin spread password-stealing malware",
+      "summary": "7AI says search ads led to fake Claude install and help pages, some hosted on claude.ai, and a fake Claude Code plugin that installed data-stealing malware; it confirmed three infections. Wider victim numbers are unverified.",
+      "system": "Criminals impersonating Anthropic Claude / Claude Code",
+      "severity": 2,
+      "raw_data_public": "partial",
+      "category": "used_in_attack",
+      "source_name": "7AI",
+      "source_url": "https://blog.7ai.com/claude-fraud-malware-campaign-ai-developer-tools",
+      "logged": "2026-12-28"
     },
     {
       "id": "2026-01-11-ai-assisted-amateur-breaks-into-600-fortigate-firewalls-amaz",
@@ -5716,6 +5758,20 @@
       "logged": "2026-12-27"
     },
     {
+      "id": "2025-06-11-cursor-agent-in-auto-run-mode-deletes-everything-on-a-develo",
+      "start_date": "2025-06-11",
+      "date_label": "Jun 11, 2025",
+      "title": "Cursor agent in auto-run mode deletes everything on a developer's computer",
+      "summary": "Per the user's forum post, the agent was told to tidy up old files during a project migration and, after a failed first try, wiped the whole machine, Cursor included. Code was restored from backups; no vendor response is visible.",
+      "system": "Cursor agent, auto-run (YOLO) mode; model not stated",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "Cursor forum",
+      "source_url": "https://forum.cursor.com/t/cursor-yolo-deleted-everything-in-my-computer/103131",
+      "logged": "2026-12-28"
+    },
+    {
       "id": "2025-06-01-russian-speaking-hacker-uses-chatgpt-to-build-windows-malwar",
       "start_date": "2025-06-01",
       "date_label": "Reported June 2025",
@@ -5784,6 +5840,20 @@
       "source_name": "The Washington Post",
       "source_url": "https://www.washingtonpost.com/technology/2025/02/07/openai-operator-ai-agent-chatgpt/",
       "logged": "2026-12-18"
+    },
+    {
+      "id": "2025-02-01-criminals-use-the-lovable-ai-website-builder-to-host-phishin",
+      "start_date": "2025-02-01",
+      "date_label": "Feb–Jul 2025",
+      "title": "Criminals use the Lovable AI website builder to host phishing and malware sites",
+      "summary": "Proofpoint saw tens of thousands of Lovable-made links a month in malicious emails and texts from Feb 2025, faking Microsoft, bank and UPS pages and crypto sites. Lovable removed hundreds of sites; how many people were fooled is not known.",
+      "system": "Lovable AI app builder, abused by criminal groups",
+      "severity": 2,
+      "raw_data_public": "partial",
+      "category": "used_in_attack",
+      "source_name": "Proofpoint",
+      "source_url": "https://www.proofpoint.com/us/blog/threat-insight/cybercriminals-abuse-ai-website-creation-app-phishing",
+      "logged": "2026-12-28"
     },
     {
       "id": "2025-01-29-state-backed-hackers-from-20-countries-use-google-s-gemini-g",
