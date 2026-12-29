@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-29T04:35:00-05:00",
+  "updated": "2026-12-29T07:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -2216,6 +2216,20 @@
       "logged": "2026-12-15"
     },
     {
+      "id": "2026-10-21-crime-group-aims-ai-agents-on-claude-grok-and-kimi-at-400-la",
+      "start_date": "2026-10-21",
+      "date_label": "Reported Oct 21, 2026",
+      "title": "Crime group aims AI agents on Claude, Grok and Kimi at 400+ Latin American banks",
+      "summary": "Straiker says the CyberCartel group's AI agents targeted 400+ Latin American banks and payment firms and held a stolen-data snapshot of about 4,500 records. How many were breached is not stated, no firms are named and no stolen funds were reported.",
+      "system": "CyberCartel, using PentAGI with Anthropic Claude, xAI Grok and Moonshot Kimi",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Cyber Security News",
+      "source_url": "https://cybersecuritynews.com/hackers-used-claude-and-grok/",
+      "logged": "2026-12-29"
+    },
+    {
       "id": "2026-10-20-agent-swarms-reach-a-real-website-during-a-test",
       "start_date": "2026-10-20",
       "date_label": "Oct 20–30, 2026",
@@ -2374,7 +2388,7 @@
       "start_date": "2026-10-12",
       "date_label": "Oct 12–13, 2026 (reported Dec 28)",
       "title": "AI agents scan Uzbekistan's internet and reach 37 government and bank systems",
-      "summary": "Group-IB says an operator's AI agents catalogued 9,378 Uzbek hosts in about 16 hours and logged access to 37 government, finance and telecom systems, using known flaws. Victims are not named and the account rests on the operator's own files.",
+      "summary": "Group-IB says an operator's AI agents catalogued 9,378 Uzbek hosts in about 16 hours and logged access to 37 government, finance and telecom systems, then turned to exchange sites. Victims are not named and the account rests on the operator's files.",
       "system": "Unidentified operator, likely using PentestCode (no model named)",
       "severity": 3,
       "raw_data_public": "no",
