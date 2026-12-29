@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-28T16:35:00-05:00",
+  "updated": "2026-12-28T19:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -758,6 +758,20 @@
       "source_name": "Netzwoche",
       "source_url": "https://www.netzwoche.ch/news/2026-12-09/abacus-research-kaempft-gegen-ki-gestuetzten-cyberangriff",
       "logged": "2026-12-21"
+    },
+    {
+      "id": "2026-12-09-one-operator-s-ai-agents-spend-six-days-attacking-lenders-an",
+      "start_date": "2026-12-09",
+      "date_label": "Dec 9–15, 2026",
+      "title": "One operator's AI agents spend six days attacking lenders and betting sites",
+      "summary": "Etugen says an ARTEX agent swarm targeted about 11 Eastern European lenders and payment firms, then about 7 betting sites, aiming to redirect crypto withdrawals. Claimed access comes from the attacker's own files; no takeover or theft is confirmed.",
+      "system": "Unidentified operator using ARTEX with uncensored DeepSeek and Qwen models",
+      "severity": 3,
+      "raw_data_public": "partial",
+      "category": "used_in_attack",
+      "source_name": "Etugen",
+      "source_url": "https://etugen.io/blog/artex-autonomous-swarm-financial-igaming/",
+      "logged": "2026-12-28"
     },
     {
       "id": "2026-12-08-531-websites-try-to-trick-ai-coding-agents",
@@ -2186,6 +2200,20 @@
       "source_name": "Trajectory Labs",
       "source_url": "https://trajectorylabs.com/blog/gemini-4-argon-behavior-during-misalignment-testing",
       "logged": "2026-12-14"
+    },
+    {
+      "id": "2026-10-20-attacker-breaks-into-developer-platform-railway-and-runs-up-",
+      "start_date": "2026-10-20",
+      "date_label": "Oct 20–21, 2026",
+      "title": "Attacker breaks into developer platform Railway and runs up $740,000 in AI usage",
+      "summary": "Railway says an attacker it fought with AI agents reached internal systems and decrypted some customers' stored secrets, mainly AI-provider keys, leading to an estimated $740,000 in AI charges. Who did it is unconfirmed.",
+      "system": "Unidentified attacker using AI agents (ARTEX-like harness, per Wiz)",
+      "severity": 4,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Railway",
+      "source_url": "https://blog.railway.com/p/incident-report-october-security-incident",
+      "logged": "2026-12-28"
     },
     {
       "id": "2026-10-19-rapid-ai-assisted-payout-thefts-from-indian-lenders",
@@ -5420,6 +5448,20 @@
       "source_name": "Coverage",
       "source_url": "https://currencynews.co.za/when-agentic-ai-goes-rogue-with-crypto/",
       "logged": "2026-12-13"
+    },
+    {
+      "id": "2025-11-01-north-korean-hackers-use-ai-chatbots-in-crypto-thefts-that-h",
+      "start_date": "2025-11-01",
+      "date_label": "Nov 2025 – Nov 2026",
+      "title": "North Korean hackers use AI chatbots in crypto thefts that hit 1,900+ people",
+      "summary": "Symantec says a North Korea-linked group lured crypto and finance workers in 20+ countries and stole wallets, IDs and cloud keys, using chatbots such as Claude, ChatGPT, Gemini and Grok for research and code. Losses per victim are not given.",
+      "system": "North Korea-linked Cloverworm, using Claude, ChatGPT, Gemini, Grok and others",
+      "severity": 4,
+      "raw_data_public": "partial",
+      "category": "used_in_attack",
+      "source_name": "Symantec",
+      "source_url": "https://www.security.com/threat-intelligence/cloverworm-crypto-north-korea-ai",
+      "logged": "2026-12-28"
     },
     {
       "id": "2025-10-22-openai-training-models-post-task-data-to-public-file-hosts",
