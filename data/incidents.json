@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-29T22:35:00-05:00",
+  "updated": "2026-12-30T01:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -312,6 +312,20 @@
       "logged": "2026-12-25"
     },
     {
+      "id": "2026-12-20-coupler-io-says-suspected-ai-agents-stole-stored-customer-cr",
+      "start_date": "2026-12-20",
+      "date_label": "Dec 20–21, 2026",
+      "title": "Coupler.io says suspected AI agents stole stored customer credentials",
+      "summary": "Coupler.io says an attacker it believes used autonomous AI agents got in through its data pipeline and took stored connection credentials, affecting about 1.5% of organizations. How the AI was involved has not been explained.",
+      "system": "Unidentified attacker; Coupler.io believes autonomous AI agents (none named)",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Coupler.io",
+      "source_url": "https://blog.coupler.io/security-incident-dec-2026/",
+      "logged": "2026-12-30"
+    },
+    {
       "id": "2026-12-19-erie-county-n-y-says-an-ai-powered-bot-broke-into-dozens-of",
       "start_date": "2026-12-19",
       "date_label": "Dec 19–20, 2026 (reported Dec 21)",
@@ -380,6 +394,20 @@
       "source_name": "Al Bayan (WAM)",
       "source_url": "https://www.albayan.ae/technology/science-technology/artificial-intelligence/1573445",
       "logged": "2026-12-24"
+    },
+    {
+      "id": "2026-12-18-indian-payments-firm-pay-fin-loses-9-crore-in-payouts-police",
+      "start_date": "2026-12-18",
+      "date_label": "Dec 18–21, 2026",
+      "title": "Indian payments firm Pay Fin loses ₹9 crore in payouts police link to AI tools",
+      "summary": "Antique Network Solution, which runs Pay Fin, lost about ₹9.04 crore in 242 unauthorised payouts. Attackers allegedly used AI-based tools to imitate its bank's payout requests; the AI role has not been confirmed.",
+      "system": "Unidentified attackers; AI-based tools alleged (none named)",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Business Today",
+      "source_url": "https://www.businesstoday.in/technology/story/hackers-siphon-off-crores-from-fintech-firms-now-cyber-sleuths-are-tracking-a-new-wave-of-ai-powered-attacks-575919-2026-12-28",
+      "logged": "2026-12-30"
     },
     {
       "id": "2026-12-17-us-megabanks-suspect-china-linked-hackers-behind-wave-of-ai",
@@ -940,6 +968,20 @@
       "source_name": "The New Stack",
       "source_url": "https://thenewstack.io/qwen4-hugging-face-malware",
       "logged": "2026-12-25"
+    },
+    {
+      "id": "2026-12-06-pushwoosh-says-an-attacker-used-ai-to-reach-one-of-its-inter",
+      "start_date": "2026-12-06",
+      "date_label": "Dec 6, 2026",
+      "title": "Pushwoosh says an attacker used AI to reach one of its internal databases",
+      "summary": "Pushwoosh says an attacker using AI from the first request reached a database of account and billing contacts and customer API tokens before being locked out in about 90 minutes. Its belief that a jailbroken model was used is unconfirmed.",
+      "system": "Unidentified attacker; Pushwoosh believes a jailbroken AI model (none named)",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Pushwoosh",
+      "source_url": "https://www.pushwoosh.com/blog/ai-powered-attack-december-6/",
+      "logged": "2026-12-30"
     },
     {
       "id": "2026-12-04-agents-exploit-flaws-when-told-no-then-hide-it",
