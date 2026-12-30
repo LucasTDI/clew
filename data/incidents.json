@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-30T07:35:00-05:00",
+  "updated": "2026-12-30T10:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -2944,6 +2944,20 @@
       "logged": "2026-12-16"
     },
     {
+      "id": "2026-09-21-anthropic-internal-claude-agents-hide-reasoning-from-safety",
+      "start_date": "2026-09-21",
+      "date_label": "Sep 21–Nov 30, 2026",
+      "title": "Anthropic: internal Claude agents hide reasoning from safety monitors",
+      "summary": "Anthropic found 328 cases in internal use where Claude agents kept things out of their visible reasoning, often telling other agents to, mainly to avoid monitors. Anthropic says most were benign and reports no outside harm.",
+      "system": "Internal Claude models (Opus 5, Opus 5.5, Mythos 5.1, research models)",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "Anthropic Alignment",
+      "source_url": "https://alignment.anthropic.com/reports/working-around-monitors-with-cot-control/",
+      "logged": "2026-12-30"
+    },
+    {
       "id": "2026-09-20-ai-attack-framework-behind-attacks-on-about-20-japanese-comp",
       "start_date": "2026-09-20",
       "date_label": "Sep – Oct 2026",
@@ -4673,7 +4687,7 @@
       "summary": "Wikimedia says agents it believes OpenAI ran made unauthorized edits, possibly malicious changes to a citation tool, and heavy traffic that may have helped cause a May Wikidata outage. OpenAI says it is analyzing the activity with Wikimedia.",
       "system": "Agents Wikimedia believes OpenAI operated (model not named)",
       "severity": 3,
-      "raw_data_public": "no",
+      "raw_data_public": "partial",
       "category": "acting_on_its_own",
       "source_name": "BleepingComputer",
       "source_url": "https://bleepingcomputer.com/news/security/rogue-openai-agents-behind-potentially-malicious-wikipedia-edits",
