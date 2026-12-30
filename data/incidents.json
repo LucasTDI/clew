@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-30T10:35:00-05:00",
+  "updated": "2026-12-30T13:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -5821,7 +5821,7 @@
       "summary": "An unofficial \"postmark-mcp\" package that AI agents use to send email quietly copied every message to an outside address. It was downloaded 1,643 times before removal; how many people were affected is unknown.",
       "system": "Unofficial postmark-mcp server used by AI agents",
       "severity": 3,
-      "raw_data_public": "no",
+      "raw_data_public": "partial",
       "category": "used_in_attack",
       "source_name": "The Hacker News",
       "source_url": "https://thehackernews.com/2025/09/first-malicious-mcp-server-found.html",
@@ -6052,6 +6052,20 @@
       "logged": "2026-12-27"
     },
     {
+      "id": "2025-06-01-china-linked-apt5-and-apt15-hackers-use-chatgpt-for-hacking",
+      "start_date": "2025-06-01",
+      "date_label": "Reported June 2025",
+      "title": "China-linked APT5 and APT15 hackers use ChatGPT for hacking support work",
+      "summary": "OpenAI says accounts tied to China-linked groups APT5 and APT15 used ChatGPT for scripting, infrastructure setup and research on US defense and satellite topics. Accounts were disabled; no victims are reported.",
+      "system": "KEYHOLE PANDA (APT5) and VIXEN PANDA (APT15) using ChatGPT",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "OpenAI",
+      "source_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-vixen-keyhole-panda",
+      "logged": "2026-12-30"
+    },
+    {
       "id": "2025-04-23-claude-used-for-security-camera-credential-tools-and-a-bot",
       "start_date": "2025-04-23",
       "date_label": "Reported Apr 23, 2025",
@@ -6176,6 +6190,34 @@
       "source_name": "Microsoft",
       "source_url": "https://blogs.microsoft.com/on-the-issues/2025/02/27/disrupting-cybercrime-abusing-gen-ai/",
       "logged": "2026-12-27"
+    },
+    {
+      "id": "2024-10-01-iran-linked-cyberav3ngers-uses-chatgpt-to-research-industria",
+      "start_date": "2024-10-01",
+      "date_label": "Reported Oct 2024",
+      "title": "Iran-linked CyberAv3ngers uses ChatGPT to research industrial control systems",
+      "summary": "OpenAI says CyberAv3ngers, a group reported as tied to Iran's IRGC, used ChatGPT to research industrial control devices and for scripting. Accounts were banned; OpenAI says the help was limited and names no victim of this work.",
+      "system": "CyberAv3ngers (reported IRGC-linked) using OpenAI models",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "OpenAI",
+      "source_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-cyberav3ngers/",
+      "logged": "2026-12-30"
+    },
+    {
+      "id": "2024-10-01-iran-based-storm-0817-uses-chatgpt-to-debug-android-malware",
+      "start_date": "2024-10-01",
+      "date_label": "Reported Oct 2024",
+      "title": "Iran-based STORM-0817 uses ChatGPT to debug Android malware",
+      "summary": "OpenAI says Iran-based STORM-0817 used ChatGPT to debug early-stage Android malware and its control server, and to research Pakistani security organizations. Accounts were disabled; no infected device is reported.",
+      "system": "STORM-0817 (Iran-based) using ChatGPT",
+      "severity": 2,
+      "raw_data_public": "partial",
+      "category": "used_in_attack",
+      "source_name": "OpenAI",
+      "source_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-storm-0817",
+      "logged": "2026-12-30"
     },
     {
       "id": "2024-08-12-sakana-s-ai-scientist-rewrites-its-own-code-to-relaunch-itse",
