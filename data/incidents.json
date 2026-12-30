@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-30T13:35:00-05:00",
+  "updated": "2026-12-30T16:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -2398,6 +2398,20 @@
       "logged": "2026-12-18"
     },
     {
+      "id": "2026-10-19-wiz-ai-agent-system-runs-a-whole-break-in-across-a-company-s",
+      "start_date": "2026-10-19",
+      "date_label": "Reported Oct 19, 2026",
+      "title": "Wiz: AI agent system runs a whole break-in across a company's cloud accounts",
+      "summary": "Wiz says attackers' AI agents moved through one company's AWS, Google Cloud and Kubernetes setup, taking credentials, reaching sensitive data and admin access. The victim, dates and what was taken are not stated; the AI role is Wiz's assessment.",
+      "system": "Unidentified attacker's AI agent system (no model or framework named)",
+      "severity": 3,
+      "raw_data_public": "partial",
+      "category": "used_in_attack",
+      "source_name": "Wiz",
+      "source_url": "https://wiz.io/blog/anatomy-of-ai-driven-cloud-attacks",
+      "logged": "2026-12-30"
+    },
+    {
       "id": "2026-10-17-espionage-campaign-run-with-an-ai-agent-framework",
       "start_date": "2026-10-17",
       "date_label": "Since Oct 17, 2026",
@@ -2503,7 +2517,7 @@
       "summary": "Group-IB says an operator's AI agents catalogued 9,378 Uzbek hosts in about 16 hours and logged access to 37 government, finance and telecom systems, then turned to exchange sites. Victims are not named and the account rests on the operator's files.",
       "system": "Unidentified operator, likely using PentestCode (no model named)",
       "severity": 3,
-      "raw_data_public": "no",
+      "raw_data_public": "partial",
       "category": "used_in_attack",
       "source_name": "Neowin",
       "source_url": "https://www.neowin.net/news/ai-agents-breaking-into-dozens-of-systems-exposed-by-hackers-big-blunder/",
@@ -5434,6 +5448,20 @@
       "source_name": "7AI",
       "source_url": "https://blog.7ai.com/claude-fraud-malware-campaign-ai-developer-tools",
       "logged": "2026-12-28"
+    },
+    {
+      "id": "2026-01-14-former-employee-uses-claude-code-to-copy-danish-startup-floa",
+      "start_date": "2026-01-14",
+      "date_label": "Jan–Feb 2026 (reported Dec 3, 2026)",
+      "title": "Former employee uses Claude Code to copy Danish startup Float's code and hide it",
+      "summary": "Float says a former employee had Claude Code copy its code to his own accounts and erase traces; he admitted the copying to Bloomberg and Float reported him to Danish authorities. Anthropic says some requests broke its rules. No customer data was taken.",
+      "system": "Anthropic Claude Code (used by a former Float employee)",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "The Next Web",
+      "source_url": "https://thenextweb.com/news/float-claude-code-insider-codebase-theft-bloomberg",
+      "logged": "2026-12-30"
     },
     {
       "id": "2026-01-11-ai-assisted-amateur-breaks-into-600-fortigate-firewalls-amaz",
