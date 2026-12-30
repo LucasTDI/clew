@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-30T01:35:00-05:00",
+  "updated": "2026-12-30T04:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -1808,6 +1808,20 @@
       "source_name": "FBI IC3",
       "source_url": "https://www.ic3.gov/CSA/2026/261112.pdf",
       "logged": "2026-12-26"
+    },
+    {
+      "id": "2026-11-12-eye-security-fights-a-suspected-ai-driven-attack-on-a-major",
+      "start_date": "2026-11-12",
+      "date_label": "Reported Nov 12, 2026",
+      "title": "Eye Security fights a suspected AI-driven attack on a major European online shop",
+      "summary": "Responder Eye Security says attackers broke into a large European online shop, used stolen secrets across systems within minutes and went after gift cards. What was taken, the shop's name and a suspected ARTEX link are unconfirmed.",
+      "system": "Unidentified attackers; suspected ARTEX AI attack framework (unconfirmed)",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Eye Security",
+      "source_url": "https://eye.security/blog/inside-our-ai-vs-ai-cyber-battle-the-new-speed-and-what-to-do-about-it/",
+      "logged": "2026-12-30"
     },
     {
       "id": "2026-11-11-suspected-ai-assisted-attack-wave-across-australia",
