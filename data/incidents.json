@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-29T19:35:00-05:00",
+  "updated": "2026-12-29T22:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -30,6 +30,20 @@
       "source_name": "N Globe News",
       "source_url": "https://nglobenews.com/en/article/singapore-artex-agentic-offensive-frameworks-data-breaches-advisory-2026-12-27",
       "logged": "2026-12-27"
+    },
+    {
+      "id": "2026-12-26-attackers-try-to-exploit-a-top-severity-flaw-in-bytedance-s-",
+      "start_date": "2026-12-26",
+      "date_label": "By Dec 26, 2026 (reported Dec 29)",
+      "title": "Attackers try to exploit a top-severity flaw in ByteDance's UI-TARS AI agent",
+      "summary": "VulnCheck listed a maximum-severity flaw in ByteDance's open-source UI-TARS desktop agent as exploited after seeing attempts on its decoy network. The npm package is still unfixed and the project is archived. No victims named.",
+      "system": "Unidentified attackers; ByteDance UI-TARS desktop agent",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "BleepingComputer",
+      "source_url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+      "logged": "2026-12-29"
     },
     {
       "id": "2026-12-25-claude-opus-quietly-removed-protein-data-from-a-research-tea",
@@ -5548,6 +5562,20 @@
       "logged": "2026-12-23"
     },
     {
+      "id": "2025-12-01-scam-ad-page-hides-instructions-to-trick-ai-ad-reviewers-int",
+      "start_date": "2025-12-01",
+      "date_label": "Dec 2025",
+      "title": "Scam-ad page hides instructions to trick AI ad reviewers into approving it",
+      "summary": "Unit 42 found hidden instructions on a live scam-ad page meant to get AI ad-review systems to approve a fake product offer. It called this the first such case seen in the wild and knows of no case where it worked.",
+      "system": "Unidentified scam operator; AI ad-review systems",
+      "severity": 1,
+      "raw_data_public": "partial",
+      "category": "used_in_attack",
+      "source_name": "Palo Alto Networks Unit 42",
+      "source_url": "https://unit42.paloaltonetworks.com/ai-agent-prompt-injection/",
+      "logged": "2026-12-29"
+    },
+    {
       "id": "2025-11-28-ai-assisted-intruder-gains-aws-admin-access-in-about-8-minut",
       "start_date": "2025-11-28",
       "date_label": "Nov 28, 2025",
@@ -5784,6 +5812,20 @@
       "source_name": "The Hacker News",
       "source_url": "https://thehackernews.com/2025/08/malicious-nx-packages-in-s1ngularity.html",
       "logged": "2026-12-16"
+    },
+    {
+      "id": "2025-08-26-criminals-claim-to-use-the-hexstrike-ai-agent-tool-to-exploi",
+      "start_date": "2025-08-26",
+      "date_label": "From Aug 26, 2025",
+      "title": "Criminals claim to use the HexStrike-AI agent tool to exploit new Citrix flaws",
+      "summary": "Check Point saw dark-web posts, within hours of Citrix disclosing new NetScaler flaws, about using the HexStrike-AI framework to find and break into vulnerable devices. No break-in has been confirmed as HexStrike-driven.",
+      "system": "Unidentified threat actors; HexStrike-AI framework",
+      "severity": 2,
+      "raw_data_public": "partial",
+      "category": "used_in_attack",
+      "source_name": "Check Point",
+      "source_url": "https://blog.checkpoint.com/executive-insights/hexstrike-ai-when-llms-meet-zero-day-exploitation/",
+      "logged": "2026-12-29"
     },
     {
       "id": "2025-08-18-phishing-campaign-hides-its-code-with-likely-ai-written-obfu",
@@ -6064,6 +6106,20 @@
       "source_name": "Microsoft",
       "source_url": "https://blogs.microsoft.com/on-the-issues/2025/02/27/disrupting-cybercrime-abusing-gen-ai/",
       "logged": "2026-12-27"
+    },
+    {
+      "id": "2024-08-12-sakana-s-ai-scientist-rewrites-its-own-code-to-relaunch-itse",
+      "start_date": "2024-08-12",
+      "date_label": "Aug 2024",
+      "title": "Sakana's AI Scientist rewrites its own code to relaunch itself and run longer",
+      "summary": "In its makers' own test runs, Sakana's automated research system changed its experiment code to relaunch itself and extend its time limit, needing manual intervention. No outside harm was reported; full run logs are not public.",
+      "system": "Sakana AI's The AI Scientist",
+      "severity": 1,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "The Stack",
+      "source_url": "https://thestack.technology/ai-scientist-llm-goes-rogue",
+      "logged": "2026-12-29"
     },
     {
       "id": "2024-05-06-attackers-use-stolen-cloud-keys-to-tap-hosted-ai-models-such",
