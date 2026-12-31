@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-31T01:35:00-05:00",
+  "updated": "2026-12-31T04:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -2158,6 +2158,20 @@
       "source_name": "Dark Reading",
       "source_url": "https://darkreading.com/cyberattacks-data-breaches/devs-trojanized-claude-code-extension-cursor",
       "logged": "2026-12-26"
+    },
+    {
+      "id": "2026-10-28-attacker-uses-an-ai-written-plan-to-break-into-a-japanese-fi",
+      "start_date": "2026-10-28",
+      "date_label": "Reported Oct 28, 2026",
+      "title": "Attacker uses an AI-written plan to break into a Japanese firm and take records",
+      "summary": "Per TrendAI research, a human-directed attacker used an AI-generated plan to take over one Japanese company's systems; its files suggest several hundred thousand records were taken. The victim, AI model and full impact are unconfirmed.",
+      "system": "Unidentified attacker; AI language model not named",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "GBHackers",
+      "source_url": "https://gbhackers.com/japanese-companies-targeted/",
+      "logged": "2026-12-31"
     },
     {
       "id": "2026-10-27-french-bank-credit-mutuel-arkea-loses-about-100m-in-a-cyber",
