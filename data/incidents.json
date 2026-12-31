@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-31T13:35:00-05:00",
+  "updated": "2026-12-31T16:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -646,6 +646,20 @@
       "source_name": "CyberScoop",
       "source_url": "https://cyberscoop.com/unit-42-com-extortion-group-inception-artex-ai-framework/",
       "logged": "2026-12-18"
+    },
+    {
+      "id": "2026-12-15-brunello-cucinelli-says-data-was-stolen-it-suspects-ai-tools",
+      "start_date": "2026-12-15",
+      "date_label": "Dec 15–31, 2026",
+      "title": "Brunello Cucinelli says data was stolen; it suspects AI tools were used",
+      "summary": "Brunello Cucinelli says files likely holding customer and employee data were stolen and it got a payment demand; it believes some intrusion attempts used AI tools. Which tools, how, and a link to a Dec 15 ransomware claim are unconfirmed.",
+      "system": "Unidentified attackers; company believes AI tools were involved (none named)",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Insurance Journal (Reuters)",
+      "source_url": "https://www.insurancejournal.com/news/international/2026/12/31/897616.htm",
+      "logged": "2026-12-31"
     },
     {
       "id": "2026-12-14-leaked-backup-shows-ai-attacks-for-gift-cards-and-ai-access",
