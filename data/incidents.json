@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-31T04:35:00-05:00",
+  "updated": "2026-12-31T07:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -6302,6 +6302,20 @@
       "source_name": "OpenAI",
       "source_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-storm-0817",
       "logged": "2026-12-30"
+    },
+    {
+      "id": "2024-09-01-spam-tool-akirabot-uses-openai-s-model-to-flood-80-000-small",
+      "start_date": "2024-09-01",
+      "date_label": "Sept 2024 – early 2025",
+      "title": "Spam tool AkiraBot uses OpenAI's model to flood 80,000+ small-business websites",
+      "summary": "A spam service used OpenAI's gpt-4o-mini to write a tailored message for each site and get past website checks, spamming at least 80,000 sites' contact forms and chats. OpenAI disabled its key; no break-ins or data theft were reported.",
+      "system": "AkiraBot spam framework (OpenAI gpt-4o-mini)",
+      "severity": 1,
+      "raw_data_public": "partial",
+      "category": "used_in_attack",
+      "source_name": "SentinelLabs",
+      "source_url": "https://sentinelone.com/labs/akirabot-ai-powered-bot-bypasses-captchas-spams-websites-at-scale",
+      "logged": "2026-12-31"
     },
     {
       "id": "2024-08-12-sakana-s-ai-scientist-rewrites-its-own-code-to-relaunch-itse",
