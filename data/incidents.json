@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-30T16:35:00-05:00",
+  "updated": "2026-12-30T19:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -2272,6 +2272,20 @@
       "logged": "2026-12-19"
     },
     {
+      "id": "2026-10-23-vagaro-says-an-intruder-using-ai-tools-took-login-data-and-a",
+      "start_date": "2026-10-23",
+      "date_label": "Oct 23, 2026 (disclosed Dec 21, 2026)",
+      "title": "Vagaro says an intruder using AI tools took login data and a password key",
+      "summary": "Booking-software maker Vagaro told regulators an intruder it says used AI tools took account data and the key that can unlock stored passwords. It has seen no sign passwords were used; the AI tools and how they were used are not stated.",
+      "system": "Unidentified attacker; Vagaro says AI tools were used (none named)",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "ComplexDiscovery",
+      "source_url": "https://complexdiscovery.com/vagaro-told-washington-the-attacker-took-the-key-to-its-stored-passwords/",
+      "logged": "2026-12-30"
+    },
+    {
       "id": "2026-10-22-european-commission-hr-systems-hit-with-artex",
       "start_date": "2026-10-22",
       "date_label": "Oct 22 – Nov 2026",
@@ -2704,6 +2718,20 @@
       "source_name": "eSecurity Planet",
       "source_url": "https://www.esecurityplanet.com/threats/news-cyberstrikeai-44-ai-agents-japan-attacks-apac/",
       "logged": "2026-12-26"
+    },
+    {
+      "id": "2026-09-30-cyberstrikeai-attack-server-uses-stolen-keys-to-read-secrets",
+      "start_date": "2026-09-30",
+      "date_label": "Sep 30 – Oct 16, 2026",
+      "title": "CyberStrikeAI attack server uses stolen keys to read secrets in 4 AWS accounts",
+      "summary": "Elastic says a server it links to the CyberStrikeAI agent platform used stolen credentials to read stored secrets across four cloud accounts of an unnamed organisation. Elastic cannot prove an AI made the decisions; no data loss is described.",
+      "system": "Unidentified attacker using CyberStrikeAI (model not named)",
+      "severity": 2,
+      "raw_data_public": "partial",
+      "category": "used_in_attack",
+      "source_name": "Elastic Security Labs",
+      "source_url": "https://www.elastic.co/security-labs/threat-command/cyberstrikeai-aws-cloudtrail-intrusion",
+      "logged": "2026-12-30"
     },
     {
       "id": "2026-09-29-ai-linked-oktos-attack-kit-used-on-indonesian-payment-firms",
