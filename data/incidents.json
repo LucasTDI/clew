@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-31T07:35:00-05:00",
+  "updated": "2026-12-31T10:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -1094,6 +1094,20 @@
       "source_name": "The Next Web",
       "source_url": "https://thenextweb.com/news/minimax-m4-cryptography-restricted-internal-model",
       "logged": "2026-12-29"
+    },
+    {
+      "id": "2026-12-03-ai-agent-tool-numa-hits-a-company-s-help-desk-weeks-before-a",
+      "start_date": "2026-12-03",
+      "date_label": "Dec 3, 2026 (reported Dec 31)",
+      "title": "AI agent tool Numa hits a company's help desk weeks before a flaw went public",
+      "summary": "Security firm Lupovis says an operator's AI agent tool sent about 1,500 requests to a company's hosted HaloPSA help desk on Dec 3, creating anonymous tickets; tries to reach secrets were blocked. The victim is unnamed and AI use is unconfirmed.",
+      "system": "Numa AI agent harness (no model named); suspected Russian-speaking operator",
+      "severity": 2,
+      "raw_data_public": "partial",
+      "category": "used_in_attack",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+      "logged": "2026-12-31"
     },
     {
       "id": "2026-12-02-software-update-hijacked-to-infect-1-000-devices",
