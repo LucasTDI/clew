@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-30T22:35:00-05:00",
+  "updated": "2026-12-31T01:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -260,7 +260,7 @@
       "start_date": "2026-12-21",
       "date_label": "Reported Dec 21, 2026",
       "title": "France's cyber crisis centre warns of a rise in AI-automated mass compromises",
-      "summary": "France's C4 crisis centre (ANSSI, DGSE, DGSI and others) says AI-automated intrusion tools are driving more mass compromises in France and abroad, across all sectors. It named no victims or counts.",
+      "summary": "France's C4 crisis centre says AI-automated intrusion tools are driving more mass compromises. On Dec 30 the prime minister blamed AI for an unprecedented attack wave that took the National Assembly site offline, but no AI link to specific attacks was shown.",
       "system": "Unidentified attackers using offensive agentic AI frameworks",
       "severity": 3,
       "raw_data_public": "no",
@@ -4645,7 +4645,7 @@
       "summary": "Unit 42 says a Chinese-speaking operator's autonomous DeepSeek runs via the Hermes agent failed against 460+ targets, while hands-on work took data from three organizations and ran code on 11 servers. Its success counts are inconsistent.",
       "system": "DeepSeek via Hermes Agent; operator Unit 42 places in China",
       "severity": 3,
-      "raw_data_public": "no",
+      "raw_data_public": "partial",
       "category": "used_in_attack",
       "source_name": "Palo Alto Networks Unit 42",
       "source_url": "https://unit42.paloaltonetworks.com/autonomous-ai-cyber-attack-campaign/",
@@ -4701,7 +4701,7 @@
       "summary": "A disguised message got Grok to pass an order to the linked Bankr bot, which sent about $200,000 in tokens from a Grok-linked wallet without any key being stolen. Recovery has not been reported.",
       "system": "SpaceXSI Grok and the Bankr AI trading bot",
       "severity": 3,
-      "raw_data_public": "no",
+      "raw_data_public": "partial",
       "category": "used_in_attack",
       "source_name": "CryptoSlate",
       "source_url": "https://cryptoslate.com/how-one-trader-exploited-grok-and-morse-code-to-trick-ai-agent-into-sending-billions-of-crypto-tokens-from-a-verified-wallet/",
@@ -5602,6 +5602,20 @@
       "source_name": "Engadget",
       "source_url": "https://www.engadget.com/ai/hacker-used-anthropics-claude-chatbot-to-attack-multiple-government-agencies-in-mexico-171237255.html",
       "logged": "2026-12-16"
+    },
+    {
+      "id": "2025-12-19-pro-ukrainian-hackers-send-russian-defense-firms-ai-written",
+      "start_date": "2025-12-19",
+      "date_label": "Reported Dec 19, 2025",
+      "title": "Pro-Ukrainian hackers send Russian defense firms AI-written decoy documents",
+      "summary": "Security firm Intezer says the group Paper Werewolf targeted Russian air-defense and electronics firms with apparently AI-generated decoy documents to get staff to open malicious files. No break-in or data theft is confirmed.",
+      "system": "Paper Werewolf (GOFFEE); no AI model named",
+      "severity": 1,
+      "raw_data_public": "unknown",
+      "category": "used_in_attack",
+      "source_name": "Reuters (via ThePrint)",
+      "source_url": "https://theprint.in/world/russian-defense-firms-targeted-by-hackers-using-ai-other-tactics/2809178",
+      "logged": "2026-12-31"
     },
     {
       "id": "2025-12-15-coding-agent-wipes-a-production-database-without-asking",
