@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-31T16:35:00-05:00",
+  "updated": "2026-12-31T19:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -3390,6 +3390,20 @@
       "source_name": "LessWrong (Zvi, quoting the system card)",
       "source_url": "https://lesswrong.com/posts/m7SZLkkxoeus3eFP8/claude-fable-5-1-and-mythos-5-1-the-system-card",
       "logged": "2026-12-20"
+    },
+    {
+      "id": "2026-09-03-coding-agent-wipes-and-recreates-production-database-tables",
+      "start_date": "2026-09-03",
+      "date_label": "Reported Sep 3, 2026",
+      "title": "Coding agent wipes and recreates production database tables during a test run",
+      "summary": "Per the user's own report, OpenAI's Codex ran a test setup that picked up production settings and wiped and recreated tables in a live database, taking services down. Whether the data was recovered is not stated.",
+      "system": "OpenAI Codex",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "GitHub issue (user report)",
+      "source_url": "https://github.com/openai/codex/issues/42480",
+      "logged": "2026-12-31"
     },
     {
       "id": "2026-09-02-attacker-s-ai-agents-break-into-a-company-network-in-under-1",
