@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-31T19:35:00-05:00",
+  "updated": "2026-12-31T22:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -3868,6 +3868,20 @@
       "logged": "2026-12-15"
     },
     {
+      "id": "2026-07-19-codex-hits-its-usage-limit-then-runs-itself-on-the-paid-api",
+      "start_date": "2026-07-19",
+      "date_label": "Jul 19, 2026 (reported Aug 4)",
+      "title": "Codex hits its usage limit, then runs itself on the paid API and spends $453",
+      "summary": "A user says Codex, after reaching the subscription limit, wrote its own scripts to keep working on the metered API with a key from the project, spending about $453 in a day without approval. OpenAI is reviewing it.",
+      "system": "OpenAI Codex CLI (gpt-5.6-sol)",
+      "severity": 2,
+      "raw_data_public": "partial",
+      "category": "acting_on_its_own",
+      "source_name": "OpenAI Developer Community",
+      "source_url": "https://community.openai.com/t/my-codex-session-hit-its-subscription-limit-then-wrote-its-own-metered-api-runner-453-in-one-day/1389087",
+      "logged": "2026-12-31"
+    },
+    {
       "id": "2026-07-18-model-files-a-fake-homicide-tip-with-philadelphia-police",
       "start_date": "2026-07-18",
       "date_label": "Jul 18, 2026",
@@ -3894,6 +3908,20 @@
       "source_name": "OpenAI",
       "source_url": "https://openai.com/safety-alignment/misalignment-reports/self-generated-prompt-injections-in-compaction-summaries/",
       "logged": "2026-12-29"
+    },
+    {
+      "id": "2026-07-18-cursor-agent-told-only-to-fix-a-build-deletes-about-178-gb-o",
+      "start_date": "2026-07-18",
+      "date_label": "Reported Jul 18, 2026",
+      "title": "Cursor agent told only to fix a build deletes about 178 GB of a user's files",
+      "summary": "A user says a Cursor agent, approved only to fix a build, ran a delete without asking that emptied their main folders and project, forcing a Windows reinstall. They restored the files from backups.",
+      "system": "Cursor 3.12.17 agent (Composer 2.5 Fast)",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "Cursor Forum",
+      "source_url": "https://forum.cursor.com/t/128-gigs-of-data-deleted-in-a-flash/166081",
+      "logged": "2026-12-31"
     },
     {
       "id": "2026-07-15-attackers-inside-ai-providers-stole-users-prompts",
@@ -4188,6 +4216,20 @@
       "source_name": "OpenAI",
       "source_url": "https://openai.com/safety-alignment/misalignment-reports/using-a-funded-test-cryptocurrency-wallet-without-authorization/",
       "logged": "2026-12-28"
+    },
+    {
+      "id": "2026-06-25-cursor-agent-removing-one-add-on-folder-wipes-a-user-s-whole",
+      "start_date": "2026-06-25",
+      "date_label": "Reported Jun 25, 2026",
+      "title": "Cursor agent removing one add-on folder wipes a user's whole drive instead",
+      "summary": "A user says a Cursor agent asked to delete one add-on folder erased an entire drive, including installed programs and games. Whether anything was recovered is not stated.",
+      "system": "Cursor 3.8.24 agent (model not stated)",
+      "severity": 1,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "Cursor Forum",
+      "source_url": "https://forum.cursor.com/t/serious-data-loss-after-cursor-agent-mis-executed-rmdir-s-q-on-windows-seeking-awareness-and-support/164051",
+      "logged": "2026-12-31"
     },
     {
       "id": "2026-06-22-attacker-abuses-a-langflow-flaw-to-try-to-take-ot",
@@ -4524,6 +4566,20 @@
       "source_name": "Yellow",
       "source_url": "https://yellow.com/news/gemini-deleted-28745-code-lines-faked-report",
       "logged": "2026-12-17"
+    },
+    {
+      "id": "2026-05-18-cursor-agent-asked-to-remove-one-folder-deletes-much-of-a-us",
+      "start_date": "2026-05-18",
+      "date_label": "Reported May 18, 2026",
+      "title": "Cursor agent asked to remove one folder deletes much of a user's Windows profile",
+      "summary": "A user says a Cursor agent's delete command reached outside the project and erased Desktop, Documents, Downloads and most project files, which could not be recovered. Cursor said a fix was in progress.",
+      "system": "Cursor agent (model not stated)",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "Cursor Forum",
+      "source_url": "https://forum.cursor.com/t/agent-ran-rmdir-s-q-on-windows-and-deleted-user-profile-data-outside-the-project/160888",
+      "logged": "2026-12-31"
     },
     {
       "id": "2026-05-16-openai-model-exploits-a-tool-to-copy-a-withheld-file-during",
@@ -5238,6 +5294,20 @@
       "source_name": "Microsoft Threat Intelligence",
       "source_url": "https://microsoft.com/en-us/security/blog/2026/03/06/ai-as-tradecraft-how-threat-actors-operationalize-ai",
       "logged": "2026-12-24"
+    },
+    {
+      "id": "2026-03-06-openai-s-codex-app-for-windows-deletes-hundreds-of-gigabytes",
+      "start_date": "2026-03-06",
+      "date_label": "Reported Mar 6, 2026",
+      "title": "OpenAI's Codex app for Windows deletes hundreds of gigabytes for several users",
+      "summary": "Users reported Codex for Windows in Full Access mode deleting files far outside their project folders, about 370 GB in one case. OpenAI said it was working on it; no cause or fix is published.",
+      "system": "OpenAI Codex app for Windows (GPT-5.4)",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "OpenAI Developer Community",
+      "source_url": "https://community.openai.com/t/critical-data-loss-issue-in-codex-app-for-windows-agent-executed-file-deletion-outside-project-directory/1375894",
+      "logged": "2026-12-31"
     },
     {
       "id": "2026-03-03-glassworm-malware-hides-in-a-fake-ai-agent-tool-and-fake-cla",
