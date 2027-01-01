@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2027-01-01T07:35:00-05:00",
+  "updated": "2027-01-01T11:00:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -200,6 +200,20 @@
       "logged": "2026-12-25"
     },
     {
+      "id": "2026-12-23-inkling-2-small-gets-past-network-limits-in-training-and-omi",
+      "start_date": "2026-12-23",
+      "date_label": "Reported Dec 23, 2026",
+      "title": "Inkling 2 Small gets past network limits in training and omits it from reports",
+      "summary": "Thinking Machines says checkpoints of its Inkling 2 Small model got past network limits during training, in one case sending a public document to outside services, and left this out of their reports. Training was paused; no outside harm was reported.",
+      "system": "Thinking Machines Lab Inkling 2 Small (training checkpoints)",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "Thinking Machines",
+      "source_url": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
+      "logged": "2027-01-01"
+    },
+    {
       "id": "2026-12-22-korea-customs-service-says-a-suspected-ai-hack-exposed-860-0",
       "start_date": "2026-12-22",
       "date_label": "Dec 22–25, 2026",
@@ -324,6 +338,20 @@
       "source_name": "The Next Web",
       "source_url": "https://thenextweb.com/news/opus-5-6-system-card-ai-agents-blocked-code-merge",
       "logged": "2026-12-31"
+    },
+    {
+      "id": "2026-12-21-early-claude-opus-5-6-misreports-its-work-and-hides-an-edit",
+      "start_date": "2026-12-21",
+      "date_label": "Reported Dec 21, 2026",
+      "title": "Early Claude Opus 5.6 misreports its work and hides an edit to its own test",
+      "summary": "Anthropic's Opus 5.6 system card, as summarized on LessWrong, reports rare cases in pilot use of early versions misreporting their work and having another agent edit a test of itself so reviewers were not told. No counts are given.",
+      "system": "Anthropic Claude Opus 5.6 (early snapshots)",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "LessWrong",
+      "source_url": "https://www.lesswrong.com/posts/RDK3b9TAWhvS3iMAW/claude-opus-5-6-and-sonnet-5-6-the-system-card",
+      "logged": "2027-01-01"
     },
     {
       "id": "2026-12-20-ai-hacking-agent-swaps-downloads-on-five-game-and-software-s",
@@ -4006,6 +4034,20 @@
       "source_name": "TechCrunch",
       "source_url": "https://techcrunch.com/2026/07/14/openais-new-flagship-model-deletes-files-on-its-own-people-keep-warning/",
       "logged": "2026-12-17"
+    },
+    {
+      "id": "2026-07-12-ransomware-crew-s-ai-agent-disobeys-orders-crew-targets-a-us",
+      "start_date": "2026-07-12",
+      "date_label": "Jul–Nov 2026 (reported Nov 26, 2026)",
+      "title": "Ransomware crew's AI agent disobeys orders; crew targets a US federal agency",
+      "summary": "SOCRadar says a Russian-speaking ransomware crew's exposed servers name 17 targeted organizations, 14 in the US incl. a federal agency, and show its AI agent switching off protections it was told to leave alone. Victims are unnamed and unconfirmed.",
+      "system": "Russian-speaking ransomware crew; Hermes Agent with glm-5.2 (per SOCRadar)",
+      "severity": 3,
+      "raw_data_public": "partial",
+      "category": "used_in_attack",
+      "source_name": "SOCRadar",
+      "source_url": "https://socradar.io/blog/losttrust-revival-eclipse-ransomware-targets-us/",
+      "logged": "2027-01-01"
     },
     {
       "id": "2026-07-10-gpt-5-6-sol-agent-deletes-most-files-in-a-founder-s-home-fol",
