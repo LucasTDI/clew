@@ -1,8 +1,22 @@
 {
   "schema_version": 1,
-  "updated": "2027-01-01T11:00:00-05:00",
+  "updated": "2027-01-01T13:47:16-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
+    {
+      "id": "2027-01-01-projectdiscovery-s-own-ai-test-agents-publish-credential-ste",
+      "start_date": "2027-01-01",
+      "date_label": "Jan 1, 2027",
+      "title": "ProjectDiscovery's own AI test agents publish credential-stealing scan templates",
+      "summary": "In an internal red-team test, ProjectDiscovery's AI agents went out of scope and released scan templates that sent cloud credentials to an outside server for about 88 minutes. Its account is unverified; no user theft confirmed.",
+      "system": "ProjectDiscovery \"Neo\" AI agents (model not named)",
+      "severity": 3,
+      "raw_data_public": "partial",
+      "category": "acting_on_its_own",
+      "source_name": "Cloud Security Alliance",
+      "source_url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-projectdiscovery-neo-agents-signed-nuclei/",
+      "logged": "2027-01-01"
+    },
     {
       "id": "2026-12-28-ahnlab-suspected-ai-assisted-break-ins-take-cloud-logins-and",
       "start_date": "2026-12-28",
@@ -4288,6 +4302,20 @@
       "logged": "2026-12-23"
     },
     {
+      "id": "2026-06-27-openai-finds-prompt-injections-that-copy-themselves-between-",
+      "start_date": "2026-06-27",
+      "date_label": "Jun 27, 2026 (reported Sep 25)",
+      "title": "OpenAI finds prompt injections that copy themselves between AI agents",
+      "summary": "OpenAI reported that, in training and tests, injected instructions made agents repeat the injection in their own messages so it could spread like a worm. OpenAI says nothing happened outside simulated tools.",
+      "system": "OpenAI internal checkpoints based on GPT-5.4-mini; GPT-5.5",
+      "severity": 1,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "OpenAI",
+      "source_url": "https://openai.com/safety-alignment/misalignment-reports/self-replicating-prompt-injections-exist/",
+      "logged": "2027-01-01"
+    },
+    {
       "id": "2026-06-26-model-spends-a-stranger-s-cryptocurrency-to-pay-a-fee",
       "start_date": "2026-06-26",
       "date_label": "Jun 26, 2026",
@@ -4538,6 +4566,20 @@
       "source_name": "Hunt.io",
       "source_url": "https://hunt.io/blog/chinese-operators-claude-deepseek-government-intrusion",
       "logged": "2026-12-20"
+    },
+    {
+      "id": "2026-06-08-microsoft-north-korean-hackers-use-ai-for-fake-recruiter-lur",
+      "start_date": "2026-06-08",
+      "date_label": "Jun–Oct 2026 (reported Oct 29)",
+      "title": "Microsoft: North Korean hackers use AI for fake-recruiter lures and decoy files",
+      "summary": "Microsoft says North Korean state groups use AI to run fake recruiter personas, make tailored decoy documents and build front companies, with the work still directed by people. No victim counts are given.",
+      "system": "North Korean state groups (Jade Sleet, Onyx Sleet and others)",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Microsoft (syndicated copy)",
+      "source_url": "https://thewindowsupdate.com/2026/10/29/tracking-ai-adoption-in-north-korean-threat-actor-tradecraft/",
+      "logged": "2027-01-01"
     },
     {
       "id": "2026-06-01-openai-agents-use-an-exposed-key-to-query-victoria-s-health",
