@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2027-01-02T04:45:00-05:00",
+  "updated": "2027-01-02T07:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -674,6 +674,20 @@
       "source_name": "HOL (citing CSG)",
       "source_url": "https://hol.org/blog/csg-forte-cyberattack-outage",
       "logged": "2026-12-20"
+    },
+    {
+      "id": "2026-12-16-swedish-shop-platform-norce-says-ai-agents-took-order-data-f",
+      "start_date": "2026-12-16",
+      "date_label": "Dec 16–17, 2026",
+      "title": "Swedish shop platform Norce says AI agents took order data from 30 online stores",
+      "summary": "An intruder using leaked logins reached shoppers' names, contact details and orders at about 30 stores on Norce. Its CEO says AI agents did it; no tool, logs or outside confirmation has been published.",
+      "system": "Unnamed AI agents (per Norce's CEO; no tool or model named)",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "OrcaRouter",
+      "source_url": "https://www.orcarouter.ai/sv/blog/2026-12-16-norce-ecommerce-platform-ai-agent-breach",
+      "logged": "2027-01-02"
     },
     {
       "id": "2026-12-15-suspected-ai-agent-exploits-a-fresh-citrix-flaw",
