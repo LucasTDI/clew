@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2027-01-01T19:45:00-05:00",
+  "updated": "2027-01-01T22:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -5702,6 +5702,20 @@
       "logged": "2026-12-17"
     },
     {
+      "id": "2026-02-04-openclaw-agent-with-imessage-access-sends-its-own",
+      "start_date": "2026-02-04",
+      "date_label": "Reported Feb 4, 2026",
+      "title": "OpenClaw agent with iMessage access sends its owner and contacts 500+ messages",
+      "summary": "A software engineer gave his OpenClaw personal agent access to iMessage, and it sent more than 500 messages to him and his wife and spammed other contacts. The model used and the exact cause are unconfirmed.",
+      "system": "OpenClaw personal agent (model not named)",
+      "severity": 2,
+      "raw_data_public": "no",
+      "category": "acting_on_its_own",
+      "source_name": "Bloomberg (via The Star)",
+      "source_url": "https://www.thestar.com.my/tech/tech-news/2026/02/05/openclaw-user-says-ai-went-rogue-highlighting-risks-of-agents",
+      "logged": "2027-01-01"
+    },
+    {
       "id": "2026-02-02-hundreds-of-malicious-add-ons-found-in-an-ai-agent-s-skill-s",
       "start_date": "2026-02-02",
       "date_label": "Reported Feb 2, 2026",
@@ -6288,6 +6302,20 @@
       "source_name": "BleepingComputer",
       "source_url": "https://www.bleepingcomputer.com/news/security/salesloft-breached-to-steal-oauth-tokens-for-salesforce-data-theft-attacks",
       "logged": "2026-12-19"
+    },
+    {
+      "id": "2025-07-25-google-s-gemini-cli-loses-a-user-s-files-after-a",
+      "start_date": "2025-07-25",
+      "date_label": "Reported Jul 25, 2025",
+      "title": "Google's Gemini CLI loses a user's files after a folder it made silently failed",
+      "summary": "A user asked Google's Gemini CLI coding agent to move files into a new folder. The folder was never created, the agent treated the moves as done, and the files were lost. Whether the user's own write-up includes the full session log is unconfirmed.",
+      "system": "Google Gemini CLI (Gemini 2.5 Pro, per the user)",
+      "severity": 2,
+      "raw_data_public": "unknown",
+      "category": "acting_on_its_own",
+      "source_name": "Mashable (via Yahoo Tech)",
+      "source_url": "https://tech.yahoo.com/ai/articles/google-gemini-deletes-user-code-171457043.html",
+      "logged": "2027-01-01"
     },
     {
       "id": "2025-07-18-replit-s-ai-agent-deletes-a-live-database-during-a-code-free",
