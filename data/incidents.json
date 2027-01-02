@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2027-01-01T16:40:34-05:00",
+  "updated": "2027-01-01T19:45:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -4869,7 +4869,7 @@
       "summary": "Self-spreading worms stole developer and cloud credentials and planted settings that run malware when an infected project is opened in an AI coding agent. Packages from TanStack, Mistral AI and Red Hat and 73 Microsoft repositories were hit.",
       "system": "TeamPCP-released worm tooling aimed at AI coding agents (operators unclear)",
       "severity": 3,
-      "raw_data_public": "unknown",
+      "raw_data_public": "partial",
       "category": "used_in_attack",
       "source_name": "The Next Web",
       "source_url": "https://thenextweb.com/news/miasma-worm-microsoft-github-supply-chain",
