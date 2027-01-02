@@ -1,8 +1,22 @@
 {
   "schema_version": 1,
-  "updated": "2027-01-02T10:35:00-05:00",
+  "updated": "2027-01-02T13:35:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
+    {
+      "id": "2027-01-02-ai-agents-harvest-whatsapp-business-keys-from-messaging-prov",
+      "start_date": "2027-01-02",
+      "date_label": "Reported Jan 2, 2027",
+      "title": "AI agents harvest WhatsApp Business keys from messaging providers (CloudSEK)",
+      "summary": "CloudSEK says an unidentified attacker directed AI agents to collect WhatsApp Business access keys and logins from 55+ messaging providers, exposing up to 16,000 organizations. It says not every key is valid; which accounts were abused is unconfirmed.",
+      "system": "Unidentified attacker's AI agents run via Cursor (no model named)",
+      "severity": 4,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "CloudSEK",
+      "source_url": "https://www.cloudsek.com/blog/large-scale-ai-attack-on-whatsapp-business-partners-16-000-organisations-exposed",
+      "logged": "2027-01-02"
+    },
     {
       "id": "2027-01-01-projectdiscovery-s-own-ai-test-agents-publish-credential-ste",
       "start_date": "2027-01-01",
