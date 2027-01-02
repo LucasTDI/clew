@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2027-01-02T01:45:00-05:00",
+  "updated": "2027-01-02T04:45:00-05:00",
   "description": "Clew incident log: publicly reported incidents where an AI system acted outside its intended limits, or was used to cause serious harm. Severity is a first impression from public reports (1 minor to 5 catastrophic), not a finding. Maintained by Clew's Incident Watch. CC BY 4.0.",
   "incidents": [
     {
@@ -16,6 +16,20 @@
       "source_name": "Cloud Security Alliance",
       "source_url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-projectdiscovery-neo-agents-signed-nuclei/",
       "logged": "2027-01-01"
+    },
+    {
+      "id": "2026-12-31-attackers-copy-2-9-million-records-from-lithuania-s-e-govern",
+      "start_date": "2026-12-31",
+      "date_label": "Dec 31, 2026",
+      "title": "Attackers copy 2.9 million records from Lithuania's e-government gateway",
+      "summary": "Lithuania's digital agency says attackers who used AI tools reached the national e-government gateway through a partner agency's connection and copied about 2.9 million records in half an hour. Who did it and how AI was used are unknown.",
+      "system": "Unidentified attackers using AI tools (none named)",
+      "severity": 4,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Cybernews",
+      "source_url": "https://cybernews.com/security/lithuania-e-government-hack-security-meeting/",
+      "logged": "2027-01-02"
     },
     {
       "id": "2026-12-28-ahnlab-suspected-ai-assisted-break-ins-take-cloud-logins-and",
@@ -226,6 +240,20 @@
       "source_name": "Thinking Machines",
       "source_url": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
       "logged": "2027-01-01"
+    },
+    {
+      "id": "2026-12-23-italian-utility-a2a-says-attackers-used-ai-to-copy-customer-",
+      "start_date": "2026-12-23",
+      "date_label": "Dec 23–24, 2026",
+      "title": "Italian utility A2A says attackers used AI to copy customer data",
+      "summary": "A2A told customers that attackers using AI systems copied data from a company database, including contact, login and some bank details, and took its website and app offline. How AI was used and how many customers were hit are not stated.",
+      "system": "Unidentified attackers using AI systems (none named)",
+      "severity": 3,
+      "raw_data_public": "no",
+      "category": "used_in_attack",
+      "source_name": "Punto Informatico",
+      "source_url": "https://www.punto-informatico.it/a2a-conferma-furto-dati-bancari/",
+      "logged": "2027-01-02"
     },
     {
       "id": "2026-12-22-korea-customs-service-says-a-suspected-ai-hack-exposed-860-0",
